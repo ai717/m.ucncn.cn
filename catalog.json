@@ -1,9 +1,10 @@
 {
   "name": "MoneyLab Verified Blueprints Catalog",
   "site_url": "https://m.ucncn.cn/",
-  "updated_at": "2026-11-28",
-  "total_count": 45,
+  "updated_at": "2026-12-03",
+  "total_count": 46,
   "existing_slugs": [
+    "marky-author-social-posts",
     "local-trades-website-hosting",
     "play-designer-pro-football-playbook-quiz",
     "road-to-offer-case-interview-coach",
@@ -74,6 +75,26 @@
     "无代码模板资产"
   ],
   "projects": [
+    {
+      "id": "ml-20261202-059",
+      "slug": "marky-author-social-posts",
+      "title": "Marky 式自出版作者社媒内容工具：模板化帖子生成与定时发布订阅",
+      "category": "AI应用与服务",
+      "tags": [
+        "自出版作者",
+        "社媒内容",
+        "AI文案",
+        "定时发布",
+        "订阅制"
+      ],
+      "score": 60,
+      "rating_tier": "C",
+      "summary": "给自出版作者把书摘、读者评价和发售节点变成符合个人品牌调性的社媒帖子，并定时发布；作者为省下持续运营社媒的时间付订阅费。对标 Marky 经 TrustMRR/Stripe 核实 2026-11-30 MRR 20,400 美元、450 个订阅、累计收入约 103 万美元，但近月下滑且已挂牌出售，复制者只宜切单一作者细分小步验证。",
+      "monetization_model": "订阅制（对标方约 $45/订阅/月，为 MRR 除以订阅数的估算）",
+      "est_monthly_profit": "$800 ~ $3,000 / 月（复制者稳态，单一作者细分口径；对标方 MRR $20,400 为成熟流水，不作承诺）",
+      "landing_url_zh": "https://m.ucncn.cn/p/marky-author-social-posts/",
+      "landing_url_en": "https://m.ucncn.cn/en/p/marky-author-social-posts/"
+    },
     {
       "id": "ml-20261127-052",
       "slug": "local-trades-website-hosting",

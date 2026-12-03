@@ -1,5 +1,126 @@
 [
   {
+    "id": "ml-20261202-059",
+    "title": "Marky 式自出版作者社媒内容工具：模板化帖子生成与定时发布订阅",
+    "title_en": "Marky-Style Social Post Tool for Self-Publishing Authors",
+    "slug": "marky-author-social-posts",
+    "category": "AI应用与服务",
+    "tags": [
+      "自出版作者",
+      "社媒内容",
+      "AI文案",
+      "定时发布",
+      "订阅制"
+    ],
+    "summary": "给自出版作者把书摘、读者评价和发售节点变成符合个人品牌调性的社媒帖子，并定时发布；作者为省下持续运营社媒的时间付订阅费。对标 Marky 经 TrustMRR/Stripe 核实 2026-11-30 MRR 20,400 美元、450 个订阅、累计收入约 103 万美元，但近月下滑且已挂牌出售，复制者只宜切单一作者细分小步验证。",
+    "summary_en": "A subscription tool that turns book excerpts, reader reviews, and launch dates into on-brand social posts for self-publishing authors, then schedules them for publishing.",
+    "score": 60,
+    "rating_tier": "C",
+    "prototype": "C",
+    "verdict": "C 级值得观察：收入经 TrustMRR/Stripe 核实且客群足够具体，但 MRR 近月下滑、获客依赖 Meta 广告与 Facebook，复制者须先用单一作者细分验证付费意愿。",
+    "score_breakdown": {
+      "feasibility": 6,
+      "velocity": 6,
+      "ceiling": 7,
+      "reliability": 5
+    },
+    "metrics": {
+      "difficulty_stars": 3,
+      "tech_barrier": "★★★☆☆ (3/5)",
+      "cycle_time": "3~6 周",
+      "initial_cost": "$100~$300",
+      "startup_cost": "$100~$300",
+      "est_monthly_profit": "$800 ~ $3,000 / 月（复制者稳态，单一作者细分口径；对标方 MRR $20,400 为成熟流水，不作承诺）",
+      "revenue_model": "订阅制（对标方约 $45/订阅/月，为 MRR 除以订阅数的估算）"
+    },
+    "monetization_model": "订阅制（对标方约 $45/订阅/月，为 MRR 除以订阅数的估算）",
+    "core_thesis": {
+      "market_pain": "自出版作者必须长期为自己的书做社媒曝光，却普遍缺时间、缺设计一致性，也怕通用 AI 文案显得廉价。现有定时发布工具只解决排期，不解决书摘、评价、发售节点如何变成可发布的帖子；作者真正愿意付费的是省下每周数小时的内容生产与排版时间。",
+      "opportunity_arbitrage": "切口不是泛社媒生成，而是模板优先：设计师先定版式，系统只把作者自己的书摘、真实评价、活动信息填入模板，再生成符合品牌调性的文案并排期。客群收窄到自出版作者后，Meta 广告、作者社区和口碑转介绍都有明确投放对象，复制者可用一个细分先验证付费，再扩到相邻创作者人群。"
+    },
+    "workflow_steps": [
+      {
+        "phase": "阶段 01",
+        "stage_tag": "逆向洞察",
+        "title": "锁定一个作者细分与真实素材清单",
+        "detail": "只选一个细分起步，例如浪漫小说、非虚构商业书或儿童绘本作者。收集 10 位目标作者的公开帖子与读者评价，整理高频帖子类型：书摘金句、读者评价、幕后写作、发售倒计时、限时折扣。没有真实评价和书摘输入时不生成帖子，避免编造口碑。",
+        "deliverable": "单一作者细分画像与 5 类可复用帖子模板"
+      },
+      {
+        "phase": "阶段 02",
+        "stage_tag": "极速构建",
+        "title": "做模板化生成与排期 MVP",
+        "detail": "先做最小闭环：录入书名、简介、书摘、真实评价和发售日期，系统按模板生成 7 天帖子草稿，作者可编辑后导出或排期。第一版不追求全自动发布，先保证文案不编造评价、不夸大销量、不使用未授权图片。",
+        "deliverable": "可生成 7 天帖子日历并导出 CSV 的 MVP"
+      },
+      {
+        "phase": "阶段 03",
+        "stage_tag": "商业闭环",
+        "title": "订阅收费与人工审核闸门",
+        "detail": "接入 Stripe 订阅，免费版只生成 3 条预览，付费版解锁完整月历与排期。所有涉及销量、奖项、评价的文案必须来自作者输入或公开可核验来源；发布前保留作者确认步骤，降低平台与口碑风险。",
+        "deliverable": "Stripe 订阅闭环与发布前人工确认流程"
+      },
+      {
+        "phase": "阶段 04",
+        "stage_tag": "渠道冷启",
+        "title": "作者社区与小额广告验证",
+        "detail": "在作者社区、Facebook 小组和播客嘉宾帖中招募 10 位种子作者，免费帮其生成一周帖子并记录实际发布率。用小额 Meta 广告只投单一细分，观察试用到付费转化；若 30 天内拿不到 10 个付费作者，停止扩功能并复盘客群与价格。",
+        "deliverable": "10 位种子作者反馈与首批付费转化数据"
+      }
+    ],
+    "pitfalls_to_avoid": "对标方 MRR 已从 2026-11-01 的 22,400 美元降至 2026-11-30 的 20,400 美元，且业务在 TrustMRR 挂牌出售；收入是流水不是利润。复制者不得编造读者评价、销量或奖项，不得用未授权封面与图片，不得把全自动发布当卖点绕过平台规则；获客依赖 Meta 广告时必须先算清单客获取成本与流失。",
+    "tools": [
+      "FastAPI",
+      "Postgres",
+      "Stripe",
+      "OpenAI",
+      "Meta Ads"
+    ],
+    "source_url": "https://theaireceipts.com/case-studies/marky/",
+    "created_at": "2026-12-02",
+    "en": {
+      "title": "Marky-Style Social Post Tool for Self-Publishing Authors",
+      "category": "AI Wrappers & B2B Solutions",
+      "tags": [
+        "Self-Publishing Authors",
+        "Social Content",
+        "AI Copywriting",
+        "Scheduled Publishing",
+        "Subscription"
+      ],
+      "summary": "A subscription tool that turns book excerpts, reader reviews, and launch dates into on-brand social posts for self-publishing authors, then schedules them for publishing.",
+      "verdict": "Tier C watchlist case: revenue is verified through TrustMRR and Stripe and the audience is specific, but MRR has slipped in recent weeks and acquisition depends on Meta Ads and Facebook, so a replicator should validate one author niche first.",
+      "metrics": {
+        "difficulty_stars": 3,
+        "tech_barrier": "★★★☆☆ (3/5)",
+        "cycle_time": "3-6 Weeks",
+        "initial_cost": "$100-$300",
+        "startup_cost": "$100-$300",
+        "est_monthly_profit": "$800-$3,000 / mo (replicator steady state for one author niche; benchmark MRR of $20,400 is mature revenue, not a promise)",
+        "revenue_model": "Subscription (benchmark average is about $45 per subscription per month, estimated as MRR divided by subscriptions)",
+        "clean_model": "Subscription"
+      },
+      "monetization_model": "Subscription (benchmark average is about $45 per subscription per month, estimated as MRR divided by subscriptions)",
+      "deep_dive": {
+        "opportunity": "Self-publishing authors must market their books continuously but lack time and design consistency, and generic AI copy often reads like slop. Scheduling tools alone do not turn excerpts, real reviews, and launch dates into publishable posts. The wedge is template-first production: designers set the layout, the system fills it with the author's own excerpts, real reviews, and event details, writes in the author's voice, and schedules the result. A narrow author niche gives Meta Ads, author communities, and referrals a clear target.",
+        "workflow": [
+          "Phase 01: Pick one author niche, such as romance, business nonfiction, or children's books. Collect public posts and real reader reviews from 10 target authors and define five reusable post types: excerpt quote, reader review, behind-the-scenes writing, launch countdown, and limited-time offer. Deliverable: one niche profile and five post templates.",
+          "Phase 02: Build the smallest loop: enter book title, blurb, excerpts, real reviews, and launch date; generate a seven-day draft calendar; let the author edit and export or schedule. Do not invent reviews, sales, awards, or image rights. Deliverable: an MVP that exports a seven-day post calendar as CSV.",
+          "Phase 03: Add Stripe subscriptions. The free tier shows three preview posts; the paid tier unlocks the full calendar and scheduling. Any claim about sales, awards, or reviews must come from author input or a verifiable public source, and the author confirms before publishing. Deliverable: a paid subscription loop with a human confirmation gate.",
+          "Phase 04: Recruit 10 seed authors from author communities and Facebook groups, generate one week of posts for each, and track actual publishing rates. Test small Meta Ads budgets against one niche only. If fewer than 10 paying authors arrive within 30 days, stop adding features and revisit niche and price. Deliverable: seed feedback and first paid conversion data."
+        ],
+        "risk_and_pitfalls": "Benchmark MRR fell from $22,400 on Nov 1, 2026 to $20,400 on Nov 30, 2026, and the business is listed for sale on TrustMRR. Revenue is not profit. Do not fabricate reader reviews, sales figures, or awards; do not use unlicensed covers or images; do not market full automation as a way around platform rules. If acquisition depends on Meta Ads, calculate customer acquisition cost and churn before scaling.",
+        "tools": [
+          "FastAPI",
+          "Postgres",
+          "Stripe",
+          "OpenAI",
+          "Meta Ads"
+        ]
+      }
+    }
+  },
+  {
     "id": "ml-20261127-052",
     "title": "本地工种免建站费网站托管：先免费做出单页站再收 199 美元/月维护费",
     "title_en": "Free-Build Website Hosting for Local Trades: $199/mo Care Plans Sold with a Done-For-You Demo Site",

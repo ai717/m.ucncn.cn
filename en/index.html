@@ -98,7 +98,7 @@
       "@id": "https://m.ucncn.cn/en/#itemlist",
       "name": "Featured Micro-Business & Solopreneur Blueprints",
       "description": "Objectively deconstructed business playbooks with audited unit economics and executable turnkey AI agent skills.",
-      "numberOfItems": 45,
+      "numberOfItems": 46,
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -1383,6 +1383,59 @@
   <!-- Application Logic -->
   <script>
     const EMBEDDED_PROJECTS = [
+  {
+    "id": "ml-20261202-059",
+    "slug": "marky-author-social-posts",
+    "score": 60,
+    "rating_tier": "C",
+    "score_breakdown": {
+      "feasibility": 6,
+      "velocity": 6,
+      "ceiling": 7,
+      "reliability": 5
+    },
+    "source_url": "https://theaireceipts.com/case-studies/marky/",
+    "created_at": "2026-12-02",
+    "title": "Marky-Style Social Post Tool for Self-Publishing Authors",
+    "category": "AI Wrappers & B2B Solutions",
+    "tags": [
+      "Self-Publishing Authors",
+      "Social Content",
+      "AI Copywriting",
+      "Scheduled Publishing",
+      "Subscription"
+    ],
+    "summary": "A subscription tool that turns book excerpts, reader reviews, and launch dates into on-brand social posts for self-publishing authors, then schedules them for publishing.",
+    "verdict": "Tier C watchlist case: revenue is verified through TrustMRR and Stripe and the audience is specific, but MRR has slipped in recent weeks and acquisition depends on Meta Ads and Facebook, so a replicator should validate one author niche first.",
+    "metrics": {
+      "difficulty_stars": 3,
+      "tech_barrier": "★★★☆☆ (3/5)",
+      "cycle_time": "3-6 Weeks",
+      "initial_cost": "$100-$300",
+      "startup_cost": "$100-$300",
+      "est_monthly_profit": "$800-$3,000 / mo (replicator steady state for one author niche; benchmark MRR of $20,400 is mature revenue, not a promise)",
+      "revenue_model": "Subscription (benchmark average is about $45 per subscription per month, estimated as MRR divided by subscriptions)",
+      "clean_model": "Subscription"
+    },
+    "monetization_model": "Subscription (benchmark average is about $45 per subscription per month, estimated as MRR divided by subscriptions)",
+    "deep_dive": {
+      "opportunity": "Self-publishing authors must market their books continuously but lack time and design consistency, and generic AI copy often reads like slop. Scheduling tools alone do not turn excerpts, real reviews, and launch dates into publishable posts. The wedge is template-first production: designers set the layout, the system fills it with the author's own excerpts, real reviews, and event details, writes in the author's voice, and schedules the result. A narrow author niche gives Meta Ads, author communities, and referrals a clear target.",
+      "workflow": [
+        "Phase 01: Pick one author niche, such as romance, business nonfiction, or children's books. Collect public posts and real reader reviews from 10 target authors and define five reusable post types: excerpt quote, reader review, behind-the-scenes writing, launch countdown, and limited-time offer. Deliverable: one niche profile and five post templates.",
+        "Phase 02: Build the smallest loop: enter book title, blurb, excerpts, real reviews, and launch date; generate a seven-day draft calendar; let the author edit and export or schedule. Do not invent reviews, sales, awards, or image rights. Deliverable: an MVP that exports a seven-day post calendar as CSV.",
+        "Phase 03: Add Stripe subscriptions. The free tier shows three preview posts; the paid tier unlocks the full calendar and scheduling. Any claim about sales, awards, or reviews must come from author input or a verifiable public source, and the author confirms before publishing. Deliverable: a paid subscription loop with a human confirmation gate.",
+        "Phase 04: Recruit 10 seed authors from author communities and Facebook groups, generate one week of posts for each, and track actual publishing rates. Test small Meta Ads budgets against one niche only. If fewer than 10 paying authors arrive within 30 days, stop adding features and revisit niche and price. Deliverable: seed feedback and first paid conversion data."
+      ],
+      "risk_and_pitfalls": "Benchmark MRR fell from $22,400 on Nov 1, 2026 to $20,400 on Nov 30, 2026, and the business is listed for sale on TrustMRR. Revenue is not profit. Do not fabricate reader reviews, sales figures, or awards; do not use unlicensed covers or images; do not market full automation as a way around platform rules. If acquisition depends on Meta Ads, calculate customer acquisition cost and churn before scaling.",
+      "tools": [
+        "FastAPI",
+        "Postgres",
+        "Stripe",
+        "OpenAI",
+        "Meta Ads"
+      ]
+    }
+  },
   {
     "id": "ml-20261127-052",
     "slug": "local-trades-website-hosting",
