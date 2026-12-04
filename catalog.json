@@ -1,9 +1,10 @@
 {
   "name": "MoneyLab Verified Blueprints Catalog",
   "site_url": "https://m.ucncn.cn/",
-  "updated_at": "2026-12-03",
-  "total_count": 46,
+  "updated_at": "2026-12-04",
+  "total_count": 47,
   "existing_slugs": [
+    "laper-ai-screenwriting-studio",
     "marky-author-social-posts",
     "local-trades-website-hosting",
     "play-designer-pro-football-playbook-quiz",
@@ -75,6 +76,26 @@
     "无代码模板资产"
   ],
   "projects": [
+    {
+      "id": "ml-20261204-060",
+      "slug": "laper-ai-screenwriting-studio",
+      "title": "Laper 式职业编剧 AI 写作台：剧本格式、结构诊断与制片分解订阅",
+      "category": "AI应用与服务",
+      "tags": [
+        "职业编剧",
+        "剧本格式",
+        "结构诊断",
+        "制片分解",
+        "订阅制"
+      ],
+      "score": 60,
+      "rating_tier": "C",
+      "summary": "给职业编剧、导演与分镜师把剧本自动排成行业标准格式，并做结构诊断与制片分解，作者为可直接交付的稿件与省下的改稿时间付订阅费。对标 Laper 经 TrustMRR/Stripe 核实 2026-12-03 MRR 46,000 美元、1,400 个订阅、近 30 天收入 50,000 美元、累计收入 251,000 美元，但 MRR 已从 11 月 12 日峰值 54,000 美元回落且业务挂牌出售，复制者只宜切单一编剧细分小步验证。",
+      "monetization_model": "订阅制：免费版 + Pro $20/月、Plus $60/月、Max $100/月、Ultra $400/月（年付 $192/$576/$960/$3,840，2026-12-04 官网核实）",
+      "est_monthly_profit": "$1,500 ~ $4,000 / 月（复制者稳态，单一编剧细分口径；对标方 MRR $46,000 为成熟流水，不作承诺）",
+      "landing_url_zh": "https://m.ucncn.cn/p/laper-ai-screenwriting-studio/",
+      "landing_url_en": "https://m.ucncn.cn/en/p/laper-ai-screenwriting-studio/"
+    },
     {
       "id": "ml-20261202-059",
       "slug": "marky-author-social-posts",
