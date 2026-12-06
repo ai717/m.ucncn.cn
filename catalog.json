@@ -2,8 +2,11 @@
   "name": "MoneyLab Verified Blueprints Catalog",
   "site_url": "https://m.ucncn.cn/",
   "updated_at": "2026-12-06",
-  "total_count": 48,
+  "total_count": 51,
   "existing_slugs": [
+    "toolbox-mac-offline-utility-bundle",
+    "storyproof-testimonial-collection-saas",
+    "vectosolve-craft-vector-converter",
     "xiaohongshu-single-sku-digital-store",
     "laper-ai-screenwriting-studio",
     "marky-author-social-posts",
@@ -77,6 +80,66 @@
     "无代码模板资产"
   ],
   "projects": [
+    {
+      "id": "ml-20261205-003",
+      "slug": "toolbox-mac-offline-utility-bundle",
+      "title": "Toolbox 式 Mac 离线工具包：100 多个本地小工具一次买断，不上传不订阅",
+      "category": "出海/独立开发",
+      "tags": [
+        "Mac应用",
+        "离线工具",
+        "一次买断",
+        "隐私优先",
+        "一人公司"
+      ],
+      "score": 68,
+      "rating_tier": "C",
+      "summary": "把压视频、签 PDF、去背景、本地转写等 100 多个高频小工具装进一个原生 Mac 应用，全部在本机运行，不注册不上传，一次买断收费。对标 Toolbox 经 TrustMRR/Dodo Payments 核实 2026-12-01 近 30 天收入约 14,450 美元、累计约 18,689 美元、900 多名付费用户，2026-10-20 上线。",
+      "monetization_model": "一次买断 $19（1 台）/ $29（3 台）/ $39（5 台），含更新，低收入地区购买力折扣",
+      "est_monthly_profit": "$800 ~ $2,500 / 月（复制者稳态，单一职业工具簇口径；对标方近 30 天约 $14,450 为上线高峰读数，不作承诺）",
+      "landing_url_zh": "https://m.ucncn.cn/p/toolbox-mac-offline-utility-bundle/",
+      "landing_url_en": "https://m.ucncn.cn/en/p/toolbox-mac-offline-utility-bundle/"
+    },
+    {
+      "id": "ml-20261205-002",
+      "slug": "storyproof-testimonial-collection-saas",
+      "title": "StoryProof 式客户评价收集 SaaS：一条链接收视频评价，审核后贴到网站",
+      "category": "出海/独立开发",
+      "tags": [
+        "客户评价",
+        "社会证明",
+        "B2B SaaS",
+        "网站组件",
+        "订阅制"
+      ],
+      "score": 63,
+      "rating_tier": "C",
+      "summary": "给 SaaS、代理商和教练用一条品牌链接收集客户的视频与文字评价，导入各平台已有评论，审核通过后用一行代码贴到网站展示，客户为省去催评与拼凑截图的时间付订阅费。对标 StoryProof 经 TrustMRR/Stripe 核实 2026-12-05 MRR 4,845 美元、38 个订阅、近 30 天收入 5,617 美元、累计 9,531 美元。",
+      "monetization_model": "订阅 Starter $29/月、Pro $49/月、Agency $149/月，7 天免费试用",
+      "est_monthly_profit": "$800 ~ $2,500 / 月（复制者稳态，单一垂直人群口径；对标方 MRR $4,845 为成熟读数，不作承诺）",
+      "landing_url_zh": "https://m.ucncn.cn/p/storyproof-testimonial-collection-saas/",
+      "landing_url_en": "https://m.ucncn.cn/en/p/storyproof-testimonial-collection-saas/"
+    },
+    {
+      "id": "ml-20261205-001",
+      "slug": "vectosolve-craft-vector-converter",
+      "title": "VectoSolve 式手工卖家矢量转换工具：位图一键转机器可读 SVG，按转换量收费",
+      "category": "跨境与电商",
+      "tags": [
+        "Cricut卖家",
+        "矢量转换",
+        "激光雕刻",
+        "刺绣文件",
+        "按量计费"
+      ],
+      "score": 65,
+      "rating_tier": "C",
+      "summary": "给 Cricut、激光雕刻和刺绣小卖家把 PNG/JPG 图片转成干净可切的 SVG 与机器格式文件，免费预览、付费下载，按转换量收订阅或单次费。对标 VectoSolve 经 TrustMRR/Stripe 核实 2026-11-24 MRR 1,617 美元、262 个订阅、近 30 天收入 2,669 美元、累计约 24,020 美元。",
+      "monetization_model": "免费水印预览 + 单文件 $6.99 + Starter $7.99/月（25 次）/ Pro $14.99/月（100 次），年付 $49/$129",
+      "est_monthly_profit": "$600 ~ $1,800 / 月（复制者稳态，单类机器口径；对标方 MRR $1,617 为成熟读数，不作承诺）",
+      "landing_url_zh": "https://m.ucncn.cn/p/vectosolve-craft-vector-converter/",
+      "landing_url_en": "https://m.ucncn.cn/en/p/vectosolve-craft-vector-converter/"
+    },
     {
       "id": "ml-20261205-061",
       "slug": "xiaohongshu-single-sku-digital-store",

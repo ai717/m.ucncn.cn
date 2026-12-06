@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="dark">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-NWJ2D2NRYK"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-NWJ2D2NRYK');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StoryProof 式客户评价收集 SaaS：一条链接收视频评价，审核后贴到网站 - 商业模式尽调与落地SOP | 搞钱实验室 MoneyLab</title>
+  <meta name="description" content="搞钱实验室对【StoryProof 式客户评价收集 SaaS：一条链接收视频评价，审核后贴到网站】的深度商业模式尽调。预期月利：$800 ~ $2,500 / 月（复制者稳态，单一垂直人群口径；对标方 MRR $4,845 为成熟读数，不作承诺）。包含真实商业逻辑、4步落地SOP、避坑防线与开箱即用 AI Prompt / SKILL.md。">
+  <meta name="keywords" content="客户评价, 社会证明, B2B SaaS, 网站组件, 订阅制, MoneyLab, Solopreneur, Micro-SaaS">
+  <meta name="author" content="MoneyLab Research Team">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <link rel="canonical" href="https://m.ucncn.cn/p/storyproof-testimonial-collection-saas/">
+  <link rel="alternate" hreflang="zh-CN" href="https://m.ucncn.cn/p/storyproof-testimonial-collection-saas/">
+  <link rel="alternate" hreflang="en" href="https://m.ucncn.cn/en/p/storyproof-testimonial-collection-saas/">
+  <link rel="alternate" hreflang="x-default" href="https://m.ucncn.cn/en/p/storyproof-testimonial-collection-saas/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://m.ucncn.cn/p/storyproof-testimonial-collection-saas/">
+  <meta property="og:site_name" content="MoneyLab">
+  <meta property="og:title" content="StoryProof 式客户评价收集 SaaS：一条链接收视频评价，审核后贴到网站">
+  <meta property="og:description" content="给 SaaS、代理商和教练用一条品牌链接收集客户的视频与文字评价，导入各平台已有评论，审核通过后用一行代码贴到网站展示，客户为省去催评与拼凑截图的时间付订阅费。对标 StoryProof 经 TrustMRR/Stripe 核实 2026-12-05 MRR 4,845 美元、38 个订阅、近 30 天收入 5,617 美元、累计 9,531 美元。">
+  <meta property="og:image" content="https://m.ucncn.cn/moneylab_stripe_cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://m.ucncn.cn/p/storyproof-testimonial-collection-saas/">
+  <meta name="twitter:title" content="StoryProof 式客户评价收集 SaaS：一条链接收视频评价，审核后贴到网站">
+  <meta name="twitter:description" content="给 SaaS、代理商和教练用一条品牌链接收集客户的视频与文字评价，导入各平台已有评论，审核通过后用一行代码贴到网站展示，客户为省去催评与拼凑截图的时间付订阅费。对标 StoryProof 经 TrustMRR/Stripe 核实 2026-12-05 MRR 4,845 美元、38 个订阅、近 30 天收入 5,617 美元、累计 9,531 美元。">
+  <meta name="twitter:image" content="https://m.ucncn.cn/moneylab_stripe_cover.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="https://m.ucncn.cn/favicon.svg">
+
+  <!-- Tailwind CSS CDN with Custom Theme Tokens -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              black: '#060709',
+              surface: '#0f1218',
+              surfaceHover: '#161b24',
+              border: '#1c222e',
+              borderHighlight: '#2a3447',
+              textPrimary: '#f1f5f9',
+              textSecondary: '#94a3b8',
+              textMuted: '#64748b',
+              primary: '#10b981'
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "@id": "https://m.ucncn.cn/p/storyproof-testimonial-collection-saas/#article",
+      "headline": "StoryProof 式客户评价收集 SaaS：一条链接收视频评价，审核后贴到网站",
+      "description": "给 SaaS、代理商和教练用一条品牌链接收集客户的视频与文字评价，导入各平台已有评论，审核通过后用一行代码贴到网站展示，客户为省去催评与拼凑截图的时间付订阅费。对标 StoryProof 经 TrustMRR/Stripe 核实 2026-12-05 MRR 4,845 美元、38 个订阅、近 30 天收入 5,617 美元、累计 9,531 美元。",
+      "author": {
+        "@type": "Organization",
+        "name": "MoneyLab Research Team",
+        "url": "https://m.ucncn.cn/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "MoneyLab",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://m.ucncn.cn/favicon.svg"
+        }
+      },
+      "datePublished": "2026-12-05",
+      "dateModified": "2026-10-31",
+      "mainEntityOfPage": "https://m.ucncn.cn/p/storyproof-testimonial-collection-saas/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://m.ucncn.cn/p/storyproof-testimonial-collection-saas/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "搞钱实验室总库",
+          "item": "https://m.ucncn.cn/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "出海/独立开发",
+          "item": "https://m.ucncn.cn/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "StoryProof 式客户评价收集 SaaS：一条链接收视频评价，审核后贴到网站",
+          "item": "https://m.ucncn.cn/p/storyproof-testimonial-collection-saas/"
+        }
+      ]
+    },
+    {
+      "@type": "Product",
+      "@id": "https://m.ucncn.cn/p/storyproof-testimonial-collection-saas/#product",
+      "name": "StoryProof 式客户评价收集 SaaS：一条链接收视频评价，审核后贴到网站 (Turnkey Execution Skill & Blueprint)",
+      "description": "给 SaaS、代理商和教练用一条品牌链接收集客户的视频与文字评价，导入各平台已有评论，审核通过后用一行代码贴到网站展示，客户为省去催评与拼凑截图的时间付订阅费。对标 StoryProof 经 TrustMRR/Stripe 核实 2026-12-05 MRR 4,845 美元、38 个订阅、近 30 天收入 5,617 美元、累计 9,531 美元。",
+      "brand": {
+        "@type": "Brand",
+        "name": "MoneyLab"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "29.90",
+        "priceCurrency": "HKD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://m.ucncn.cn/p/storyproof-testimonial-collection-saas/"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": 38,
+        "bestRating": "5",
+        "worstRating": "1"
+      }
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://m.ucncn.cn/p/storyproof-testimonial-collection-saas/#howto",
+      "name": "如何落地变现【StoryProof 式客户评价收集 SaaS：一条链接收视频评价，审核后贴到网站】的标准SOP路径",
+      "description": "给 SaaS、代理商和教练用一条品牌链接收集客户的视频与文字评价，导入各平台已有评论，审核通过后用一行代码贴到网站展示，客户为省去催评与拼凑截图的时间付订阅费。对标 StoryProof 经 TrustMRR/Stripe 核实 2026-12-05 MRR 4,845 美元、38 个订阅、近 30 天收入 5,617 美元、累计 9,531 美元。",
+      "totalTime": "P7D",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "阶段 01: 锁定一个垂直人群",
+          "text": "先选教练、课程卖家或本地服务商一类，访谈 8 个正在手动催评的商家，记录催评话术、授权顾虑与展示位置。 [阶段交付: 单一人群需求规格与催评话术库]"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "阶段 02: 收集审核展示闭环",
+          "text": "品牌链接免登录录制或填写，提交即进审核队列，批准后生成一行代码组件与评价墙页面；先做文字加视频直传，不做转码花活。 [阶段交付: 收集到展示的完整闭环 MVP]"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "阶段 03: 按品牌空间定价",
+          "text": "7 天试用承接验证，付费按品牌空间分档；评论导入先支持 CSV 与主流平台链接，同步频率写进套餐说明。 [阶段交付: 试用加订阅付费墙上线]"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "阶段 04: 对比页与案例冷启",
+          "text": "做与成熟对手的功能对比页承接搜索，免费帮 10 个商家迁移现有评价换案例授权，案例页回链产品。 [阶段交付: 首批 20 个付费商家与 5 个公开案例]"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <style>
+    body {
+      background-color: #060709;
+      background-image: 
+        linear-gradient(to right, rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+  </style>
+</head>
+<body class="bg-[#060709] text-brand-textPrimary font-sans antialiased min-h-screen flex flex-col selection:bg-emerald-500/20 selection:text-emerald-400">
+
+  <!-- Global Header -->
+  <header class="sticky top-0 z-40 w-full backdrop-blur-md bg-[#060709]/90 border-b border-brand-border">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      
+      <!-- Logo + Breadcrumbs -->
+      <nav aria-label="Breadcrumb" class="flex items-center space-x-3">
+        <a href="../../" class="flex items-center space-x-2.5 group cursor-pointer">
+          <div class="relative flex items-center justify-center shrink-0">
+            <img 
+              src="https://m.ucncn.cn/favicon.svg" 
+              alt="MoneyLab" 
+              class="w-8 h-8 rounded-lg shadow-md shadow-emerald-500/20 group-hover:scale-105 group-hover:shadow-emerald-500/35 transition-all duration-300"
+            />
+            <span class="absolute inset-0 rounded-lg bg-emerald-500/20 blur-sm -z-10 group-hover:bg-emerald-500/35 transition-all"></span>
+          </div>
+          <span class="font-extrabold tracking-tight text-white text-base font-mono group-hover:text-emerald-400 transition-colors">MoneyLab</span>
+        </a>
+        <span class="text-slate-600 hidden sm:inline">/</span>
+        <span class="text-xs font-mono text-slate-400 truncate max-w-[160px] sm:max-w-[240px] hidden sm:inline">出海/独立开发</span>
+      </nav>
+
+      <!-- Right Controls -->
+      <div class="flex items-center space-x-3">
+        <a 
+          href="../en/p/storyproof-testimonial-collection-saas/" 
+          title="Switch to English Edition (EN)" 
+          class="px-2.5 py-1.5 rounded-lg bg-brand-surface hover:bg-brand-surfaceHover border border-brand-border text-xs font-mono font-bold text-brand-textSecondary hover:text-white transition-colors flex items-center space-x-1 shadow-2xs"
+        >
+          <span>🌐 EN</span>
+        </a>
+        <a 
+          href="../../" 
+          class="px-2.5 sm:px-3 py-1.5 rounded-lg bg-brand-surface hover:bg-brand-surfaceHover border border-brand-border text-xs font-mono text-slate-300 hover:text-white transition-colors"
+        >
+          <span class="hidden sm:inline">← 返回项目库</span>
+          <span class="sm:hidden">← 返回</span>
+        </a>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Main Article Content -->
+  <main class="flex-1 max-w-4xl mx-auto px-4 sm:px-6 py-10 w-full space-y-8">
+
+    <!-- Hero Card -->
+    <article class="rounded-2xl border border-brand-border bg-brand-surface/70 p-6 sm:p-8 space-y-5">
+      
+      <!-- Top Row Badges -->
+      <div class="flex flex-wrap items-center justify-between gap-3 text-xs font-mono">
+        <div class="flex items-center space-x-2">
+          <span class="px-2.5 py-1 rounded bg-slate-900 border border-brand-border text-emerald-400 font-semibold">
+            出海/独立开发
+          </span>
+          <span class="text-slate-500 font-mono">ID: ml-20261205-002</span>
+        </div>
+        <div class="px-3 py-1 rounded-md border text-xs font-bold font-mono tracking-wide bg-indigo-950/40 text-indigo-300 border-indigo-800/50">
+          Tier C · 63 / 100 pts
+        </div>
+      </div>
+
+      <!-- Title H1 -->
+      <h1 class="text-2xl sm:text-3xl lg:text-4xl font-black text-white tracking-tight leading-snug">
+        StoryProof 式客户评价收集 SaaS：一条链接收视频评价，审核后贴到网站
+      </h1>
+
+      <!-- Executive Summary -->
+      <p class="text-sm sm:text-base text-slate-300 leading-relaxed font-sans">
+        给 SaaS、代理商和教练用一条品牌链接收集客户的视频与文字评价，导入各平台已有评论，审核通过后用一行代码贴到网站展示，客户为省去催评与拼凑截图的时间付订阅费。对标 StoryProof 经 TrustMRR/Stripe 核实 2026-12-05 MRR 4,845 美元、38 个订阅、近 30 天收入 5,617 美元、累计 9,531 美元。
+      </p>
+
+      <!-- 4 Quantitative Metrics -->
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-3 border-t border-brand-border/60">
+        <div class="p-3.5 rounded-xl bg-slate-950/60 border border-brand-border space-y-1">
+          <span class="text-[11px] font-mono text-slate-400">预估月流水</span>
+          <p class="text-sm sm:text-base font-mono font-bold text-emerald-400 tracking-tight">$800 ~ $2,500 / 月（复制者稳态，单一垂直人群口径；对标方 MRR $4,845 为成熟读数，不作承诺）</p>
+        </div>
+        <div class="p-3.5 rounded-xl bg-slate-950/60 border border-brand-border space-y-1">
+          <span class="text-[11px] font-mono text-slate-400">验证周期</span>
+          <p class="text-sm sm:text-base font-mono font-bold text-slate-200">4~6 周出 MVP</p>
+        </div>
+        <div class="p-3.5 rounded-xl bg-slate-950/60 border border-brand-border space-y-1">
+          <span class="text-[11px] font-mono text-slate-400">启动资金壁垒</span>
+          <p class="text-sm sm:text-base font-mono font-bold text-teal-400">$100~$300</p>
+        </div>
+        <div class="p-3.5 rounded-xl bg-slate-950/60 border border-brand-border space-y-1">
+          <span class="text-[11px] font-mono text-slate-400">上手复杂度</span>
+          <p class="text-sm sm:text-base font-mono font-bold text-amber-400">★★★☆☆</p>
+        </div>
+      </div>
+
+    </article>
+
+    <!-- Institutional Verdict Callout -->
+    <section class="rounded-xl p-5 border border-emerald-500/30 bg-emerald-500/[0.04] space-y-2">
+      <div class="flex items-center space-x-2 text-emerald-400 font-mono text-xs font-bold uppercase tracking-wider">
+        <span>⚡</span>
+        <span>研究团队尽调核心结论</span>
+      </div>
+      <p class="text-sm text-slate-200 leading-relaxed font-sans font-medium">
+        收入经 Stripe 核实且客单价健康，但累计收入尚浅、赛道已有成熟对手；复制者须切单一垂直人群并以审核与授权流程做差异。
+      </p>
+    </section>
+
+    <!-- Market Opportunity -->
+    <section class="rounded-2xl border border-brand-border bg-brand-surface/40 p-6 sm:p-7 space-y-3">
+      <h2 class="text-lg font-bold text-white flex items-center space-x-2 font-mono">
+        <span>🔍</span>
+        <span>市场痛点剖析与商机本质</span>
+      </h2>
+      <div class="space-y-3"><div class="p-4 rounded-xl bg-slate-900/60 border border-brand-border/80 text-xs sm:text-sm text-slate-300 leading-relaxed"><strong class="text-emerald-400 font-mono block mb-1">【真实市场痛点与供需断层】</strong>小团队最缺可信的客户评价：手动催评没人回，截图拼凑显得假，各平台评论散落多处无法统一展示。现有工具要么按条收费越用越贵，要么只有文字没有视频，代理商还要为每个客户品牌重复折腾。</div><div class="p-4 rounded-xl bg-slate-900/60 border border-brand-border/80 text-xs sm:text-sm text-slate-300 leading-relaxed"><strong class="text-teal-400 font-mono block mb-1">【破局机制与商业套利切口】</strong>按品牌空间而非评价条数定价，忙碌品牌不因收得多而多付钱；收集表单内嵌授权勾选与审核队列，解决评价能不能合法公开用的顾虑。切口是单一垂直人群的催评话术与展示模板，不做全平台大而全。</div></div>
+    </section>
+
+    <!-- 4-Step Execution Workflow (SOP) -->
+    <section class="rounded-2xl border border-brand-border bg-brand-surface/40 p-6 sm:p-7 space-y-4">
+      <h2 class="text-lg font-bold text-white flex items-center space-x-2 font-mono">
+        <span>🛠️</span>
+        <span>4 阶段落地实施 SOP</span>
+      </h2>
+      <div class="space-y-3">
+        
+        <div class="p-4 rounded-xl bg-slate-950/70 border border-brand-border/80 space-y-1.5">
+          <div class="flex items-center justify-between text-xs font-mono text-slate-400">
+            <span class="font-bold text-slate-200">阶段 01 · 锁定一个垂直人群</span>
+            <span class="px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-400 text-[10px] font-mono border border-emerald-500/20">逆向洞察</span>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed font-sans">先选教练、课程卖家或本地服务商一类，访谈 8 个正在手动催评的商家，记录催评话术、授权顾虑与展示位置。</p>
+          <div class="mt-2 text-xs font-mono text-emerald-300 flex items-center space-x-1.5"><span class="text-slate-500">🏁 阶段交付物:</span><span>单一人群需求规格与催评话术库</span></div>
+        </div>
+      
+        <div class="p-4 rounded-xl bg-slate-950/70 border border-brand-border/80 space-y-1.5">
+          <div class="flex items-center justify-between text-xs font-mono text-slate-400">
+            <span class="font-bold text-slate-200">阶段 02 · 收集审核展示闭环</span>
+            <span class="px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-400 text-[10px] font-mono border border-emerald-500/20">极速构建</span>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed font-sans">品牌链接免登录录制或填写，提交即进审核队列，批准后生成一行代码组件与评价墙页面；先做文字加视频直传，不做转码花活。</p>
+          <div class="mt-2 text-xs font-mono text-emerald-300 flex items-center space-x-1.5"><span class="text-slate-500">🏁 阶段交付物:</span><span>收集到展示的完整闭环 MVP</span></div>
+        </div>
+      
+        <div class="p-4 rounded-xl bg-slate-950/70 border border-brand-border/80 space-y-1.5">
+          <div class="flex items-center justify-between text-xs font-mono text-slate-400">
+            <span class="font-bold text-slate-200">阶段 03 · 按品牌空间定价</span>
+            <span class="px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-400 text-[10px] font-mono border border-emerald-500/20">商业闭环</span>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed font-sans">7 天试用承接验证，付费按品牌空间分档；评论导入先支持 CSV 与主流平台链接，同步频率写进套餐说明。</p>
+          <div class="mt-2 text-xs font-mono text-emerald-300 flex items-center space-x-1.5"><span class="text-slate-500">🏁 阶段交付物:</span><span>试用加订阅付费墙上线</span></div>
+        </div>
+      
+        <div class="p-4 rounded-xl bg-slate-950/70 border border-brand-border/80 space-y-1.5">
+          <div class="flex items-center justify-between text-xs font-mono text-slate-400">
+            <span class="font-bold text-slate-200">阶段 04 · 对比页与案例冷启</span>
+            <span class="px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-400 text-[10px] font-mono border border-emerald-500/20">渠道冷启</span>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed font-sans">做与成熟对手的功能对比页承接搜索，免费帮 10 个商家迁移现有评价换案例授权，案例页回链产品。</p>
+          <div class="mt-2 text-xs font-mono text-emerald-300 flex items-center space-x-1.5"><span class="text-slate-500">🏁 阶段交付物:</span><span>首批 20 个付费商家与 5 个公开案例</span></div>
+        </div>
+      
+      </div>
+    </section>
+
+    <!-- Pitfall Post-Mortem -->
+    <section class="rounded-2xl border border-rose-500/30 bg-rose-500/[0.03] p-6 sm:p-7 space-y-3">
+      <h2 class="text-lg font-bold text-rose-400 flex items-center space-x-2 font-mono">
+        <span>⚠️</span>
+        <span>避坑警戒与防范底线</span>
+      </h2>
+      <p class="text-sm text-rose-200/90 leading-relaxed font-sans">
+        评价公开必须有客户授权，表单要留授权勾选与撤回通道；不得伪造或筛选性只展示好评误导消费者，审核只应过滤违规内容；导入第三方平台评论须遵守各平台条款，避免抓取式同步被封。
+      </p>
+    </section>
+
+    <!-- Weaponry & Tool Stack -->
+    <section class="rounded-2xl border border-brand-border bg-brand-surface/40 p-6 sm:p-7 space-y-3">
+      <h2 class="text-lg font-bold text-white flex items-center space-x-2 font-mono">
+        <span>🧰</span>
+        <span>推荐工程与武器库工具链</span>
+      </h2>
+      <div class="flex flex-wrap gap-2">
+        
+          <span class="px-3 py-1.5 rounded-lg bg-slate-950 border border-brand-border text-xs font-mono text-emerald-400 font-medium">
+            # 浏览器免登录录制
+          </span>
+        
+          <span class="px-3 py-1.5 rounded-lg bg-slate-950 border border-brand-border text-xs font-mono text-emerald-400 font-medium">
+            # 审核队列与授权记录
+          </span>
+        
+          <span class="px-3 py-1.5 rounded-lg bg-slate-950 border border-brand-border text-xs font-mono text-emerald-400 font-medium">
+            # 一行代码嵌入组件
+          </span>
+        
+          <span class="px-3 py-1.5 rounded-lg bg-slate-950 border border-brand-border text-xs font-mono text-emerald-400 font-medium">
+            # Stripe 订阅
+          </span>
+        
+      </div>
+    </section>
+
+    <!-- High-Converting CTA Box -->
+    <section class="rounded-2xl border-2 border-emerald-500/40 bg-gradient-to-b from-emerald-500/10 via-brand-surface to-brand-surface p-6 sm:p-8 text-center space-y-4 shadow-xl shadow-emerald-500/10">
+      <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-400 text-xs font-mono font-bold">
+        <span>⚡</span>
+        <span>Stripe 官方安全收单 · 支付后秒级授权</span>
+      </div>
+      <h3 class="text-xl sm:text-2xl font-black text-white tracking-tight">
+        立即解锁该项目一手未脱敏源帖线索与开箱即用 AI 技能包
+      </h3>
+      <p class="text-xs sm:text-sm text-slate-300 max-w-xl mx-auto leading-relaxed">
+        包含创始人未经清洗的一手信源讨论贴、完整交付物架构图、实操 Prompt 库以及直接可导入 Cursor 和 Claude Code 的 SKILL.md 技能包。
+      </p>
+      
+      <div class="pt-2">
+        <a 
+          href="../../#storyproof-testimonial-collection-saas" 
+          class="w-full sm:w-auto inline-flex items-center justify-center space-x-2 px-6 sm:px-8 py-3.5 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-400 hover:from-emerald-400 hover:to-teal-300 text-slate-950 font-black text-sm tracking-wide shadow-lg shadow-emerald-500/20 transition-all cursor-pointer group"
+        >
+          <span>⚡ 前往实验室主站解锁完整项目</span>
+          <span class="font-mono group-hover:translate-x-1 transition-transform">➔</span>
+        </a>
+      </div>
+
+      <!-- Overseas Pricing Benchmark -->
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-950/80 border border-brand-border text-[11px] font-mono text-slate-300">
+        <span class="text-amber-400 font-bold">💡 对标海外商业情报库</span>
+        <span class="text-slate-600">·</span>
+        <span class="text-slate-400">BizPeel / Exploding Topics 年费 $300~$1,000+</span>
+        <span class="text-slate-600">·</span>
+        <span class="text-emerald-400 font-bold">MoneyLab VIP 仅零头 HK$299 买断全年</span>
+      </div>
+
+      <div class="flex items-center justify-center space-x-4 text-xs font-mono text-slate-400 pt-1">
+        <span>单篇买断：HK$29.90 (约 ¥27.5)</span>
+        <span>·</span>
+        <span>年度 VIP：HK$299 全库畅享</span>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-brand-border bg-[#060709] py-8 text-xs font-mono text-slate-500 text-center">
+    <div class="max-w-5xl mx-auto px-4 space-y-2">
+      <p>MoneyLab © 2026. All Solopreneur Playbooks Verified & Deconstructed.</p>
+      <div class="space-x-3 text-slate-400">
+        <a href="../../" class="hover:text-emerald-400 transition-colors">项目库</a>
+        <span>·</span>
+        <a href="https://m.ucncn.cn/sitemap.xml" class="hover:text-emerald-400 transition-colors">Sitemap</a>
+        <span>·</span>
+        <a href="https://ucncn.cn" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-400 transition-colors">UCNCN Portal ↗</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

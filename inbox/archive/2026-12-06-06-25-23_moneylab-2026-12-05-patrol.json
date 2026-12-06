@@ -1,0 +1,359 @@
+[
+  {
+    "id": "ml-20261205-001",
+    "title": "VectoSolve 式手工卖家矢量转换工具：位图一键转机器可读 SVG，按转换量收费",
+    "title_en": "VectoSolve-Style Craft Vector Converter: Raster Images to Machine-Ready SVG, Priced per Conversion",
+    "slug": "vectosolve-craft-vector-converter",
+    "category": "跨境与电商",
+    "prototype": "C",
+    "tags": [
+      "Cricut卖家",
+      "矢量转换",
+      "激光雕刻",
+      "刺绣文件",
+      "按量计费"
+    ],
+    "summary": "给 Cricut、激光雕刻和刺绣小卖家把 PNG/JPG 图片转成干净可切的 SVG 与机器格式文件，免费预览、付费下载，按转换量收订阅或单次费。对标 VectoSolve 经 TrustMRR/Stripe 核实 2026-11-24 MRR 1,617 美元、262 个订阅、近 30 天收入 2,669 美元、累计约 24,020 美元。",
+    "summary_en": "Converts PNG and JPG artwork into clean, cut-ready SVG and machine files for Cricut, laser and embroidery sellers, with free previews and paid downloads priced per conversion.",
+    "score": 65,
+    "rating_tier": "C",
+    "verdict": "收入经 Stripe 核实、客群与付费理由都具体，靠机器型号长尾页面吃搜索；复制者只宜先攻一类机器与一种材料，务实按小体量估算。",
+    "score_breakdown": {
+      "feasibility": 7,
+      "velocity": 6,
+      "ceiling": 6,
+      "reliability": 7
+    },
+    "metrics": {
+      "difficulty_stars": 2,
+      "tech_barrier": "★★☆☆☆ (2/5)",
+      "cycle_time": "2~4 周出 MVP",
+      "initial_cost": "$50~$200",
+      "startup_cost": "$50~$200",
+      "est_monthly_profit": "$600 ~ $1,800 / 月（复制者稳态，单类机器口径；对标方 MRR $1,617 为成熟读数，不作承诺）",
+      "revenue_model": "免费水印预览 + 单文件 $6.99 + Starter $7.99/月（25 次）/ Pro $14.99/月（100 次），年付 $49/$129"
+    },
+    "monetization_model": "免费水印预览 + 单文件 $6.99 + Starter $7.99/月（25 次）/ Pro $14.99/月（100 次），年付 $49/$129",
+    "core_thesis": {
+      "market_pain": "手工卖家拿到客户发来的 JPG 图标和照片，Cricut、激光机和刺绣机都读不了位图；手工描图要学 Illustrator 还费时，免费在线描图工具出的线条碎、颜色杂，进了机器软件还要再清理半天。卖家为省下每单 20~40 分钟清理时间付费，理由具体且可验证。",
+      "opportunity_arbitrage": "底层矢量化接口成本约每请求 1 美分量级，产品层按每文件约 0.15~0.32 美元收费，差价来自机器适配：按机型与材料出专用落地页、输出一色一层的可切文件、失败自动退额度。切口是只攻一类机器的搜索词矩阵，不做通用设计工具。"
+    },
+    "workflow_steps": [
+      {
+        "phase": "阶段 01",
+        "stage_tag": "逆向洞察",
+        "title": "锁定一类机器与材料",
+        "detail": "先选 Cricut 乙烯基或激光亚克力一类，收集该机型用户在社区贴出的失败描图样本，定颜色上限、最小线宽与输出格式清单。",
+        "deliverable": "单机型需求规格与 20 张真实测试图"
+      },
+      {
+        "phase": "阶段 02",
+        "stage_tag": "极速构建",
+        "title": "转换流水线 MVP",
+        "detail": "接入矢量化接口或自研描图，流水线做去噪、颜色合并、轮廓闭合与分层导出；免费水印预览，付费才给干净文件。",
+        "deliverable": "上传到分层 SVG 下载的完整闭环"
+      },
+      {
+        "phase": "阶段 03",
+        "stage_tag": "商业闭环",
+        "title": "按量计费与失败退额度",
+        "detail": "单文件买断承接偶发用户，订阅额度承接每周出货的卖家；转换失败自动退回额度，页面明示商用授权范围。",
+        "deliverable": "单次加订阅双轨计费上线"
+      },
+      {
+        "phase": "阶段 04",
+        "stage_tag": "渠道冷启",
+        "title": "机型长尾页冷启",
+        "detail": "按机型加材料组合批量做落地页承接搜索，在手工卖家社群发真实转换前后对比帖，收集失败样本迭代描图参数。",
+        "deliverable": "首批 30 名付费卖家与失败样本库"
+      }
+    ],
+    "pitfalls_to_avoid": "用户上传的图案可能涉及他人版权，须在条款中写明用户自备商用权利、平台只做格式转换；描图质量对复杂照片天然有限，须用免费预览先让用户确认再收费；接口成本随量上涨，订阅额度要设上限防薅。",
+    "tools": [
+      "矢量化 API 或自研描图",
+      "SVG 分层导出",
+      "Stripe 订阅与额度账本",
+      "机型长尾落地页"
+    ],
+    "source_url": "https://vectosolve.com/c/cricut-svg-converter",
+    "created_at": "2026-12-05",
+    "en": {
+      "title": "VectoSolve-Style Craft Vector Converter: Raster Images to Machine-Ready SVG, Priced per Conversion",
+      "category": "Cross-Border & E-Commerce",
+      "tags": [
+        "Cricut Sellers",
+        "Vector Conversion",
+        "Laser Cutting",
+        "Embroidery Files",
+        "Usage Pricing"
+      ],
+      "summary": "Converts PNG and JPG artwork into clean, cut-ready SVG and machine files for Cricut, laser and embroidery sellers, with free previews and paid downloads priced per conversion.",
+      "verdict": "Stripe-verified revenue with a specific buyer and a concrete reason to pay; replicators should start with one machine class and one material, at small-scale expectations.",
+      "metrics": {
+        "difficulty_stars": 2,
+        "tech_barrier": "★★☆☆☆ (2/5)",
+        "cycle_time": "2-4 weeks to MVP",
+        "initial_cost": "$50-$200",
+        "startup_cost": "$50-$200",
+        "est_monthly_profit": "$600 - $1,800 / mo (replicator steady state, single machine class)",
+        "revenue_model": "Free watermarked preview + $6.99 per file + Starter $7.99/mo (25 conversions) / Pro $14.99/mo (100 conversions)",
+        "clean_model": "Usage-based subscription"
+      },
+      "monetization_model": "Free watermarked preview + $6.99 per file + Starter $7.99/mo (25 conversions) / Pro $14.99/mo (100 conversions)",
+      "deep_dive": {
+        "opportunity": "Craft sellers receive JPG logos and photos that cutting, laser and embroidery machines cannot read. Manual tracing is slow and free tracers output messy paths. The wedge is machine-specific cleanup: color-capped layers, closed outlines and per-machine landing pages, priced per conversion against a low-cost vectorization backend.",
+        "workflow": [
+          "Phase 01: Pick one machine class and material; collect 20 real failing trace samples from seller communities.",
+          "Phase 02: Ship the conversion pipeline: denoise, color merge, outline closing and layered SVG export behind a free watermarked preview.",
+          "Phase 03: Add per-file purchase plus subscription credits; failed conversions refund credits automatically.",
+          "Phase 04: Launch machine-and-material landing pages and post before-and-after traces in seller communities."
+        ],
+        "risk_and_pitfalls": "Uploaded artwork may carry third-party rights; terms must place commercial-use responsibility on the uploader. Complex photos trace poorly, so the free preview must set expectations before payment. Cap subscription credits to control backend costs.",
+        "tools": [
+          "Vectorization API or in-house tracer",
+          "Layered SVG export",
+          "Stripe subscriptions and credit ledger",
+          "Machine long-tail landing pages"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ml-20261205-002",
+    "title": "StoryProof 式客户评价收集 SaaS：一条链接收视频评价，审核后贴到网站",
+    "title_en": "StoryProof-Style Testimonial Collection SaaS: One Link for Video Reviews, Approved Then Embedded",
+    "slug": "storyproof-testimonial-collection-saas",
+    "category": "出海/独立开发",
+    "prototype": "C",
+    "tags": [
+      "客户评价",
+      "社会证明",
+      "B2B SaaS",
+      "网站组件",
+      "订阅制"
+    ],
+    "summary": "给 SaaS、代理商和教练用一条品牌链接收集客户的视频与文字评价，导入各平台已有评论，审核通过后用一行代码贴到网站展示，客户为省去催评与拼凑截图的时间付订阅费。对标 StoryProof 经 TrustMRR/Stripe 核实 2026-12-05 MRR 4,845 美元、38 个订阅、近 30 天收入 5,617 美元、累计 9,531 美元。",
+    "summary_en": "Collects video and text testimonials through one branded link, imports existing platform reviews, and embeds approved stories on a website, sold as a flat subscription to SaaS teams, agencies and coaches.",
+    "score": 63,
+    "rating_tier": "C",
+    "verdict": "收入经 Stripe 核实且客单价健康，但累计收入尚浅、赛道已有成熟对手；复制者须切单一垂直人群并以审核与授权流程做差异。",
+    "score_breakdown": {
+      "feasibility": 6,
+      "velocity": 6,
+      "ceiling": 6,
+      "reliability": 7
+    },
+    "metrics": {
+      "difficulty_stars": 3,
+      "tech_barrier": "★★★☆☆ (3/5)",
+      "cycle_time": "4~6 周出 MVP",
+      "initial_cost": "$100~$300",
+      "startup_cost": "$100~$300",
+      "est_monthly_profit": "$800 ~ $2,500 / 月（复制者稳态，单一垂直人群口径；对标方 MRR $4,845 为成熟读数，不作承诺）",
+      "revenue_model": "订阅 Starter $29/月、Pro $49/月、Agency $149/月，7 天免费试用"
+    },
+    "monetization_model": "订阅 Starter $29/月、Pro $49/月、Agency $149/月，7 天免费试用",
+    "core_thesis": {
+      "market_pain": "小团队最缺可信的客户评价：手动催评没人回，截图拼凑显得假，各平台评论散落多处无法统一展示。现有工具要么按条收费越用越贵，要么只有文字没有视频，代理商还要为每个客户品牌重复折腾。",
+      "opportunity_arbitrage": "按品牌空间而非评价条数定价，忙碌品牌不因收得多而多付钱；收集表单内嵌授权勾选与审核队列，解决评价能不能合法公开用的顾虑。切口是单一垂直人群的催评话术与展示模板，不做全平台大而全。"
+    },
+    "workflow_steps": [
+      {
+        "phase": "阶段 01",
+        "stage_tag": "逆向洞察",
+        "title": "锁定一个垂直人群",
+        "detail": "先选教练、课程卖家或本地服务商一类，访谈 8 个正在手动催评的商家，记录催评话术、授权顾虑与展示位置。",
+        "deliverable": "单一人群需求规格与催评话术库"
+      },
+      {
+        "phase": "阶段 02",
+        "stage_tag": "极速构建",
+        "title": "收集审核展示闭环",
+        "detail": "品牌链接免登录录制或填写，提交即进审核队列，批准后生成一行代码组件与评价墙页面；先做文字加视频直传，不做转码花活。",
+        "deliverable": "收集到展示的完整闭环 MVP"
+      },
+      {
+        "phase": "阶段 03",
+        "stage_tag": "商业闭环",
+        "title": "按品牌空间定价",
+        "detail": "7 天试用承接验证，付费按品牌空间分档；评论导入先支持 CSV 与主流平台链接，同步频率写进套餐说明。",
+        "deliverable": "试用加订阅付费墙上线"
+      },
+      {
+        "phase": "阶段 04",
+        "stage_tag": "渠道冷启",
+        "title": "对比页与案例冷启",
+        "detail": "做与成熟对手的功能对比页承接搜索，免费帮 10 个商家迁移现有评价换案例授权，案例页回链产品。",
+        "deliverable": "首批 20 个付费商家与 5 个公开案例"
+      }
+    ],
+    "pitfalls_to_avoid": "评价公开必须有客户授权，表单要留授权勾选与撤回通道；不得伪造或筛选性只展示好评误导消费者，审核只应过滤违规内容；导入第三方平台评论须遵守各平台条款，避免抓取式同步被封。",
+    "tools": [
+      "浏览器免登录录制",
+      "审核队列与授权记录",
+      "一行代码嵌入组件",
+      "Stripe 订阅"
+    ],
+    "source_url": "https://trustmrr.com/startup/storyproof",
+    "created_at": "2026-12-05",
+    "en": {
+      "title": "StoryProof-Style Testimonial Collection SaaS: One Link for Video Reviews, Approved Then Embedded",
+      "category": "Micro-SaaS & Automation",
+      "tags": [
+        "Testimonials",
+        "Social Proof",
+        "B2B SaaS",
+        "Website Widgets",
+        "Subscription"
+      ],
+      "summary": "Collects video and text testimonials through one branded link, imports existing platform reviews, and embeds approved stories on a website, sold as a flat subscription to SaaS teams, agencies and coaches.",
+      "verdict": "Stripe-verified revenue at healthy price points, but cumulative revenue is still shallow and the category has mature rivals; replicators should serve one vertical with a clear consent and moderation flow.",
+      "metrics": {
+        "difficulty_stars": 3,
+        "tech_barrier": "★★★☆☆ (3/5)",
+        "cycle_time": "4-6 weeks to MVP",
+        "initial_cost": "$100-$300",
+        "startup_cost": "$100-$300",
+        "est_monthly_profit": "$800 - $2,500 / mo (replicator steady state, single vertical)",
+        "revenue_model": "Starter $29/mo, Pro $49/mo, Agency $149/mo, 7-day free trial",
+        "clean_model": "Flat SaaS subscription"
+      },
+      "monetization_model": "Starter $29/mo, Pro $49/mo, Agency $149/mo, 7-day free trial",
+      "deep_dive": {
+        "opportunity": "Small teams lack credible testimonials: manual requests go unanswered, screenshots look staged, and reviews sit scattered across platforms. Pricing per brand space instead of per testimonial, plus a consent checkbox and moderation queue, removes the two reasons buyers hesitate.",
+        "workflow": [
+          "Phase 01: Pick one vertical and interview eight merchants who chase reviews manually; record their request scripts and consent concerns.",
+          "Phase 02: Ship the loop: no-login recording link, moderation queue, one-line embed widget and a wall-of-love page.",
+          "Phase 03: Price by brand space with a 7-day trial; start imports with CSV and major platform links.",
+          "Phase 04: Publish comparison pages and migrate ten merchants free in exchange for public case studies."
+        ],
+        "risk_and_pitfalls": "Publishing a testimonial requires customer consent; keep a consent record and a withdrawal path. Never fabricate reviews or hide negative ones to mislead buyers. Respect each review platform's terms when importing.",
+        "tools": [
+          "Browser recording without login",
+          "Moderation queue with consent records",
+          "One-line embed widget",
+          "Stripe subscriptions"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ml-20261205-003",
+    "title": "Toolbox 式 Mac 离线工具包：100 多个本地小工具一次买断，不上传不订阅",
+    "title_en": "Toolbox-Style Offline Mac Utility Bundle: 100+ Local Tools for a One-Time Price, No Uploads or Subscription",
+    "slug": "toolbox-mac-offline-utility-bundle",
+    "category": "出海/独立开发",
+    "prototype": "B",
+    "tags": [
+      "Mac应用",
+      "离线工具",
+      "一次买断",
+      "隐私优先",
+      "一人公司"
+    ],
+    "summary": "把压视频、签 PDF、去背景、本地转写等 100 多个高频小工具装进一个原生 Mac 应用，全部在本机运行，不注册不上传，一次买断收费。对标 Toolbox 经 TrustMRR/Dodo Payments 核实 2026-12-01 近 30 天收入约 14,450 美元、累计约 18,689 美元、900 多名付费用户，2026-10-20 上线。",
+    "summary_en": "Bundles 100+ everyday utilities such as video compression, PDF signing, background removal and on-device transcription into one native Mac app that runs fully offline for a one-time price.",
+    "score": 68,
+    "rating_tier": "C",
+    "verdict": "收入经支付方核实且上线六周跑出真实付费量，但一次买断收入每月归零、须持续获新客；复制者应按单一职业人群做工具簇，稳态按启动高峰回落后的水平估算。",
+    "score_breakdown": {
+      "feasibility": 6,
+      "velocity": 8,
+      "ceiling": 6,
+      "reliability": 7
+    },
+    "metrics": {
+      "difficulty_stars": 3,
+      "tech_barrier": "★★★☆☆ (3/5)",
+      "cycle_time": "3~5 周出 MVP",
+      "initial_cost": "$99/年开发者账号起",
+      "startup_cost": "$99/年开发者账号起",
+      "est_monthly_profit": "$800 ~ $2,500 / 月（复制者稳态，单一职业工具簇口径；对标方近 30 天约 $14,450 为上线高峰读数，不作承诺）",
+      "revenue_model": "一次买断 $19（1 台）/ $29（3 台）/ $39（5 台），含更新，低收入地区购买力折扣"
+    },
+    "monetization_model": "一次买断 $19（1 台）/ $29（3 台）/ $39（5 台），含更新，低收入地区购买力折扣",
+    "core_thesis": {
+      "market_pain": "Mac 用户每周要为压视频、改 PDF、去背景等小事打开来路不明的上传网站，或为每个小功能单独买一个应用；文件传到陌生服务器既慢又让人不放心，订阅制小工具更是越订越多。与库内文件转换器案不同，本案卖点是跨品类工具簇打包与原生离线，而非单一格式转换。",
+      "opportunity_arbitrage": "把同一人群每周都用的 8~12 个小工具打成一个买断包，边际成本近零，信任卖点是文件不出本机；用公开构建过程与应用目录分发获客，不靠服务器与广告。切口是单一职业的工具簇，如会计、房产经纪或教师的敏感文件处理包。"
+    },
+    "workflow_steps": [
+      {
+        "phase": "阶段 01",
+        "stage_tag": "逆向洞察",
+        "title": "圈定职业工具簇",
+        "detail": "列出目标职业最近 30 天用过的单点工具与上传网站，圈出最高频的 8~12 个，读同类应用 2 星差评整理功能清单。",
+        "deliverable": "单职业工具簇清单与差评功能表"
+      },
+      {
+        "phase": "阶段 02",
+        "stage_tag": "极速构建",
+        "title": "原生离线 MVP",
+        "detail": "用原生框架做 20~30 个本地工具，文件处理全部在本机完成；接入公证、自动更新与离线许可证校验，不做账号系统。",
+        "deliverable": "可公证分发的离线工具包 MVP"
+      },
+      {
+        "phase": "阶段 03",
+        "stage_tag": "商业闭环",
+        "title": "买断定价与地区折扣",
+        "detail": "一次买断按设备数分档，低收入地区给购买力折扣，7 天退款写进购买页；支付走支持地区定价的收单方。",
+        "deliverable": "买断购买与许可证下发闭环"
+      },
+      {
+        "phase": "阶段 04",
+        "stage_tag": "渠道冷启",
+        "title": "公开构建与目录分发",
+        "detail": "在社交平台发真实处理大文件的录屏帖，上架应用目录与效率工具商店，收集用户点名要加的工具排进更新节奏。",
+        "deliverable": "首批 100 名付费用户与更新清单"
+      }
+    ],
+    "pitfalls_to_avoid": "一次买断收入每月归零，必须靠持续上新工具与口碑获新客，不能把上线高峰当稳态；系统厂商可能把个别工具做进操作系统，工具簇要避开系统原生功能正面重叠；离线许可证校验要防盗版但不能误伤正版用户。",
+    "tools": [
+      "原生桌面框架",
+      "系统公证与自动更新",
+      "离线许可证校验",
+      "支持地区定价的收单方"
+    ],
+    "source_url": "https://mactoolbox.app/",
+    "created_at": "2026-12-05",
+    "en": {
+      "title": "Toolbox-Style Offline Mac Utility Bundle: 100+ Local Tools for a One-Time Price, No Uploads or Subscription",
+      "category": "Micro-SaaS & Automation",
+      "tags": [
+        "Mac App",
+        "Offline Tools",
+        "One-Time Purchase",
+        "Privacy First",
+        "Solo Founder"
+      ],
+      "summary": "Bundles 100+ everyday utilities such as video compression, PDF signing, background removal and on-device transcription into one native Mac app that runs fully offline for a one-time price.",
+      "verdict": "Payment-verified revenue with real buyer volume six weeks after launch, but one-time pricing resets monthly and needs constant new buyers; replicators should build one profession's tool cluster and budget for post-launch decay.",
+      "metrics": {
+        "difficulty_stars": 3,
+        "tech_barrier": "★★★☆☆ (3/5)",
+        "cycle_time": "3-5 weeks to MVP",
+        "initial_cost": "From $99/yr developer account",
+        "startup_cost": "From $99/yr developer account",
+        "est_monthly_profit": "$800 - $2,500 / mo (replicator steady state, single profession cluster)",
+        "revenue_model": "One-time $19 (1 Mac) / $29 (3 Macs) / $39 (5 Macs), updates included, regional pricing",
+        "clean_model": "One-time purchase"
+      },
+      "monetization_model": "One-time $19 (1 Mac) / $29 (3 Macs) / $39 (5 Macs), updates included, regional pricing",
+      "deep_dive": {
+        "opportunity": "Mac users open sketchy upload sites or buy separate apps for weekly chores like compressing video, signing PDFs and removing backgrounds. Bundling one profession's 8-12 frequent tools into a native offline app sells trust: files never leave the machine, with near-zero running costs.",
+        "workflow": [
+          "Phase 01: List the target profession's last-30-day single-purpose tools and upload sites; mine 2-star reviews for the feature list.",
+          "Phase 02: Build 20-30 local tools in a native app with notarization, auto-update and offline license checks; no accounts.",
+          "Phase 03: Price one-time by device count with regional discounts and a 7-day refund on the purchase page.",
+          "Phase 04: Post screen recordings of ugly real jobs, list in app directories, and queue user-requested tools into updates."
+        ],
+        "risk_and_pitfalls": "One-time revenue resets every month; never annualize a launch spike. The OS vendor may absorb individual tools, so avoid head-on overlap with native features. License checks must stop casual copying without punishing paying users.",
+        "tools": [
+          "Native desktop framework",
+          "Notarization and auto-update",
+          "Offline license verification",
+          "Merchant of record with regional pricing"
+        ]
+      }
+    }
+  }
+]
