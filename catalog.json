@@ -1,9 +1,10 @@
 {
   "name": "MoneyLab Verified Blueprints Catalog",
   "site_url": "https://m.ucncn.cn/",
-  "updated_at": "2026-12-04",
-  "total_count": 47,
+  "updated_at": "2026-12-06",
+  "total_count": 48,
   "existing_slugs": [
+    "xiaohongshu-single-sku-digital-store",
     "laper-ai-screenwriting-studio",
     "marky-author-social-posts",
     "local-trades-website-hosting",
@@ -76,6 +77,27 @@
     "无代码模板资产"
   ],
   "projects": [
+    {
+      "id": "ml-20261205-061",
+      "slug": "xiaohongshu-single-sku-digital-store",
+      "title": "小红书单品虚拟资料店：单品配百篇笔记引流卖原创电子文档",
+      "category": "国内虚拟电商",
+      "tags": [
+        "小红书虚拟资料",
+        "单品店",
+        "笔记引流",
+        "电子文档",
+        "原创模板",
+        "内容电商"
+      ],
+      "score": 50,
+      "rating_tier": "60-",
+      "summary": "在小红书只卖一个原创电子文档单品，靠 400 多篇搜索型笔记持续引流成交；经营者自建工作台集中观察竞品选题与写稿，发布仍用手机人工完成。原案各月提现相加约 11 万元、7 月旺季单月接近 3 万元，均为提现口径而非扣除成本后的净利润，复制者稳态按月入 1,500~6,000 元务实测算。",
+      "monetization_model": "单品电子文档买断：引流款 ¥0.99~¥9.9 + 主力款 ¥9.9~¥49，笔记引流到店成交、自动发货（原案单品售价未公开，此为国内 C 端虚拟商品务实定价带）",
+      "est_monthly_profit": "¥1,500 ~ ¥6,000 / 月（复制者稳态单人口径；原案 7 月近 ¥30,000 为旺季提现额、非净利润，不作承诺）",
+      "landing_url_zh": "https://m.ucncn.cn/p/xiaohongshu-single-sku-digital-store/",
+      "landing_url_en": "https://m.ucncn.cn/en/p/xiaohongshu-single-sku-digital-store/"
+    },
     {
       "id": "ml-20261204-060",
       "slug": "laper-ai-screenwriting-studio",

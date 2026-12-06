@@ -1,0 +1,124 @@
+[
+  {
+    "id": "ml-20261205-061",
+    "title": "小红书单品虚拟资料店：单品配百篇笔记引流卖原创电子文档",
+    "title_en": "Single-SKU Xiaohongshu Digital Store: Hundreds of Notes Driving Sales of One Original Document Product",
+    "slug": "xiaohongshu-single-sku-digital-store",
+    "category": "国内虚拟电商",
+    "tags": [
+      "小红书虚拟资料",
+      "单品店",
+      "笔记引流",
+      "电子文档",
+      "原创模板",
+      "内容电商"
+    ],
+    "summary": "在小红书只卖一个原创电子文档单品，靠 400 多篇搜索型笔记持续引流成交；经营者自建工作台集中观察竞品选题与写稿，发布仍用手机人工完成。原案各月提现相加约 11 万元、7 月旺季单月接近 3 万元，均为提现口径而非扣除成本后的净利润，复制者稳态按月入 1,500~6,000 元务实测算。",
+    "summary_en": "A Xiaohongshu store selling a single original digital document, with 400+ search-oriented notes driving steady orders; the operator centralizes competitor-topic research and drafting in a small workbench while publishing manually by phone. Reported withdrawals total about CNY 110,000 with a peak July near CNY 30,000, which are gross withdrawals, not net profit.",
+    "score": 50,
+    "rating_tier": "60-",
+    "prototype": "D",
+    "verdict": "用户特批入选（原始 50 分，低于 60 分线）：门槛 7 / 见效 5 / 天花板 5 / 抗风险 3。收入为作者自述提现口径、未经第三方独立核实，7 月近 3 万元是暑假旺季表现，类目被回收与店铺退出的平台风险已实际发生。未触四大一票否决：买家为电子文档真实付费、核心收入不是卖课教变现、交付限定原创或已授权文件可合规经营；与库内 MBTI 人格报告（情绪型报告单品）及小红书 AI 工作台定制（服务项目费）在买家池、购买触发点与流量引擎上可区分，不属完全同款。按特批规则交付，分数不改高。",
+    "score_breakdown": {
+      "feasibility": 7,
+      "velocity": 5,
+      "ceiling": 5,
+      "reliability": 3
+    },
+    "metrics": {
+      "difficulty_stars": 3,
+      "tech_barrier": "★★★☆☆ (3/5)",
+      "cycle_time": "14~30 天（首个单品上架 + 首批 30 篇笔记验证）",
+      "initial_cost": "¥0~¥500（店铺按类目可能需保证金，另加基础写稿与制图工具）",
+      "startup_cost": "¥0~¥500",
+      "est_monthly_profit": "¥1,500 ~ ¥6,000 / 月（复制者稳态单人口径；原案 7 月近 ¥30,000 为旺季提现额、非净利润，不作承诺）",
+      "revenue_model": "单品电子文档买断：引流款 ¥0.99~¥9.9 + 主力款 ¥9.9~¥49，笔记引流到店成交、自动发货（原案单品售价未公开，此为国内 C 端虚拟商品务实定价带）"
+    },
+    "monetization_model": "单品电子文档买断：引流款 ¥0.99~¥9.9 + 主力款 ¥9.9~¥49，笔记引流到店成交、自动发货",
+    "core_thesis": {
+      "market_pain": "小红书用户习惯先搜再买：找简历模板、表格、字帖、学习资料等具体文件时，免费帖子给的是碎片和截图，真正能直接用的完整文件要么散落在评论区私信里、要么质量参差。买家愿意为整理好、能立刻用的电子文档付一杯奶茶钱，省去自己拼凑的时间；卖家若只靠一两篇笔记，流量断了订单就断了，单品店真正的瓶颈不是做文件，而是持续被搜到。",
+      "opportunity_arbitrage": "把流量做成资产而不是运气：只锁定一个可原创的文档单品，用 400 多篇围绕同一搜索需求的笔记持续承接长尾搜索，每篇笔记只解决一个具体小问题并指向同一商品；经营者把竞品观察、选题判断与写稿集中到自建工作台，省下反复翻笔记复制素材的时间，发布与终审仍人工完成以守平台规则。文件一次制作、多次售卖、边际成本趋近零，但必须把旺季提现与平时净利润分开算，并预留类目政策变动时迁移渠道的后路。"
+    },
+    "workflow_steps": [
+      {
+        "phase": "阶段 01",
+        "stage_tag": "逆向洞察",
+        "title": "锁定一个可原创单品与搜索需求",
+        "detail": "先选一个自己能原创交付的文档品类（如原创简历模板、办公表格、练字字帖、学习整理资料），在小红书搜核心词看前排笔记的咨询与成交信号，只看真实成交与追问，不看收藏数；确认类目当前可经营、文件不涉及他人版权与考试作弊内容。",
+        "deliverable": "单品需求规格：目标买家、核心搜索词、文件目录与定价带"
+      },
+      {
+        "phase": "阶段 02",
+        "stage_tag": "极速构建",
+        "title": "做出文件成品与选题工作台",
+        "detail": "先把单品文件做成可直接交付的成品（目录清楚、手机可打开、附使用说明），再用本技能包脚本建选题台账：记录竞品笔记的选题角度与互动信号，按搜索意图、痛点清晰度、原创可行性与季节性打分排序，写稿集中处理、发布人工完成。",
+        "deliverable": "可售文件成品 + 排序后的首批 30 个笔记选题"
+      },
+      {
+        "phase": "阶段 03",
+        "stage_tag": "商业闭环",
+        "title": "上架单品并跑通成交发货",
+        "detail": "按平台虚拟商品类目要求上架，商品页写清文件内容、格式、适用人群与退款规则，开启自动发货并自测下单全流程；定价落在 ¥9.9~¥49 主力带，用低价引流款验证点击到付款的真实转化，提现额、退款与平台扣费分开记账。",
+        "deliverable": "上架商品 + 自测订单跑通 + 分开记账的收入台账"
+      },
+      {
+        "phase": "阶段 04",
+        "stage_tag": "渠道冷启",
+        "title": "笔记矩阵放量与季节对冲",
+        "detail": "按选题台账节奏发布笔记，每篇只讲一个具体使用场景并自然指向单品，复盘哪类选题带来咨询与成交、淘汰只有收藏没有订单的角度；旺季前提前备稿，淡季用相邻需求选题对冲，同步把文件与选题资产备份到自有渠道，防类目回收时整店归零。",
+        "deliverable": "稳定的笔记发布节奏 + 按成交复盘的选题淘汰清单"
+      }
+    ],
+    "pitfalls_to_avoid": "合规与避坑底线：只卖原创或已获授权的文件，严禁搬运他人资料、盗版题库与代写作弊类内容；竞品观察只学选题角度、不抄文案与图片；发布人工完成，不用违规自动化刷量。平台类目政策会变，原案已实际发生类目被回收与店铺退出，须预留渠道迁移方案。账目上提现额不等于净利润，须扣平台扣费、退款、工具成本与人工时间，旺季数字不得当作平时水平宣传。",
+    "tools": [
+      "小红书店铺后台",
+      "本技能包选题与测算脚本",
+      "表格工具",
+      "AI 写稿辅助（人工终审）",
+      "文件排版工具"
+    ],
+    "source_url": "https://baiyalab.com/sidehustle/daily/2026-11-04/",
+    "created_at": "2026-12-05",
+    "en": {
+      "title": "Single-SKU Xiaohongshu Digital Store: Hundreds of Notes Driving Sales of One Original Document Product",
+      "category": "Pure Digital Assets",
+      "tags": [
+        "Xiaohongshu store",
+        "digital documents",
+        "single SKU",
+        "content traffic",
+        "original templates"
+      ],
+      "summary": "Sell one original digital document on Xiaohongshu and drive orders with hundreds of search-oriented notes; a small workbench centralizes topic research and drafting while publishing stays manual. Reported withdrawals of about CNY 110,000 in total are gross withdrawals, not net profit.",
+      "verdict": "Must-include special approval at the original score of 50, below the 60-point line: feasibility 7, velocity 5, ceiling 5, reliability 3. Revenue is author-reported withdrawals without third-party verification, the July peak is seasonal, and category-policy risk has already materialized; no veto is triggered when delivery is limited to original or licensed files.",
+      "metrics": {
+        "difficulty_stars": 3,
+        "tech_barrier": "3/5",
+        "cycle_time": "14-30 days to first SKU plus 30 test notes",
+        "initial_cost": "CNY 0-500 plus any category deposit",
+        "startup_cost": "CNY 0-500",
+        "est_monthly_profit": "CNY 1,500-6,000/mo steady state for a replicator; the reported July peak near CNY 30,000 is seasonal gross withdrawals, not a promise",
+        "revenue_model": "One-time document purchase: entry CNY 0.99-9.9 plus main SKU CNY 9.9-49, notes drive store orders with auto-delivery",
+        "clean_model": "Digital document sales"
+      },
+      "monetization_model": "One-time document purchase: entry CNY 0.99-9.9 plus main SKU CNY 9.9-49, notes drive store orders with auto-delivery",
+      "deep_dive": {
+        "opportunity": "Xiaohongshu users search before they buy: free posts offer fragments, while a complete ready-to-use file is worth a small payment. The wedge is turning traffic into an asset: one original document SKU backed by hundreds of notes, each answering one specific search need, with topic research centralized in a workbench and publishing kept manual to respect platform rules.",
+        "workflow": [
+          "Phase 01: Pick one original document category, verify real purchase signals in search results, and confirm the category is currently allowed.",
+          "Phase 02: Finish the sellable file, then rank 30 note topics with the bundled scoring script before drafting.",
+          "Phase 03: List the SKU with clear contents and refund terms, enable auto-delivery, and test the full order flow while booking withdrawals, refunds, and fees separately.",
+          "Phase 04: Publish notes on a steady cadence, keep only topics that produce orders, prepare seasonal content early, and back up assets for channel migration."
+        ],
+        "risk_and_pitfalls": "Sell only original or licensed files; never resell pirated materials or exam-cheating content. Study competitor topics without copying copy or images, and publish manually. Category rules can change and have already forced store exits in the source case, so keep a migration path. Withdrawals are not profit: deduct platform fees, refunds, tool costs, and labor time.",
+        "tools": [
+          "Xiaohongshu store console",
+          "Bundled topic and unit-economics script",
+          "Spreadsheet",
+          "AI drafting aid with human review",
+          "Document layout tool"
+        ]
+      }
+    }
+  }
+]
