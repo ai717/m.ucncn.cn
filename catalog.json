@@ -1,9 +1,10 @@
 {
   "name": "MoneyLab Verified Blueprints Catalog",
   "site_url": "https://m.ucncn.cn/",
-  "updated_at": "2026-12-06",
-  "total_count": 51,
+  "updated_at": "2026-12-09",
+  "total_count": 52,
   "existing_slugs": [
+    "web3forms-static-form-backend",
     "toolbox-mac-offline-utility-bundle",
     "storyproof-testimonial-collection-saas",
     "vectosolve-craft-vector-converter",
@@ -80,6 +81,26 @@
     "无代码模板资产"
   ],
   "projects": [
+    {
+      "id": "ml-20261209-087",
+      "slug": "web3forms-static-form-backend",
+      "title": "Web3Forms 式静态网站表单后端：一个 access key 把表单提交送进邮箱，按提交量订阅",
+      "category": "出海/独立开发",
+      "tags": [
+        "静态网站",
+        "表单后端",
+        "开发者工具",
+        "订阅制",
+        "无服务器"
+      ],
+      "score": 65,
+      "rating_tier": "C",
+      "summary": "给静态网站和 Jamstack 站长提供表单提交后端：表单里加一个 access key，提交直接发到邮箱，不用写服务器代码，免费档引流、按提交量与集成数收订阅费。对标 Web3Forms 经 TrustMRR 支付验证 2026-12-09 月营收约 44,757 美元、3,249 个付费订阅（营收非利润）；复制者只宜切一个建站生态或垂直人群小步验证，务实目标月入 800~2,500 美元。",
+      "monetization_model": "订阅制：免费 250 次/月 + Pro $15/月或 $149/年（10,000 次/月）+ Agency $39/月或 $399/年（20,000 次/月），另有 $49/年折扣档（2026-10 核实对标方定价）",
+      "est_monthly_profit": "$800 ~ $2,500 / 月（复制者稳态，单一建站生态口径；对标方月营收约 $44,757 为成熟流水、非利润，不作承诺）",
+      "landing_url_zh": "https://m.ucncn.cn/p/web3forms-static-form-backend/",
+      "landing_url_en": "https://m.ucncn.cn/en/p/web3forms-static-form-backend/"
+    },
     {
       "id": "ml-20261205-003",
       "slug": "toolbox-mac-offline-utility-bundle",
