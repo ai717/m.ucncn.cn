@@ -1,0 +1,125 @@
+[
+  {
+    "id": "ml-20261211-002",
+    "title": "Rybbit 式开源网站分析托管版：代码免费自托管，付费托管按 PV 分级收订阅",
+    "title_en": "Open-Source Web Analytics, Hosted: Free Code, Paid Hosting Priced by Pageviews",
+    "slug": "rybbit-open-source-web-analytics-hosted",
+    "category": "出海/独立开发",
+    "tags": [
+      "网站分析",
+      "开源",
+      "托管服务",
+      "订阅制",
+      "独立开发"
+    ],
+    "summary": "开源网站分析工具：代码免费可自托管，付费托管版按 PV 分级收费，提供流量与行为分析、漏斗、目标、用户路径与会话回放。对标 Rybbit 经 TrustMRR 支付验证 2026-12-10 月营收 10,134 美元、350 个付费订阅、累计 119,650 美元（营收非利润）；创始人 Bill Yang 自述 110 天建成，2026 年 2 月里程碑约 5,000 美元 MRR。复制者只宜切中小站长“不想自己搭 Umami、维护服务器”这个缝，务实目标月入 800~2,500 美元。",
+    "summary_en": "An open-source web analytics tool: the code is free to self-host, and the hosted version charges by pageview tier, with traffic and behavior analytics, funnels, goals, user paths and session replay. The benchmark, Rybbit, shows $10,134/month in TrustMRR payment-verified revenue from 350 paying subscriptions and $119,650 cumulative as of 2026-12-10 (revenue, not profit); founder Bill Yang built it in 110 days and reached about $5,000 MRR in February 2026. A copycat should serve small site owners who do not want to self-host Umami and maintain a server, targeting $800-$2,500/month.",
+    "score": 65,
+    "rating_tier": "C",
+    "prototype": "C",
+    "verdict": "C 级值得观察：收入经 TrustMRR 支付验证、开源代码免费带来信任与获客、付费理由具体（省自建与维护成本）；但同类竞品多（Umami、Plausible、Fathom）、免费自托管会分流付费用户、获客依赖 Reddit / Hacker News / Product Hunt，复制者必须切中小站长，靠托管省心与诚实对比页吃搜索流量。",
+    "score_breakdown": {
+      "feasibility": 7,
+      "velocity": 7,
+      "ceiling": 6,
+      "reliability": 6
+    },
+    "metrics": {
+      "difficulty_stars": 3,
+      "tech_barrier": "★★★☆☆ (3/5)",
+      "cycle_time": "4~8 周出 MVP",
+      "initial_cost": "$50~$200",
+      "startup_cost": "$50~$200",
+      "est_monthly_profit": "$800 ~ $2,500 / 月（复制者稳态，中小站长口径；对标方月营收 10,134 美元为成熟流水、非利润，不作承诺）",
+      "revenue_model": "订阅制：代码免费自托管；付费托管按 PV 分级，年付折合 13 或 26 美元/月（10 万 PV 档）"
+    },
+    "monetization_model": "订阅制：代码免费自托管；付费托管按 PV 分级，年付折合 13 或 26 美元/月（10 万 PV 档）",
+    "core_thesis": {
+      "market_pain": "中小站长想知道访客从哪来、在站内做了什么、哪一步流失了，却不想装 Google Analytics（重、隐私争议大），也不想自己搭 Umami 并长期维护服务器、数据库与升级。市面上的 Plausible、Fathom 虽轻量，但按量收费且代码不开源，站长对数据主权与长期价格没有安全感。",
+      "opportunity_arbitrage": "切口是“开源代码免费 + 付费托管省维护”：代码开源建立信任与社区传播，免费自托管吸量，付费托管收“不想自己搭服务器”的钱。复制者不必正面打全功能，只做流量与行为分析、漏斗、目标、用户路径、会话回放这组核心功能，用诚实对比页（开源与否、价格、PV 上限逐项可核验）吃搜索流量，在 Reddit、Hacker News、Product Hunt 讲 110 天建成与收入里程碑的故事获客。"
+    },
+    "workflow_steps": [
+      {
+        "phase": "阶段 01",
+        "stage_tag": "逆向洞察",
+        "title": "锁定中小站长与不想自托管的痛点",
+        "detail": "只选一类用户起步，例如独立博客、文档站或小电商站长。访谈 10 位目标用户：现在用什么分析工具、是否自己搭过 Umami、维护上最烦什么、愿意为托管付多少钱。没有“不想自己维护服务器”的真实痛点就不做。",
+        "deliverable": "单一用户画像与托管付费意愿清单"
+      },
+      {
+        "phase": "阶段 02",
+        "stage_tag": "极速构建",
+        "title": "事件采集与核心看板 MVP",
+        "detail": "最小闭环：一段轻量 JS 采集脚本上报页面浏览与事件，服务端按站点聚合 PV、独立访客、来源与热门页面，做漏斗、目标与用户路径三块看板。先只做分析，不做会话回放。",
+        "deliverable": "可接入真实站点并出核心看板的 MVP"
+      },
+      {
+        "phase": "阶段 03",
+        "stage_tag": "商业闭环",
+        "title": "按 PV 分级订阅与自托管分流",
+        "detail": "接入 Stripe 或 Paddle 订阅：免费档限 PV 与数据保留天数，付费档按 PV 分级解锁更长保留期、漏斗与会话回放。代码保持开源，托管版明确写清“付的是服务器、维护与备份的钱”，超量先提醒再限流，绝不静默丢数据。",
+        "deliverable": "订阅收费闭环与用量提醒机制"
+      },
+      {
+        "phase": "阶段 04",
+        "stage_tag": "渠道冷启",
+        "title": "开源传播与对比页验证",
+        "detail": "把代码开源到 GitHub，写可直接复制的接入文档与示例；做与 Umami、Plausible、Fathom 的诚实对比页（开源与否、价格、PV 上限逐项可核验）；在 Reddit、Hacker News、Product Hunt 发布建成故事，招募 10 个真实站点免费接入，记录留存与付费转化。60 天拿不到 20 个付费用户就复盘定价与获客渠道。",
+        "deliverable": "10 个真实站点接入数据与首批付费转化"
+      }
+    ],
+    "pitfalls_to_avoid": "对标方月营收 10,134 美元是 TrustMRR 支付验证的流水、不是利润，利润率未披露，350 个订阅对应客单价约 29 美元/月；免费自托管会分流一部分付费用户，定价必须让托管的省心价值大于自托管成本。获客依赖 Reddit、Hacker News、Product Hunt 的社区曝光，流量不稳定，不能只靠一次上榜。分析脚本涉及访客隐私与数据主权：须有数据保留期限、删除机制与隐私条款，默认不采集个人身份信息，不得拿访客数据做营销或转售。",
+    "tools": [
+      "Python",
+      "FastAPI",
+      "ClickHouse",
+      "PostgreSQL",
+      "Stripe",
+      "Docker"
+    ],
+    "source_url": "https://www.launchvault.ca/app/story/rybbit/",
+    "created_at": "2026-12-11",
+    "en": {
+      "title": "Open-Source Web Analytics, Hosted: Free Code, Paid Hosting Priced by Pageviews",
+      "category": "Micro-SaaS & Developer Tools",
+      "tags": [
+        "Web Analytics",
+        "Open Source",
+        "Hosted Service",
+        "Subscription",
+        "Indie Hacking"
+      ],
+      "summary": "An open-source web analytics tool: the code is free to self-host, and the hosted version charges by pageview tier, with traffic and behavior analytics, funnels, goals, user paths and session replay. The benchmark, Rybbit, shows $10,134/month in TrustMRR payment-verified revenue from 350 paying subscriptions and $119,650 cumulative as of 2026-12-10 (revenue, not profit); founder Bill Yang built it in 110 days and reached about $5,000 MRR in February 2026. A copycat should serve small site owners who do not want to self-host Umami and maintain a server, targeting $800-$2,500/month.",
+      "verdict": "C tier, worth watching: payment-verified revenue, open-source code that builds trust and acquisition, and a concrete reason to pay for hosting; but rivals such as Umami, Plausible and Fathom are many, free self-hosting diverts some paying users, and acquisition depends on Reddit, Hacker News and Product Hunt, so a copycat must specialize in small site owners and win on hassle-free hosting and honest comparison pages.",
+      "metrics": {
+        "difficulty_stars": 3,
+        "tech_barrier": "★★★☆☆ (3/5)",
+        "cycle_time": "4-8 Weeks to MVP",
+        "initial_cost": "$50-$200",
+        "startup_cost": "$50-$200",
+        "est_monthly_profit": "$800 - $2,500 / mo (copycat steady state, small site owners; benchmark revenue $10,134/mo is mature top line, not profit)",
+        "revenue_model": "Subscription: code free to self-host; hosted plans by pageview tier, $13 or $26/mo billed annually (100k pageviews tier)",
+        "clean_model": "Subscription"
+      },
+      "monetization_model": "Subscription: code free to self-host; hosted plans by pageview tier, $13 or $26/mo billed annually (100k pageviews tier)",
+      "deep_dive": {
+        "opportunity": "Small site owners want to know where visitors come from, what they do on site, and where they drop off, without heavy Google Analytics or the burden of self-hosting Umami and maintaining servers, databases and upgrades. Plausible and Fathom are lightweight but closed-source and usage-priced, leaving owners uneasy about data ownership and long-term pricing. The wedge is free open-source code plus paid hosting that saves maintenance: the code builds trust and community distribution, free self-hosting acquires users, and hosting charges owners who do not want to run a server. Build traffic and behavior analytics, funnels, goals, user paths and session replay, win search traffic with honest comparison pages, and acquire users by telling the 110-day build story on Reddit, Hacker News and Product Hunt.",
+        "workflow": [
+          "Phase 01: Pick one user group such as indie blogs, docs sites or small shops; interview 10 owners about their current analytics tool, self-hosting pain and willingness to pay for hosting.",
+          "Phase 02: Build the MVP: a lightweight JS snippet reporting pageviews and events, server-side aggregation of pageviews, unique visitors, referrers and top pages, plus funnel, goal and user-path dashboards.",
+          "Phase 03: Add Stripe or Paddle subscriptions priced by pageview tier, with free limits on pageviews and retention; keep the code open source and state clearly that hosting fees pay for servers, maintenance and backups; warn before throttling, never silently drop data.",
+          "Phase 04: Open-source the code on GitHub, publish copy-paste docs and honest comparison pages against Umami, Plausible and Fathom, launch the build story on Reddit, Hacker News and Product Hunt, and onboard 10 real sites to measure retention and conversion."
+        ],
+        "risk_and_pitfalls": "Benchmark revenue is payment-verified top line, not profit, and 350 subscriptions imply about $29/month average revenue per user; free self-hosting diverts some paying users, so hosted pricing must clearly beat the cost of self-hosting. Acquisition depends on community exposure on Reddit, Hacker News and Product Hunt and is uneven, so do not rely on a single launch. The tracking snippet touches visitor privacy and data ownership: set retention limits, deletion and a clear privacy policy, do not collect personal identity by default, and never market or resell visitor data.",
+        "tools": [
+          "Python",
+          "FastAPI",
+          "ClickHouse",
+          "PostgreSQL",
+          "Stripe",
+          "Docker"
+        ]
+      }
+    }
+  }
+]

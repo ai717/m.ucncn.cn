@@ -1,0 +1,127 @@
+[
+  {
+    "id": "ml-20261211-001",
+    "title": "StoryShort 式无脸短视频自动化：输一个主题自动出成片并跨平台排期发布，按月订阅收费",
+    "title_en": "StoryShort-Style Faceless Short Video Automation: One Topic In, Finished Videos Out Across TikTok, YouTube and Instagram",
+    "slug": "storyshort-faceless-short-video-automation",
+    "category": "出海/独立开发",
+    "tags": [
+      "无脸短视频",
+      "AI视频生成",
+      "自动化发布",
+      "订阅制",
+      "内容出海"
+    ],
+    "summary": "无脸短视频自动生成与排期：输入一个主题，自动生成脚本、分镜、固定角色、配音与字幕并成片，自动发布到 TikTok、YouTube、Instagram。对标 StoryShort 经 TrustMRR 支付验证 2026-12-03 月营收 20,679 美元、374 个订阅、累计营收 622,708 美元（营收非利润）；创始人 Samuel Rondot 为法国前验光师、无编程背景，2024 年 8 月上线，约 2 周做出 MVP。复制者宜切一个垂直题材做小步验证，务实目标月入 800~3,000 美元。",
+    "summary_en": "Faceless short-video automation: type one topic and get a finished video with script, scenes, a consistent character, voiceover and subtitles, auto-published to TikTok, YouTube and Instagram.",
+    "score": 63,
+    "rating_tier": "C",
+    "prototype": "C",
+    "verdict": "C 级值得观察：收入经 TrustMRR 支付验证、付费理由具体（省脚本、剪辑、配音与多平台发布的整条流水线）；但 2026 年 1 月月收入峰值 44,459 美元后回落至 10 月约 21,500 美元，增长已见顶，且生成成本与平台政策双重挤压，复制者必须切单一垂直题材、靠免费工具页吃搜索流量。",
+    "score_breakdown": {
+      "feasibility": 6,
+      "velocity": 7,
+      "ceiling": 7,
+      "reliability": 5
+    },
+    "metrics": {
+      "difficulty_stars": 3,
+      "tech_barrier": "★★★☆☆ (3/5)",
+      "cycle_time": "4~8 周出 MVP",
+      "initial_cost": "$200~$500",
+      "startup_cost": "$200~$500",
+      "est_monthly_profit": "$800 ~ $3,000 / 月（复制者稳态，单一垂直题材口径；对标方月营收约 $20,679 为成熟流水、非利润，不作承诺）",
+      "revenue_model": "订阅制：Starter $39/月、Growth $69/月、Influencer $129/月、Ultra $199/月，年付约 6 折（2026-12 核实对标方定价）"
+    },
+    "monetization_model": "订阅制：Starter $39/月、Growth $69/月、Influencer $129/月、Ultra $199/月，年付约 6 折",
+    "core_thesis": {
+      "market_pain": "短视频是今天最便宜的流量，但一个人做号要同时干五件事：想选题、写脚本、做分镜、剪辑配音加字幕、再一个个平台手动发布。普通人没有剪辑能力、也没有每天发片的时间，想做账号只能外包或放弃；外包一条成片几十到几百美元，更新频率一掉，账号就起不来。",
+      "opportunity_arbitrage": "切口是把整条流水线收进一个输入框：用户只给一个主题，系统自动出脚本、分镜、固定角色形象、配音与字幕并合成成片，再按排期自动发到 TikTok、YouTube、Instagram。复制者不必正面打通用生成，只切一个垂直题材（如历史故事、冷知识、财经科普），用该题材的免费工具页与模板库吃搜索流量，订阅按生成量与发布号数分档收费。"
+    },
+    "workflow_steps": [
+      {
+        "phase": "阶段 01",
+        "stage_tag": "逆向洞察",
+        "title": "抄竞品广告路径验证付费意愿",
+        "detail": "学对标方做法：先不写产品，复制同类竞品的 Facebook 广告落地页路径，投小额广告看有没有人愿意留邮箱、点进定价页。访谈 10 位想做短视频账号的人：现在怎么做片、卡在哪一步、愿意为自动成片付多少钱。没有真实付费意愿就不做产品。",
+        "deliverable": "广告点击与留资数据 + 10 人访谈的付费意愿清单"
+      },
+      {
+        "phase": "阶段 02",
+        "stage_tag": "极速构建",
+        "title": "一主题出成片的最小闭环 MVP",
+        "detail": "最小闭环：输入一个主题，生成 5 镜分镜脚本、固定角色描述、配音文本与 SRT 字幕，调用现成视频生成与语音接口合成成片，先只做单平台手动导出。固定角色一致性与字幕准确率是第一道验收线，成片质量不过关就不扩功能。",
+        "deliverable": "输入主题即可输出可发布成片的 MVP"
+      },
+      {
+        "phase": "阶段 03",
+        "stage_tag": "商业闭环",
+        "title": "按生成量订阅与跨平台自动发布",
+        "detail": "接入 Stripe 或 Paddle 订阅：四档按月生成视频数、同时发布账号数与画质分档，年付给折扣。接通 TikTok、YouTube、Instagram 官方发布接口做自动排期，发布失败自动重试并通知用户。生成成本按视频数计价，定价必须覆盖单条生成成本再留利润。",
+        "deliverable": "订阅收费闭环与三平台自动发布排期"
+      },
+      {
+        "phase": "阶段 04",
+        "stage_tag": "渠道冷启",
+        "title": "免费工具页 SEO 与联盟分销验证",
+        "detail": "为所选垂直题材做 50 个免费工具页与模板页（如脚本生成器、字幕下载器）吃搜索流量；上线联盟计划，给 30% 终身分成的分销者。60 天拿不到 20 个付费订阅就复盘题材与定价，不靠降价续命。",
+        "deliverable": "免费工具页流量数据与首批 20 个付费订阅"
+      }
+    ],
+    "pitfalls_to_avoid": "对标方月营收约 20,679 美元是 TrustMRR 支付验证的流水、不是利润；2026 年 1 月峰值 44,459 美元后回落至 10 月约 21,500 美元，收入已见顶回落，复制者不得按峰值做收入预期。创始人自述运行成本约 5,000 美元/月未经核实，不得当作定价依据。2025-12-18 起对标方挂牌出售、要价 120 万美元，本身就是增长见顶的信号。生成成本随视频量线性上涨，定价必须按单条成本核算；平台对自动化发布与 AI 生成内容有政策风险，须留人工审核开关，不得全自动违规发布。与库内项目切口不同：ReelFarm 是 TikTok 图文轮播自动化（模板+多号排期，不生成视频）；ML-0086 JayMaker 是 AI 视频 Agent（多模型生成+编辑器一键发布，2026-12-09 已 53 分淘汰）；StoryShort 是从文字提示完整生成视频（非轮播图）并跨 TikTok、YouTube、Instagram 自动发布，三者切口不同，不构成撞车。",
+    "tools": [
+      "Python",
+      "OpenAI API",
+      "ElevenLabs",
+      "FFmpeg",
+      "TikTok API",
+      "YouTube API",
+      "Stripe"
+    ],
+    "source_url": "https://opcreport.cn/opc-report-2026-12-06-1650/",
+    "created_at": "2026-12-11",
+    "en": {
+      "title": "StoryShort-Style Faceless Short Video Automation: One Topic In, Finished Videos Out Across TikTok, YouTube and Instagram",
+      "category": "Micro-SaaS & Automation",
+      "tags": [
+        "Faceless Short Video",
+        "AI Video Generation",
+        "Auto Publishing",
+        "Subscription",
+        "Content Automation"
+      ],
+      "summary": "Faceless short-video automation: type one topic and get a finished video with script, scenes, a consistent character, voiceover and subtitles, auto-published to TikTok, YouTube and Instagram. The benchmark, StoryShort, shows $20,679/month in TrustMRR payment-verified revenue from 374 subscriptions as of 2026-12-03, with $622,708 in cumulative revenue (revenue, not profit); a copycat should serve one vertical niche and target $800-$3,000/month.",
+      "verdict": "C tier, worth watching: payment-verified revenue and a concrete reason to pay, but monthly revenue peaked at $44,459 in January 2026 and fell to about $21,500 by October, so a copycat must specialize in one vertical and win search traffic with free tool pages.",
+      "metrics": {
+        "difficulty_stars": 3,
+        "tech_barrier": "★★★☆☆ (3/5)",
+        "cycle_time": "4-8 Weeks to MVP",
+        "initial_cost": "$200-$500",
+        "startup_cost": "$200-$500",
+        "est_monthly_profit": "$800 - $3,000 / mo (copycat steady state, one vertical niche; benchmark revenue about $20,679/mo is mature top line, not profit)",
+        "revenue_model": "Subscription: Starter $39/mo, Growth $69/mo, Influencer $129/mo, Ultra $199/mo, annual billing about 40% off",
+        "clean_model": "Subscription"
+      },
+      "monetization_model": "Subscription: Starter $39/mo, Growth $69/mo, Influencer $129/mo, Ultra $199/mo, annual billing about 40% off",
+      "deep_dive": {
+        "opportunity": "Short video is the cheapest traffic today, but one person running a channel must do five jobs at once: pick topics, write scripts, storyboard, edit with voiceover and subtitles, then publish manually on every platform. Most people lack editing skills and daily posting time, and outsourcing each finished video costs tens to hundreds of dollars, so channels stall. The wedge is one input box for the whole pipeline: one topic in, script, scenes, a consistent character, voiceover, subtitles and a finished video out, auto-scheduled across TikTok, YouTube and Instagram. Specialize in one vertical such as history stories or finance explainers, win search traffic with free tool pages, and charge by video volume and connected accounts.",
+        "workflow": [
+          "Phase 01: Validate willingness to pay before building, the way the benchmark did: copy a rival faceless-video tool's Facebook ad funnel, run a small budget, and measure email signups and pricing-page clicks; interview 10 aspiring creators about where they get stuck and what they would pay for automated finished videos.",
+          "Phase 02: Build the MVP: one topic produces a 5-scene storyboard, a fixed character description, voiceover text and SRT subtitles, then renders a finished video through off-the-shelf video and voice APIs, with manual export to one platform first. Character consistency and subtitle accuracy are the first acceptance bar.",
+          "Phase 03: Add Stripe or Paddle subscriptions in four tiers gated by monthly videos, connected accounts and resolution, with annual billing discounted; connect official TikTok, YouTube and Instagram publishing APIs for auto-scheduling with retries and failure alerts. Price per video above unit generation cost.",
+          "Phase 04: Publish about 50 free tool pages for the chosen vertical to win search traffic, and launch an affiliate program paying 30% lifetime commission. If 20 paying subscriptions do not arrive in 60 days, revisit the niche and pricing instead of discounting."
+        ],
+        "risk_and_pitfalls": "Benchmark revenue is payment-verified top line, not profit, and it peaked at $44,459 in January 2026 before falling to about $21,500 in October, so never forecast from the peak. The founder's self-reported running cost of about $5,000/month is unverified and must not anchor pricing. The business has been listed for sale since 2025-12-18 at a $1.2M asking price, itself a sign of plateaued growth. Generation cost scales linearly with video volume, so price per video above unit cost. Platforms restrict automated posting and AI-generated content, so keep a human review switch and never publish in violation. Different from in-library projects: ReelFarm automates TikTok image-carousel posts with templates and multi-account scheduling and does not generate video; ML-0086 JayMaker is an AI video agent with multi-model generation and one-click publishing from an editor, already rejected at 53 points on 2026-12-09; StoryShort generates complete videos from a text prompt and auto-publishes across TikTok, YouTube and Instagram.",
+        "tools": [
+          "Python",
+          "OpenAI API",
+          "ElevenLabs",
+          "FFmpeg",
+          "TikTok API",
+          "YouTube API",
+          "Stripe"
+        ]
+      }
+    }
+  }
+]

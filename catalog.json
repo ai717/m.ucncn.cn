@@ -1,9 +1,12 @@
 {
   "name": "MoneyLab Verified Blueprints Catalog",
   "site_url": "https://m.ucncn.cn/",
-  "updated_at": "2026-12-09",
-  "total_count": 52,
+  "updated_at": "2026-12-11",
+  "total_count": 55,
   "existing_slugs": [
+    "storyshort-faceless-short-video-automation",
+    "soundboost-ai-music-mastering",
+    "rybbit-open-source-web-analytics-hosted",
     "web3forms-static-form-backend",
     "toolbox-mac-offline-utility-bundle",
     "storyproof-testimonial-collection-saas",
@@ -81,6 +84,66 @@
     "无代码模板资产"
   ],
   "projects": [
+    {
+      "id": "ml-20261211-001",
+      "slug": "storyshort-faceless-short-video-automation",
+      "title": "StoryShort 式无脸短视频自动化：输一个主题自动出成片并跨平台排期发布，按月订阅收费",
+      "category": "出海/独立开发",
+      "tags": [
+        "无脸短视频",
+        "AI视频生成",
+        "自动化发布",
+        "订阅制",
+        "内容出海"
+      ],
+      "score": 63,
+      "rating_tier": "C",
+      "summary": "无脸短视频自动生成与排期：输入一个主题，自动生成脚本、分镜、固定角色、配音与字幕并成片，自动发布到 TikTok、YouTube、Instagram。对标 StoryShort 经 TrustMRR 支付验证 2026-12-03 月营收 20,679 美元、374 个订阅、累计营收 622,708 美元（营收非利润）；创始人 Samuel Rondot 为法国前验光师、无编程背景，2024 年 8 月上线，约 2 周做出 MVP。复制者宜切一个垂直题材做小步验证，务实目标月入 800~3,000 美元。",
+      "monetization_model": "订阅制：Starter $39/月、Growth $69/月、Influencer $129/月、Ultra $199/月，年付约 6 折（2026-12 核实对标方定价）",
+      "est_monthly_profit": "$800 ~ $3,000 / 月（复制者稳态，单一垂直题材口径；对标方月营收约 $20,679 为成熟流水、非利润，不作承诺）",
+      "landing_url_zh": "https://m.ucncn.cn/p/storyshort-faceless-short-video-automation/",
+      "landing_url_en": "https://m.ucncn.cn/en/p/storyshort-faceless-short-video-automation/"
+    },
+    {
+      "id": "ml-20261211-003",
+      "slug": "soundboost-ai-music-mastering",
+      "title": "SoundBoost 式 AI 音乐母带工具：自然语言描述想要的声音，几秒出母带，按月订阅",
+      "category": "出海/独立开发",
+      "tags": [
+        "AI 音乐",
+        "母带处理",
+        "音频工具",
+        "订阅制",
+        "独立开发"
+      ],
+      "score": 63,
+      "rating_tier": "C",
+      "summary": "AI 音乐母带工具：上传曲目，用自然语言描述想要的声音或粘贴 Spotify 参考曲，几秒完成母带；另含分轨、去人声、视觉生成与音乐视频生成，支持网页、iOS、Android。对标 SoundBoost 经 TrustMRR 支付验证 2026-12-01 月营收约 37,100 美元、约 3,100 个订阅，2026-12-03 再读月营收 39,200 美元（营收非利润）；创始人单人运营、零广告只靠口碑，复制者只宜切一个音乐人细分人群小步验证，务实目标月入 500~2,000 美元。",
+      "monetization_model": "订阅制：Pro $4.99/月；Unlimited $16/月或 $48/年；Unlimited Plus $24/月或 $72/年（2026-12 核实对标方定价）",
+      "est_monthly_profit": "$500 ~ $2,000 / 月（复制者稳态，单一音乐人细分人群口径；对标方月营收约 $37,100~$39,200 为成熟流水、非利润，不作承诺）",
+      "landing_url_zh": "https://m.ucncn.cn/p/soundboost-ai-music-mastering/",
+      "landing_url_en": "https://m.ucncn.cn/en/p/soundboost-ai-music-mastering/"
+    },
+    {
+      "id": "ml-20261211-002",
+      "slug": "rybbit-open-source-web-analytics-hosted",
+      "title": "Rybbit 式开源网站分析托管版：代码免费自托管，付费托管按 PV 分级收订阅",
+      "category": "出海/独立开发",
+      "tags": [
+        "网站分析",
+        "开源",
+        "托管服务",
+        "订阅制",
+        "独立开发"
+      ],
+      "score": 65,
+      "rating_tier": "C",
+      "summary": "开源网站分析工具：代码免费可自托管，付费托管版按 PV 分级收费，提供流量与行为分析、漏斗、目标、用户路径与会话回放。对标 Rybbit 经 TrustMRR 支付验证 2026-12-10 月营收 10,134 美元、350 个付费订阅、累计 119,650 美元（营收非利润）；创始人 Bill Yang 自述 110 天建成，2026 年 2 月里程碑约 5,000 美元 MRR。复制者只宜切中小站长“不想自己搭 Umami、维护服务器”这个缝，务实目标月入 800~2,500 美元。",
+      "monetization_model": "订阅制：代码免费自托管；付费托管按 PV 分级，年付折合 13 或 26 美元/月（10 万 PV 档）",
+      "est_monthly_profit": "$800 ~ $2,500 / 月（复制者稳态，中小站长口径；对标方月营收 10,134 美元为成熟流水、非利润，不作承诺）",
+      "landing_url_zh": "https://m.ucncn.cn/p/rybbit-open-source-web-analytics-hosted/",
+      "landing_url_en": "https://m.ucncn.cn/en/p/rybbit-open-source-web-analytics-hosted/"
+    },
     {
       "id": "ml-20261209-087",
       "slug": "web3forms-static-form-backend",

@@ -1,5 +1,376 @@
 [
   {
+    "id": "ml-20261211-001",
+    "title": "StoryShort 式无脸短视频自动化：输一个主题自动出成片并跨平台排期发布，按月订阅收费",
+    "title_en": "StoryShort-Style Faceless Short Video Automation: One Topic In, Finished Videos Out Across TikTok, YouTube and Instagram",
+    "slug": "storyshort-faceless-short-video-automation",
+    "category": "出海/独立开发",
+    "tags": [
+      "无脸短视频",
+      "AI视频生成",
+      "自动化发布",
+      "订阅制",
+      "内容出海"
+    ],
+    "summary": "无脸短视频自动生成与排期：输入一个主题，自动生成脚本、分镜、固定角色、配音与字幕并成片，自动发布到 TikTok、YouTube、Instagram。对标 StoryShort 经 TrustMRR 支付验证 2026-12-03 月营收 20,679 美元、374 个订阅、累计营收 622,708 美元（营收非利润）；创始人 Samuel Rondot 为法国前验光师、无编程背景，2024 年 8 月上线，约 2 周做出 MVP。复制者宜切一个垂直题材做小步验证，务实目标月入 800~3,000 美元。",
+    "summary_en": "Faceless short-video automation: type one topic and get a finished video with script, scenes, a consistent character, voiceover and subtitles, auto-published to TikTok, YouTube and Instagram.",
+    "score": 63,
+    "rating_tier": "C",
+    "prototype": "C",
+    "verdict": "C 级值得观察：收入经 TrustMRR 支付验证、付费理由具体（省脚本、剪辑、配音与多平台发布的整条流水线）；但 2026 年 1 月月收入峰值 44,459 美元后回落至 10 月约 21,500 美元，增长已见顶，且生成成本与平台政策双重挤压，复制者必须切单一垂直题材、靠免费工具页吃搜索流量。",
+    "score_breakdown": {
+      "feasibility": 6,
+      "velocity": 7,
+      "ceiling": 7,
+      "reliability": 5
+    },
+    "metrics": {
+      "difficulty_stars": 3,
+      "tech_barrier": "★★★☆☆ (3/5)",
+      "cycle_time": "4~8 周出 MVP",
+      "initial_cost": "$200~$500",
+      "startup_cost": "$200~$500",
+      "est_monthly_profit": "$800 ~ $3,000 / 月（复制者稳态，单一垂直题材口径；对标方月营收约 $20,679 为成熟流水、非利润，不作承诺）",
+      "revenue_model": "订阅制：Starter $39/月、Growth $69/月、Influencer $129/月、Ultra $199/月，年付约 6 折（2026-12 核实对标方定价）"
+    },
+    "monetization_model": "订阅制：Starter $39/月、Growth $69/月、Influencer $129/月、Ultra $199/月，年付约 6 折",
+    "core_thesis": {
+      "market_pain": "短视频是今天最便宜的流量，但一个人做号要同时干五件事：想选题、写脚本、做分镜、剪辑配音加字幕、再一个个平台手动发布。普通人没有剪辑能力、也没有每天发片的时间，想做账号只能外包或放弃；外包一条成片几十到几百美元，更新频率一掉，账号就起不来。",
+      "opportunity_arbitrage": "切口是把整条流水线收进一个输入框：用户只给一个主题，系统自动出脚本、分镜、固定角色形象、配音与字幕并合成成片，再按排期自动发到 TikTok、YouTube、Instagram。复制者不必正面打通用生成，只切一个垂直题材（如历史故事、冷知识、财经科普），用该题材的免费工具页与模板库吃搜索流量，订阅按生成量与发布号数分档收费。"
+    },
+    "workflow_steps": [
+      {
+        "phase": "阶段 01",
+        "stage_tag": "逆向洞察",
+        "title": "抄竞品广告路径验证付费意愿",
+        "detail": "学对标方做法：先不写产品，复制同类竞品的 Facebook 广告落地页路径，投小额广告看有没有人愿意留邮箱、点进定价页。访谈 10 位想做短视频账号的人：现在怎么做片、卡在哪一步、愿意为自动成片付多少钱。没有真实付费意愿就不做产品。",
+        "deliverable": "广告点击与留资数据 + 10 人访谈的付费意愿清单"
+      },
+      {
+        "phase": "阶段 02",
+        "stage_tag": "极速构建",
+        "title": "一主题出成片的最小闭环 MVP",
+        "detail": "最小闭环：输入一个主题，生成 5 镜分镜脚本、固定角色描述、配音文本与 SRT 字幕，调用现成视频生成与语音接口合成成片，先只做单平台手动导出。固定角色一致性与字幕准确率是第一道验收线，成片质量不过关就不扩功能。",
+        "deliverable": "输入主题即可输出可发布成片的 MVP"
+      },
+      {
+        "phase": "阶段 03",
+        "stage_tag": "商业闭环",
+        "title": "按生成量订阅与跨平台自动发布",
+        "detail": "接入 Stripe 或 Paddle 订阅：四档按月生成视频数、同时发布账号数与画质分档，年付给折扣。接通 TikTok、YouTube、Instagram 官方发布接口做自动排期，发布失败自动重试并通知用户。生成成本按视频数计价，定价必须覆盖单条生成成本再留利润。",
+        "deliverable": "订阅收费闭环与三平台自动发布排期"
+      },
+      {
+        "phase": "阶段 04",
+        "stage_tag": "渠道冷启",
+        "title": "免费工具页 SEO 与联盟分销验证",
+        "detail": "为所选垂直题材做 50 个免费工具页与模板页（如脚本生成器、字幕下载器）吃搜索流量；上线联盟计划，给 30% 终身分成的分销者。60 天拿不到 20 个付费订阅就复盘题材与定价，不靠降价续命。",
+        "deliverable": "免费工具页流量数据与首批 20 个付费订阅"
+      }
+    ],
+    "pitfalls_to_avoid": "对标方月营收约 20,679 美元是 TrustMRR 支付验证的流水、不是利润；2026 年 1 月峰值 44,459 美元后回落至 10 月约 21,500 美元，收入已见顶回落，复制者不得按峰值做收入预期。创始人自述运行成本约 5,000 美元/月未经核实，不得当作定价依据。2025-12-18 起对标方挂牌出售、要价 120 万美元，本身就是增长见顶的信号。生成成本随视频量线性上涨，定价必须按单条成本核算；平台对自动化发布与 AI 生成内容有政策风险，须留人工审核开关，不得全自动违规发布。与库内项目切口不同：ReelFarm 是 TikTok 图文轮播自动化（模板+多号排期，不生成视频）；ML-0086 JayMaker 是 AI 视频 Agent（多模型生成+编辑器一键发布，2026-12-09 已 53 分淘汰）；StoryShort 是从文字提示完整生成视频（非轮播图）并跨 TikTok、YouTube、Instagram 自动发布，三者切口不同，不构成撞车。",
+    "tools": [
+      "Python",
+      "OpenAI API",
+      "ElevenLabs",
+      "FFmpeg",
+      "TikTok API",
+      "YouTube API",
+      "Stripe"
+    ],
+    "source_url": "https://opcreport.cn/opc-report-2026-12-06-1650/",
+    "created_at": "2026-12-11",
+    "en": {
+      "title": "StoryShort-Style Faceless Short Video Automation: One Topic In, Finished Videos Out Across TikTok, YouTube and Instagram",
+      "category": "Micro-SaaS & Automation",
+      "tags": [
+        "Faceless Short Video",
+        "AI Video Generation",
+        "Auto Publishing",
+        "Subscription",
+        "Content Automation"
+      ],
+      "summary": "Faceless short-video automation: type one topic and get a finished video with script, scenes, a consistent character, voiceover and subtitles, auto-published to TikTok, YouTube and Instagram. The benchmark, StoryShort, shows $20,679/month in TrustMRR payment-verified revenue from 374 subscriptions as of 2026-12-03, with $622,708 in cumulative revenue (revenue, not profit); a copycat should serve one vertical niche and target $800-$3,000/month.",
+      "verdict": "C tier, worth watching: payment-verified revenue and a concrete reason to pay, but monthly revenue peaked at $44,459 in January 2026 and fell to about $21,500 by October, so a copycat must specialize in one vertical and win search traffic with free tool pages.",
+      "metrics": {
+        "difficulty_stars": 3,
+        "tech_barrier": "★★★☆☆ (3/5)",
+        "cycle_time": "4-8 Weeks to MVP",
+        "initial_cost": "$200-$500",
+        "startup_cost": "$200-$500",
+        "est_monthly_profit": "$800 - $3,000 / mo (copycat steady state, one vertical niche; benchmark revenue about $20,679/mo is mature top line, not profit)",
+        "revenue_model": "Subscription: Starter $39/mo, Growth $69/mo, Influencer $129/mo, Ultra $199/mo, annual billing about 40% off",
+        "clean_model": "Subscription"
+      },
+      "monetization_model": "Subscription: Starter $39/mo, Growth $69/mo, Influencer $129/mo, Ultra $199/mo, annual billing about 40% off",
+      "deep_dive": {
+        "opportunity": "Short video is the cheapest traffic today, but one person running a channel must do five jobs at once: pick topics, write scripts, storyboard, edit with voiceover and subtitles, then publish manually on every platform. Most people lack editing skills and daily posting time, and outsourcing each finished video costs tens to hundreds of dollars, so channels stall. The wedge is one input box for the whole pipeline: one topic in, script, scenes, a consistent character, voiceover, subtitles and a finished video out, auto-scheduled across TikTok, YouTube and Instagram. Specialize in one vertical such as history stories or finance explainers, win search traffic with free tool pages, and charge by video volume and connected accounts.",
+        "workflow": [
+          "Phase 01: Validate willingness to pay before building, the way the benchmark did: copy a rival faceless-video tool's Facebook ad funnel, run a small budget, and measure email signups and pricing-page clicks; interview 10 aspiring creators about where they get stuck and what they would pay for automated finished videos.",
+          "Phase 02: Build the MVP: one topic produces a 5-scene storyboard, a fixed character description, voiceover text and SRT subtitles, then renders a finished video through off-the-shelf video and voice APIs, with manual export to one platform first. Character consistency and subtitle accuracy are the first acceptance bar.",
+          "Phase 03: Add Stripe or Paddle subscriptions in four tiers gated by monthly videos, connected accounts and resolution, with annual billing discounted; connect official TikTok, YouTube and Instagram publishing APIs for auto-scheduling with retries and failure alerts. Price per video above unit generation cost.",
+          "Phase 04: Publish about 50 free tool pages for the chosen vertical to win search traffic, and launch an affiliate program paying 30% lifetime commission. If 20 paying subscriptions do not arrive in 60 days, revisit the niche and pricing instead of discounting."
+        ],
+        "risk_and_pitfalls": "Benchmark revenue is payment-verified top line, not profit, and it peaked at $44,459 in January 2026 before falling to about $21,500 in October, so never forecast from the peak. The founder's self-reported running cost of about $5,000/month is unverified and must not anchor pricing. The business has been listed for sale since 2025-12-18 at a $1.2M asking price, itself a sign of plateaued growth. Generation cost scales linearly with video volume, so price per video above unit cost. Platforms restrict automated posting and AI-generated content, so keep a human review switch and never publish in violation. Different from in-library projects: ReelFarm automates TikTok image-carousel posts with templates and multi-account scheduling and does not generate video; ML-0086 JayMaker is an AI video agent with multi-model generation and one-click publishing from an editor, already rejected at 53 points on 2026-12-09; StoryShort generates complete videos from a text prompt and auto-publishes across TikTok, YouTube and Instagram.",
+        "tools": [
+          "Python",
+          "OpenAI API",
+          "ElevenLabs",
+          "FFmpeg",
+          "TikTok API",
+          "YouTube API",
+          "Stripe"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ml-20261211-003",
+    "title": "SoundBoost 式 AI 音乐母带工具：自然语言描述想要的声音，几秒出母带，按月订阅",
+    "title_en": "AI Music Mastering in Seconds: Describe the Sound in Plain Words",
+    "slug": "soundboost-ai-music-mastering",
+    "category": "出海/独立开发",
+    "tags": [
+      "AI 音乐",
+      "母带处理",
+      "音频工具",
+      "订阅制",
+      "独立开发"
+    ],
+    "summary": "AI 音乐母带工具：上传曲目，用自然语言描述想要的声音或粘贴 Spotify 参考曲，几秒完成母带；另含分轨、去人声、视觉生成与音乐视频生成，支持网页、iOS、Android。对标 SoundBoost 经 TrustMRR 支付验证 2026-12-01 月营收约 37,100 美元、约 3,100 个订阅，2026-12-03 再读月营收 39,200 美元（营收非利润）；创始人单人运营、零广告只靠口碑，复制者只宜切一个音乐人细分人群小步验证，务实目标月入 500~2,000 美元。",
+    "summary_en": "An AI music mastering tool: upload a track, describe the sound you want in plain words or paste a Spotify reference, and get a master in seconds. It also offers stem separation, vocal removal, visual and music-video generation on web, iOS and Android.",
+    "score": 63,
+    "rating_tier": "C",
+    "prototype": "C",
+    "verdict": "C 级值得观察：收入经 TrustMRR 支付验证、创始人单人零广告做到月营收近 4 万美元，产品形态清晰且付费理由具体（省母带工程师费用与等待）；但音频大厂入场风险真实、算力成本随用量上涨，复制者必须切单一音乐人细分人群，靠免费工具引流、口碑转化。",
+    "score_breakdown": {
+      "feasibility": 6,
+      "velocity": 6,
+      "ceiling": 8,
+      "reliability": 5
+    },
+    "metrics": {
+      "difficulty_stars": 3,
+      "tech_barrier": "★★★☆☆ (3/5)",
+      "cycle_time": "4~8 周出 MVP",
+      "initial_cost": "$50~$300",
+      "startup_cost": "$50~$300",
+      "est_monthly_profit": "$500 ~ $2,000 / 月（复制者稳态，单一音乐人细分人群口径；对标方月营收约 $37,100~$39,200 为成熟流水、非利润，不作承诺）",
+      "revenue_model": "订阅制：Pro $4.99/月；Unlimited $16/月或 $48/年；Unlimited Plus $24/月或 $72/年（2026-12 核实对标方定价）"
+    },
+    "monetization_model": "订阅制：Pro $4.99/月；Unlimited $16/月或 $48/年；Unlimited Plus $24/月或 $72/年",
+    "core_thesis": {
+      "market_pain": "独立音乐人做母带要么花钱请母带工程师、等上几天，要么自己啃均衡、压缩、限制器一堆参数，调半天还不敢发歌。发歌前最后一道工序成了瓶颈：歌写完了，母带卡住了，平台响度标准还各不一样，响度不够在流媒体上听着就比别人小一截。",
+      "opportunity_arbitrage": "切口是把母带做成一句话的事：上传曲目，用自然语言说出想要的声音（更冲、更暖、更像某首参考曲），几秒出母带，免费工具（响度表、去人声、免费母带预览）引流、订阅转化。复制者不必正面打全功能音频平台，只切一个细分人群（如卧室制作人、翻唱歌手、短视频配乐者），用该人群的参考曲预设与教程吃搜索与社群流量，口碑做获客、订阅做收费。"
+    },
+    "workflow_steps": [
+      {
+        "phase": "阶段 01",
+        "stage_tag": "逆向洞察",
+        "title": "锁定一个音乐人细分人群与一种母带场景",
+        "detail": "只选一个细分人群起步，例如卧室制作人或翻唱歌手，只做一种高频场景（发歌前母带或短视频配乐母带）。访谈 10 位目标用户：现在怎么做母带、花多少钱、等多久、最怕什么（响度不达标、失真、听感不对）。没有真实等待或费用痛点就不做。",
+        "deliverable": "单一音乐人画像与母带需求清单"
+      },
+      {
+        "phase": "阶段 02",
+        "stage_tag": "极速构建",
+        "title": "自然语言母带预设与响度校验 MVP",
+        "detail": "最小闭环：上传音频，把自然语言描述解析成母带信号链预设（饱和、压缩、立体声宽度、限制器、真峰值），按流媒体响度目标（如 -14 LUFS）校验并输出母带。先只做母带与响度校验，不做分轨与视频生成。",
+        "deliverable": "可上传真实曲目并输出可发布母带的 MVP"
+      },
+      {
+        "phase": "阶段 03",
+        "stage_tag": "商业闭环",
+        "title": "免费预览引流与三档订阅",
+        "detail": "接入 Stripe 或 Paddle 订阅：免费档给带水印或限时长的母带预览与免费小工具（响度表、去人声），付费档按月导出次数与音质解锁。算力成本随用量上涨，免费档必须设硬上限，超量先提醒再限流。",
+        "deliverable": "订阅收费闭环与免费档用量上限机制"
+      },
+      {
+        "phase": "阶段 04",
+        "stage_tag": "渠道冷启",
+        "title": "参考曲预设库与口碑验证",
+        "detail": "为所选人群做 20 个可直接用的参考曲母带预设与前后对比试听，在该人群社群招募 10 位真实音乐人免费试用，记录母带满意度与付费转化。60 天拿不到 20 个付费用户就复盘人群与定价，不靠降价续命。",
+        "deliverable": "10 位真实音乐人试用数据与首批付费转化"
+      }
+    ],
+    "pitfalls_to_avoid": "对标方月营收约 37,100~39,200 美元是 TrustMRR 支付验证的流水、不是利润，成本未公开，算力成本随用量上涨，宣传时不得暗示复制者可达同等水平。音频大厂一旦入场，同类功能可能被打包进现有产品，差异化只能靠细分人群的预设库与口碑。创始人自述约 30 万用户未经核实，不得当事实引用；官网 729,000+ 次母带完成是官网计数，引用时注明来源。用户上传的音频涉及版权，须有明确的使用条款与删除机制，不得拿用户音频训练模型或转作他用。",
+    "tools": [
+      "Python",
+      "FFmpeg",
+      "Web Audio / Tone.js",
+      "Stripe",
+      "RevenueCat",
+      "Cloudflare R2"
+    ],
+    "source_url": "https://opcreport.cn/opc-report-2026-12-04-0826/",
+    "created_at": "2026-12-11",
+    "en": {
+      "title": "AI Music Mastering in Seconds: Describe the Sound in Plain Words",
+      "category": "Micro-SaaS & Indie / AI Audio",
+      "tags": [
+        "AI Music",
+        "Mastering",
+        "Audio Tools",
+        "Subscription",
+        "Indie Dev"
+      ],
+      "summary": "An AI music mastering tool: upload a track, describe the sound you want in plain words or paste a Spotify reference, and get a master in seconds. It also offers stem separation, vocal removal, visual and music-video generation on web, iOS and Android. The benchmark, SoundBoost, shows about $37,100/month in TrustMRR payment-verified revenue from about 3,100 subscriptions as of 2026-12-01, re-read at $39,200/month on 2026-12-03 (revenue, not profit). A copycat should serve one musician niche and target $500-$2,000/month.",
+      "verdict": "C tier, worth watching: payment-verified revenue and a solo founder reaching nearly $40,000/month with zero ads, but big audio incumbents are a real risk and compute costs rise with usage, so a copycat must specialize in one musician niche and win on free tools and word of mouth.",
+      "metrics": {
+        "difficulty_stars": 3,
+        "tech_barrier": "3/5",
+        "cycle_time": "4-8 Weeks to MVP",
+        "initial_cost": "$50-$300",
+        "startup_cost": "$50-$300",
+        "est_monthly_profit": "$500 - $2,000 / mo (copycat steady state, one musician niche; benchmark revenue about $37,100-$39,200/mo is mature top line, not profit)",
+        "revenue_model": "Subscription: Pro $4.99/mo; Unlimited $16/mo or $48/yr; Unlimited Plus $24/mo or $72/yr",
+        "clean_model": "Subscription"
+      },
+      "monetization_model": "Subscription: Pro $4.99/mo; Unlimited $16/mo or $48/yr; Unlimited Plus $24/mo or $72/yr",
+      "deep_dive": {
+        "opportunity": "Indie musicians either pay a mastering engineer and wait days, or wrestle with EQ, compression and limiters themselves, and the final step before release becomes the bottleneck. SoundBoost turns mastering into one sentence: describe the sound you want, or paste a reference track, and get a master in seconds. Free tools (a LUFS loudness meter, vocal removal, free mastering previews) acquire users while subscriptions convert them. A copycat should not fight full audio platforms head-on; serve one niche such as bedroom producers or cover singers, win search and community traffic with reference-track presets and tutorials for that niche, and let word of mouth acquire users.",
+        "workflow": [
+          "Phase 01: Pick one musician niche and one mastering scenario; interview 10 target users about what mastering costs them now, how long they wait, and what they fear most (loudness shortfalls, distortion, wrong feel).",
+          "Phase 02: Build the MVP: upload audio, parse a plain-words description into a mastering chain preset (saturation, compression, stereo width, limiter, true peak), check it against a streaming loudness target such as -14 LUFS, and output a releasable master.",
+          "Phase 03: Add Stripe or Paddle subscriptions: a free tier with watermarked or length-limited previews and free tools, paid tiers by monthly exports and quality. Compute costs rise with usage, so cap the free tier hard and warn before limiting.",
+          "Phase 04: Publish 20 ready-to-use reference-track presets with before/after listening samples for the niche; recruit 10 real musicians to try it free and measure mastering satisfaction and paid conversion."
+        ],
+        "risk_and_pitfalls": "Benchmark revenue is payment-verified top line, not profit, and costs are undisclosed while compute costs rise with usage, so never promise copycat parity. Big audio incumbents may bundle the same features into existing products, so differentiation rests on niche preset libraries and word of mouth. The founder's self-reported user count is unverified and must not be cited as fact. User-uploaded audio involves copyright: set clear terms and deletion, and never train models on user audio or reuse it.",
+        "tools": [
+          "Python",
+          "FFmpeg",
+          "Web Audio / Tone.js",
+          "Stripe",
+          "RevenueCat",
+          "Cloudflare R2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ml-20261211-002",
+    "title": "Rybbit 式开源网站分析托管版：代码免费自托管，付费托管按 PV 分级收订阅",
+    "title_en": "Open-Source Web Analytics, Hosted: Free Code, Paid Hosting Priced by Pageviews",
+    "slug": "rybbit-open-source-web-analytics-hosted",
+    "category": "出海/独立开发",
+    "tags": [
+      "网站分析",
+      "开源",
+      "托管服务",
+      "订阅制",
+      "独立开发"
+    ],
+    "summary": "开源网站分析工具：代码免费可自托管，付费托管版按 PV 分级收费，提供流量与行为分析、漏斗、目标、用户路径与会话回放。对标 Rybbit 经 TrustMRR 支付验证 2026-12-10 月营收 10,134 美元、350 个付费订阅、累计 119,650 美元（营收非利润）；创始人 Bill Yang 自述 110 天建成，2026 年 2 月里程碑约 5,000 美元 MRR。复制者只宜切中小站长“不想自己搭 Umami、维护服务器”这个缝，务实目标月入 800~2,500 美元。",
+    "summary_en": "An open-source web analytics tool: the code is free to self-host, and the hosted version charges by pageview tier, with traffic and behavior analytics, funnels, goals, user paths and session replay. The benchmark, Rybbit, shows $10,134/month in TrustMRR payment-verified revenue from 350 paying subscriptions and $119,650 cumulative as of 2026-12-10 (revenue, not profit); founder Bill Yang built it in 110 days and reached about $5,000 MRR in February 2026. A copycat should serve small site owners who do not want to self-host Umami and maintain a server, targeting $800-$2,500/month.",
+    "score": 65,
+    "rating_tier": "C",
+    "prototype": "C",
+    "verdict": "C 级值得观察：收入经 TrustMRR 支付验证、开源代码免费带来信任与获客、付费理由具体（省自建与维护成本）；但同类竞品多（Umami、Plausible、Fathom）、免费自托管会分流付费用户、获客依赖 Reddit / Hacker News / Product Hunt，复制者必须切中小站长，靠托管省心与诚实对比页吃搜索流量。",
+    "score_breakdown": {
+      "feasibility": 7,
+      "velocity": 7,
+      "ceiling": 6,
+      "reliability": 6
+    },
+    "metrics": {
+      "difficulty_stars": 3,
+      "tech_barrier": "★★★☆☆ (3/5)",
+      "cycle_time": "4~8 周出 MVP",
+      "initial_cost": "$50~$200",
+      "startup_cost": "$50~$200",
+      "est_monthly_profit": "$800 ~ $2,500 / 月（复制者稳态，中小站长口径；对标方月营收 10,134 美元为成熟流水、非利润，不作承诺）",
+      "revenue_model": "订阅制：代码免费自托管；付费托管按 PV 分级，年付折合 13 或 26 美元/月（10 万 PV 档）"
+    },
+    "monetization_model": "订阅制：代码免费自托管；付费托管按 PV 分级，年付折合 13 或 26 美元/月（10 万 PV 档）",
+    "core_thesis": {
+      "market_pain": "中小站长想知道访客从哪来、在站内做了什么、哪一步流失了，却不想装 Google Analytics（重、隐私争议大），也不想自己搭 Umami 并长期维护服务器、数据库与升级。市面上的 Plausible、Fathom 虽轻量，但按量收费且代码不开源，站长对数据主权与长期价格没有安全感。",
+      "opportunity_arbitrage": "切口是“开源代码免费 + 付费托管省维护”：代码开源建立信任与社区传播，免费自托管吸量，付费托管收“不想自己搭服务器”的钱。复制者不必正面打全功能，只做流量与行为分析、漏斗、目标、用户路径、会话回放这组核心功能，用诚实对比页（开源与否、价格、PV 上限逐项可核验）吃搜索流量，在 Reddit、Hacker News、Product Hunt 讲 110 天建成与收入里程碑的故事获客。"
+    },
+    "workflow_steps": [
+      {
+        "phase": "阶段 01",
+        "stage_tag": "逆向洞察",
+        "title": "锁定中小站长与不想自托管的痛点",
+        "detail": "只选一类用户起步，例如独立博客、文档站或小电商站长。访谈 10 位目标用户：现在用什么分析工具、是否自己搭过 Umami、维护上最烦什么、愿意为托管付多少钱。没有“不想自己维护服务器”的真实痛点就不做。",
+        "deliverable": "单一用户画像与托管付费意愿清单"
+      },
+      {
+        "phase": "阶段 02",
+        "stage_tag": "极速构建",
+        "title": "事件采集与核心看板 MVP",
+        "detail": "最小闭环：一段轻量 JS 采集脚本上报页面浏览与事件，服务端按站点聚合 PV、独立访客、来源与热门页面，做漏斗、目标与用户路径三块看板。先只做分析，不做会话回放。",
+        "deliverable": "可接入真实站点并出核心看板的 MVP"
+      },
+      {
+        "phase": "阶段 03",
+        "stage_tag": "商业闭环",
+        "title": "按 PV 分级订阅与自托管分流",
+        "detail": "接入 Stripe 或 Paddle 订阅：免费档限 PV 与数据保留天数，付费档按 PV 分级解锁更长保留期、漏斗与会话回放。代码保持开源，托管版明确写清“付的是服务器、维护与备份的钱”，超量先提醒再限流，绝不静默丢数据。",
+        "deliverable": "订阅收费闭环与用量提醒机制"
+      },
+      {
+        "phase": "阶段 04",
+        "stage_tag": "渠道冷启",
+        "title": "开源传播与对比页验证",
+        "detail": "把代码开源到 GitHub，写可直接复制的接入文档与示例；做与 Umami、Plausible、Fathom 的诚实对比页（开源与否、价格、PV 上限逐项可核验）；在 Reddit、Hacker News、Product Hunt 发布建成故事，招募 10 个真实站点免费接入，记录留存与付费转化。60 天拿不到 20 个付费用户就复盘定价与获客渠道。",
+        "deliverable": "10 个真实站点接入数据与首批付费转化"
+      }
+    ],
+    "pitfalls_to_avoid": "对标方月营收 10,134 美元是 TrustMRR 支付验证的流水、不是利润，利润率未披露，350 个订阅对应客单价约 29 美元/月；免费自托管会分流一部分付费用户，定价必须让托管的省心价值大于自托管成本。获客依赖 Reddit、Hacker News、Product Hunt 的社区曝光，流量不稳定，不能只靠一次上榜。分析脚本涉及访客隐私与数据主权：须有数据保留期限、删除机制与隐私条款，默认不采集个人身份信息，不得拿访客数据做营销或转售。",
+    "tools": [
+      "Python",
+      "FastAPI",
+      "ClickHouse",
+      "PostgreSQL",
+      "Stripe",
+      "Docker"
+    ],
+    "source_url": "https://www.launchvault.ca/app/story/rybbit/",
+    "created_at": "2026-12-11",
+    "en": {
+      "title": "Open-Source Web Analytics, Hosted: Free Code, Paid Hosting Priced by Pageviews",
+      "category": "Micro-SaaS & Developer Tools",
+      "tags": [
+        "Web Analytics",
+        "Open Source",
+        "Hosted Service",
+        "Subscription",
+        "Indie Hacking"
+      ],
+      "summary": "An open-source web analytics tool: the code is free to self-host, and the hosted version charges by pageview tier, with traffic and behavior analytics, funnels, goals, user paths and session replay. The benchmark, Rybbit, shows $10,134/month in TrustMRR payment-verified revenue from 350 paying subscriptions and $119,650 cumulative as of 2026-12-10 (revenue, not profit); founder Bill Yang built it in 110 days and reached about $5,000 MRR in February 2026. A copycat should serve small site owners who do not want to self-host Umami and maintain a server, targeting $800-$2,500/month.",
+      "verdict": "C tier, worth watching: payment-verified revenue, open-source code that builds trust and acquisition, and a concrete reason to pay for hosting; but rivals such as Umami, Plausible and Fathom are many, free self-hosting diverts some paying users, and acquisition depends on Reddit, Hacker News and Product Hunt, so a copycat must specialize in small site owners and win on hassle-free hosting and honest comparison pages.",
+      "metrics": {
+        "difficulty_stars": 3,
+        "tech_barrier": "★★★☆☆ (3/5)",
+        "cycle_time": "4-8 Weeks to MVP",
+        "initial_cost": "$50-$200",
+        "startup_cost": "$50-$200",
+        "est_monthly_profit": "$800 - $2,500 / mo (copycat steady state, small site owners; benchmark revenue $10,134/mo is mature top line, not profit)",
+        "revenue_model": "Subscription: code free to self-host; hosted plans by pageview tier, $13 or $26/mo billed annually (100k pageviews tier)",
+        "clean_model": "Subscription"
+      },
+      "monetization_model": "Subscription: code free to self-host; hosted plans by pageview tier, $13 or $26/mo billed annually (100k pageviews tier)",
+      "deep_dive": {
+        "opportunity": "Small site owners want to know where visitors come from, what they do on site, and where they drop off, without heavy Google Analytics or the burden of self-hosting Umami and maintaining servers, databases and upgrades. Plausible and Fathom are lightweight but closed-source and usage-priced, leaving owners uneasy about data ownership and long-term pricing. The wedge is free open-source code plus paid hosting that saves maintenance: the code builds trust and community distribution, free self-hosting acquires users, and hosting charges owners who do not want to run a server. Build traffic and behavior analytics, funnels, goals, user paths and session replay, win search traffic with honest comparison pages, and acquire users by telling the 110-day build story on Reddit, Hacker News and Product Hunt.",
+        "workflow": [
+          "Phase 01: Pick one user group such as indie blogs, docs sites or small shops; interview 10 owners about their current analytics tool, self-hosting pain and willingness to pay for hosting.",
+          "Phase 02: Build the MVP: a lightweight JS snippet reporting pageviews and events, server-side aggregation of pageviews, unique visitors, referrers and top pages, plus funnel, goal and user-path dashboards.",
+          "Phase 03: Add Stripe or Paddle subscriptions priced by pageview tier, with free limits on pageviews and retention; keep the code open source and state clearly that hosting fees pay for servers, maintenance and backups; warn before throttling, never silently drop data.",
+          "Phase 04: Open-source the code on GitHub, publish copy-paste docs and honest comparison pages against Umami, Plausible and Fathom, launch the build story on Reddit, Hacker News and Product Hunt, and onboard 10 real sites to measure retention and conversion."
+        ],
+        "risk_and_pitfalls": "Benchmark revenue is payment-verified top line, not profit, and 350 subscriptions imply about $29/month average revenue per user; free self-hosting diverts some paying users, so hosted pricing must clearly beat the cost of self-hosting. Acquisition depends on community exposure on Reddit, Hacker News and Product Hunt and is uneven, so do not rely on a single launch. The tracking snippet touches visitor privacy and data ownership: set retention limits, deletion and a clear privacy policy, do not collect personal identity by default, and never market or resell visitor data.",
+        "tools": [
+          "Python",
+          "FastAPI",
+          "ClickHouse",
+          "PostgreSQL",
+          "Stripe",
+          "Docker"
+        ]
+      }
+    }
+  },
+  {
     "id": "ml-20261209-087",
     "title": "Web3Forms 式静态网站表单后端：一个 access key 把表单提交送进邮箱，按提交量订阅",
     "title_en": "Static-Site Form Backend: One Access Key Sends Submissions to Your Inbox",
