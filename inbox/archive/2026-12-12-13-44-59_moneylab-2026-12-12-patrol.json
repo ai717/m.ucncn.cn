@@ -1,0 +1,359 @@
+[
+  {
+    "id": "ml-20261212-001",
+    "title": "AutoPrintEmail 式订单邮件自动打印：盯住订单邮箱，来信自动打到指定打印机，按台收月费或买断",
+    "title_en": "AutoPrintEmail-Style Order Email Auto-Print: Watch an Order Inbox and Print Every Arrival, Priced per Computer",
+    "slug": "autoprintemail-order-email-auto-print",
+    "category": "出海/独立开发",
+    "prototype": "B",
+    "tags": [
+      "自动打印",
+      "订单邮箱",
+      "桌面应用",
+      "终身授权",
+      "小商家"
+    ],
+    "summary": "给仓库、药房、诊所、快递站这类还靠纸面流转的小商家做桌面应用：盯住 orders@、invoices@、fax@ 这类邮箱，新邮件和 PDF 附件一到就自动打到指定打印机，不用人工开邮箱点打印。对标 AutoPrintEmail 经 TrustMRR/Stripe 核实 2026-11-21 MRR 约 615 美元、31 个订阅、累计收入 26,320 美元，主要现金来自 499 美元终身授权，普通周月现金约 1,200~1,700 美元，累计打印 9 万多封。",
+    "summary_en": "Desktop app that watches an order, invoice or fax inbox and auto-prints every new email and PDF attachment to a chosen printer, sold per computer as a subscription or lifetime license.",
+    "score": 68,
+    "rating_tier": "C",
+    "verdict": "收入经 Stripe 核实、买家和付费理由都极具体，本地打印不经服务器是真卖点；复制者只宜切一个纸面行业（如药房传真或餐厅订单）小步验证。",
+    "score_breakdown": {
+      "feasibility": 7,
+      "velocity": 6,
+      "ceiling": 6,
+      "reliability": 8
+    },
+    "metrics": {
+      "difficulty_stars": 2,
+      "tech_barrier": "★★☆☆☆ (2/5)",
+      "cycle_time": "2~4 周出 MVP",
+      "initial_cost": "$50~$200",
+      "startup_cost": "$50~$200",
+      "est_monthly_profit": "$500 ~ $1,800 / 月（复制者稳态，单一纸面行业口径；对标方累计 $26,320、终身授权为主，不作承诺）",
+      "revenue_model": "3 天免费试用 + $29/月/台 或 $499 一次买断/台（官网 2026-12 核实），不限邮箱数"
+    },
+    "monetization_model": "3 天免费试用 + $29/月/台 或 $499 一次买断/台（官网 2026-12 核实），不限邮箱数",
+    "core_thesis": {
+      "market_pain": "仓库拣货单、药房处方传真、餐厅外卖订单、诊所转诊单——这些纸面单据现在靠员工守着邮箱，逐封打开、点附件、点打印；漏打一单就是漏发货或漏配药。现有方案要么是贵重的企业打印管理套件，要么靠人工，没有为小商家做的单点自动打印工具。商家为省下每天 30~90 分钟守邮箱时间、以及不再漏单付费，理由可当场验证。",
+      "opportunity_arbitrage": "切口是云邮箱到本地打印机的桥：桌面应用用 OAuth 或 IMAP 直连邮箱，内容只在本机流转、不上服务器，隐私故事干净、服务器成本近零。定价用 499 美元买断把现金前置，29 美元月费承接犹豫者；分发靠 Shopify 应用市场、Microsoft Store 和行业长尾页，不靠广告。复制者按一个行业做专用版（如只做药房传真打印），获客页和话术都更准。"
+    },
+    "workflow_steps": [
+      {
+        "phase": "阶段 01",
+        "stage_tag": "逆向洞察",
+        "title": "锁定一个纸面行业",
+        "detail": "选药房传真、餐厅订单或仓库拣货单一类，访谈 10 家小商家：现在谁守邮箱、每天打多少封、漏打一次损失多少。",
+        "deliverable": "单行业需求规格与 10 份访谈记录"
+      },
+      {
+        "phase": "阶段 02",
+        "stage_tag": "极速构建",
+        "title": "邮箱监听与打印闭环",
+        "detail": "桌面应用直连 IMAP/OAuth 邮箱，按发件人、主题、附件类型过滤，去重防重复打印，失败自动重试并留日志。",
+        "deliverable": "来信自动打印的完整闭环与打印日志"
+      },
+      {
+        "phase": "阶段 03",
+        "stage_tag": "商业闭环",
+        "title": "按台计费与买断授权",
+        "detail": "3 天免绑卡试用，29 美元月费与 499 美元买断双轨；授权按打印电脑台数计，管理席位免费。",
+        "deliverable": "试用、订阅、买断三轨计费上线"
+      },
+      {
+        "phase": "阶段 04",
+        "stage_tag": "渠道冷启",
+        "title": "应用市场与行业长尾页",
+        "detail": "上架 Shopify 应用市场与 Microsoft Store，按行业加场景做长尾落地页（如传真自动打印），在行业社群发漏单故事帖。",
+        "deliverable": "首批 20 台付费电脑与行业页矩阵"
+      }
+    ],
+    "pitfalls_to_avoid": "邮箱授权必须走 OAuth 或应用专用密码，绝不存用户邮箱密码明文；重复打印和漏打都要有日志可查，打印失败要告警而不是静默丢弃；终身授权要写清包含的更新范围，避免无限支持承诺拖垮单人运营。",
+    "tools": [
+      "IMAP/OAuth 邮箱直连",
+      "本地打印队列与去重",
+      "Stripe 订阅与买断授权",
+      "Shopify/Microsoft Store 上架"
+    ],
+    "source_url": "https://autoprint.email/",
+    "created_at": "2026-12-12",
+    "en": {
+      "title": "AutoPrintEmail-Style Order Email Auto-Print: Watch an Order Inbox and Print Every Arrival, Priced per Computer",
+      "category": "Micro-SaaS & Automation",
+      "tags": [
+        "Auto Print",
+        "Order Inbox",
+        "Desktop App",
+        "Lifetime License",
+        "Small Business"
+      ],
+      "summary": "Desktop app that watches an order, invoice or fax inbox and auto-prints every new email and PDF attachment to a chosen printer, sold per computer as a subscription or lifetime license.",
+      "verdict": "Stripe-verified revenue with a concrete buyer and a privacy-clean local-printing story; replicators should start with one paper-bound trade.",
+      "metrics": {
+        "difficulty_stars": 2,
+        "tech_barrier": "★★☆☆☆ (2/5)",
+        "cycle_time": "2-4 weeks to MVP",
+        "initial_cost": "$50-$200",
+        "startup_cost": "$50-$200",
+        "est_monthly_profit": "$500 - $1,800 / mo (replicator steady state, single paper-bound trade)",
+        "revenue_model": "3-day free trial + $29/mo per computer or $499 one-time lifetime license per computer",
+        "clean_model": "Per-computer subscription plus lifetime license"
+      },
+      "monetization_model": "3-day free trial + $29/mo per computer or $499 one-time lifetime license per computer",
+      "deep_dive": {
+        "opportunity": "Warehouses, pharmacies, clinics and restaurants still run on paper: staff babysit an inbox and print orders, prescriptions and pick slips by hand, and a missed print is a missed shipment. A desktop app bridges cloud inbox to local printer with OAuth or IMAP, content never touching a server, so infrastructure cost stays near zero. The $499 lifetime license pulls cash forward while the $29 monthly plan catches hesitant buyers; distribution runs through app marketplaces and trade-specific landing pages.",
+        "workflow": [
+          "Phase 01: Pick one paper-bound trade; interview 10 small operators on who watches the inbox and what a missed print costs.",
+          "Phase 02: Ship inbox watching with sender/subject/attachment filters, dedup against reprints, retry and a print log.",
+          "Phase 03: Add 3-day no-card trial, $29 monthly and $499 lifetime pricing per printing computer.",
+          "Phase 04: List on Shopify App Store and Microsoft Store; publish trade-and-scenario landing pages."
+        ],
+        "risk_and_pitfalls": "Mailbox access must use OAuth or app passwords, never stored plaintext passwords. Reprints and missed prints need an auditable log and failure alerts. Lifetime licenses must state the update scope so support stays sustainable for a solo operator.",
+        "tools": [
+          "IMAP/OAuth inbox connection",
+          "Local print queue with dedup",
+          "Stripe subscription and lifetime licensing",
+          "App marketplace listings"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ml-20261212-002",
+    "title": "StageBuilder Pro 式舞台图工具：乐队摆位一键出舞台图、输入表和技术骑手 PDF，按月订阅",
+    "title_en": "StageBuilder Pro-Style Stage Plot Tool: Band Layout to Stage Plot, Input List and Tech Rider PDF, by Subscription",
+    "slug": "stagebuilder-pro-stage-plot-rider",
+    "category": "出海/独立开发",
+    "prototype": "C",
+    "tags": [
+      "舞台图",
+      "乐队巡演",
+      "技术骑手",
+      "垂直工具",
+      "订阅制"
+    ],
+    "summary": "给乐队、DJ 和巡演制作团队在浏览器里摆舞台：拖放乐器与设备生成 3D 与俯视图，自动出输入表和 PDF 技术骑手，演出前发给场地方。对标 StageBuilder Pro 经 TrustMRR/Stripe 核实 2026-11-02 MRR 1,398 美元、177 个订阅、近 30 天收入 2,043 美元、累计 13,696 美元；BizPeel 2026-12-11 公开渠道读数 MRR 约 1,730 美元、189 个订阅，仅作趋势参考，收入以 TrustMRR 为准。",
+    "summary_en": "Browser stage-plot builder for bands, DJs and touring crews: drag gear into place and export the plot, input list and PDF tech rider venues ask for, sold by subscription.",
+    "score": 65,
+    "rating_tier": "C",
+    "verdict": "收入经 Stripe 核实、客群极垂直且付费理由是演出刚需文件；天花板受乐队总量限制，复制者宜切婚礼乐队、教堂敬拜团等一个细分人群。",
+    "score_breakdown": {
+      "feasibility": 7,
+      "velocity": 6,
+      "ceiling": 5,
+      "reliability": 8
+    },
+    "metrics": {
+      "difficulty_stars": 2,
+      "tech_barrier": "★★☆☆☆ (2/5)",
+      "cycle_time": "3~5 周出 MVP",
+      "initial_cost": "$50~$200",
+      "startup_cost": "$50~$200",
+      "est_monthly_profit": "$400 ~ $1,500 / 月（复制者稳态，单一乐队细分口径；对标方 MRR $1,398 为成熟读数，不作承诺）",
+      "revenue_model": "免费档（1 张云端舞台图）+ Pro $10/月（$100/年）+ Elite $20/月（$200/年）+ Lifetime $400 一次买断（官网 2026-12 核实）"
+    },
+    "monetization_model": "免费档（1 张云端舞台图）+ Pro $10/月（$100/年）+ Elite $20/月（$200/年）+ Lifetime $400 一次买断（官网 2026-12 核实）",
+    "core_thesis": {
+      "market_pain": "乐队演出前要给场地方发舞台图和技术骑手：谁站哪、几路输入、要什么监听。现在多数乐队用 PowerPoint 拼图或手写清单，场地方看不懂就要反复沟通，演出当天还要现场扯皮。老牌桌面工具多年未维护，通用绘图工具又不懂输入表。乐队为一份专业、能直接发的骑手文件付每月 10 美元，理由具体。",
+      "opportunity_arbitrage": "切口是垂直文档生成而非通用绘图：内置 200 多件舞台设备库，摆位自动同步生成输入表、输出表和骑手 PDF，免费档只存 1 张图逼出付费。复制者切一个细分人群（如婚礼乐队或教堂敬拜团），设备库和模板按该人群预置，靠对比页和搜索承接老工具替代词获客。"
+    },
+    "workflow_steps": [
+      {
+        "phase": "阶段 01",
+        "stage_tag": "逆向洞察",
+        "title": "锁定一类演出人群",
+        "detail": "选婚礼乐队、教堂敬拜团或巡演乐队一类，收集他们现在发的骑手样本，定设备库与输入表字段清单。",
+        "deliverable": "单人群需求规格与 15 份真实骑手样本"
+      },
+      {
+        "phase": "阶段 02",
+        "stage_tag": "极速构建",
+        "title": "摆位编辑器与文档导出",
+        "detail": "浏览器拖放编辑器加设备库，摆位自动生成输入表，导出舞台图与骑手 PDF；免费档限 1 张云端图。",
+        "deliverable": "摆位到骑手 PDF 的完整闭环"
+      },
+      {
+        "phase": "阶段 03",
+        "stage_tag": "商业闭环",
+        "title": "订阅与买断双轨",
+        "detail": "Pro 解锁无限保存与品牌导出，Elite 加实时协作，400 美元买断承接老派用户；年付给两个月优惠。",
+        "deliverable": "免费、订阅、买断三轨计费上线"
+      },
+      {
+        "phase": "阶段 04",
+        "stage_tag": "渠道冷启",
+        "title": "替代词对比页冷启",
+        "detail": "做老牌工具替代与对比页承接搜索，在乐手社群发真实骑手前后对比帖，收集设备库缺失反馈。",
+        "deliverable": "首批 50 个付费订阅与设备库迭代清单"
+      }
+    ],
+    "pitfalls_to_avoid": "设备品牌图标与名称使用要避开商标侵权，设备库用通用图形加文字标注；免费档导出不要加水印到不可用，否则口碑反噬；演出季有淡旺季，定价与现金流测算要按全年摊平。",
+    "tools": [
+      "浏览器拖放编辑器",
+      "设备库与输入表生成",
+      "PDF 骑手导出",
+      "Stripe 订阅与买断"
+    ],
+    "source_url": "https://stagebuilderpro.com/",
+    "created_at": "2026-12-12",
+    "en": {
+      "title": "StageBuilder Pro-Style Stage Plot Tool: Band Layout to Stage Plot, Input List and Tech Rider PDF, by Subscription",
+      "category": "Micro-SaaS & Automation",
+      "tags": [
+        "Stage Plot",
+        "Touring Bands",
+        "Tech Rider",
+        "Vertical Tool",
+        "Subscription"
+      ],
+      "summary": "Browser stage-plot builder for bands, DJs and touring crews: drag gear into place and export the plot, input list and PDF tech rider venues ask for, sold by subscription.",
+      "verdict": "Stripe-verified revenue in a sharply vertical niche where the deliverable is a show-day document; replicators should pick one band segment such as wedding bands or worship teams.",
+      "metrics": {
+        "difficulty_stars": 2,
+        "tech_barrier": "★★☆☆☆ (2/5)",
+        "cycle_time": "3-5 weeks to MVP",
+        "initial_cost": "$50-$200",
+        "startup_cost": "$50-$200",
+        "est_monthly_profit": "$400 - $1,500 / mo (replicator steady state, single band segment)",
+        "revenue_model": "Free tier (1 cloud plot) + Pro $10/mo ($100/yr) + Elite $20/mo ($200/yr) + $400 lifetime",
+        "clean_model": "Freemium subscription plus lifetime"
+      },
+      "monetization_model": "Free tier (1 cloud plot) + Pro $10/mo ($100/yr) + Elite $20/mo ($200/yr) + $400 lifetime",
+      "deep_dive": {
+        "opportunity": "Bands must send venues a stage plot and tech rider before show day: who stands where, how many inputs, what monitors. Most still piece together slides or handwritten lists, and the legacy desktop tool is unmaintained. A vertical builder with a gear library auto-generates the input list and rider PDF from the layout, with the free tier capped at one saved plot. Replicators win by preloading gear and templates for one segment and capturing replacement searches for the old tool.",
+        "workflow": [
+          "Phase 01: Pick one performer segment; collect 15 real rider samples and define the gear library and input-list fields.",
+          "Phase 02: Ship the drag-and-drop editor; layout auto-generates the input list and exports plot plus rider PDF.",
+          "Phase 03: Add Pro and Elite subscriptions plus a lifetime option; free tier holds one cloud plot.",
+          "Phase 04: Publish replacement and comparison pages; post before-and-after riders in musician communities."
+        ],
+        "risk_and_pitfalls": "Avoid trademark issues in gear icons and names; use generic shapes with text labels. Do not watermark free exports into uselessness. Live music is seasonal, so model cash flow across the full year.",
+        "tools": [
+          "Browser drag-and-drop editor",
+          "Gear library and input-list generation",
+          "PDF rider export",
+          "Stripe subscription and lifetime"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ml-20261212-003",
+    "title": "ContextBolt 式 SEO 数据 MCP 服务：把关键词与外链数据接进 AI 助手，按月订阅卖额度",
+    "title_en": "ContextBolt-Style SEO Data MCP Service: Keyword and Backlink Data Inside the AI Assistant, Sold as Monthly Credits",
+    "slug": "contextbolt-seo-data-mcp",
+    "category": "AI应用与服务",
+    "prototype": "C",
+    "tags": [
+      "SEO数据",
+      "MCP服务",
+      "AI助手",
+      "按额度计费",
+      "独立开发"
+    ],
+    "summary": "给独立开发者和小站长把实时 SEO 数据接进 Claude、Cursor 等 AI 助手：粘贴一个 MCP 地址，就能在对话里查关键词难度、搜索量、竞品外链，不用买整套 SEO 工具订阅。对标 ContextBolt 经 TrustMRR/Lemon Squeezy 核实 2026-11-27 MRR 970 美元、63 个订阅、近 30 天收入 870 美元、累计 4,270 美元，官网定价 35 美元/月含 1,000 额度。",
+    "summary_en": "Hosted SEO MCP server that puts live keyword, SERP and backlink data inside Claude, Cursor and other AI assistants, sold as a monthly credit plan instead of a full SEO suite.",
+    "score": 63,
+    "rating_tier": "C",
+    "verdict": "收入经 Lemon Squeezy 核实、切口是把贵套件拆成对话里的一次查询；上游数据接口与大厂 MCP 是主要风险，复制者宜切一个垂直数据（如本地商家或电商选品）小步验证。",
+    "score_breakdown": {
+      "feasibility": 7,
+      "velocity": 6,
+      "ceiling": 6,
+      "reliability": 6
+    },
+    "metrics": {
+      "difficulty_stars": 2,
+      "tech_barrier": "★★☆☆☆ (2/5)",
+      "cycle_time": "2~4 周出 MVP",
+      "initial_cost": "$100~$300",
+      "startup_cost": "$100~$300",
+      "est_monthly_profit": "$500 ~ $1,800 / 月（复制者稳态，单一垂直数据口径；对标方 MRR $970 为早期读数，不作承诺）",
+      "revenue_model": "7 天免费试用（100 额度）+ $35/月含 1,000 额度，额度包 $9 起加购（官网 2026-12 核实）"
+    },
+    "monetization_model": "7 天免费试用（100 额度）+ $35/月含 1,000 额度，额度包 $9 起加购（官网 2026-12 核实）",
+    "core_thesis": {
+      "market_pain": "独立站长查一个关键词难度，要么买每月 129 美元起的 SEO 套件、一个月开两次，要么在免费工具间来回切。AI 助手已经是他们写代码和写文章的地方，缺的只是对话里能直接调用的实时数据。站长为省下套件订阅、并在写作当下拿到数据付每月 35 美元，理由具体。",
+      "opportunity_arbitrage": "切口是数据接口的零售化：上游批发数据接口按次成本低，产品层打包成 35 美元月额度，用跨会话记忆（同一关键词上次查的结果与变化）做差异化，查询结果自动存档成看板。复制者切一个垂直数据领域做专用 MCP，避开与大套件正面比全量功能。"
+    },
+    "workflow_steps": [
+      {
+        "phase": "阶段 01",
+        "stage_tag": "逆向洞察",
+        "title": "锁定一个垂直数据领域",
+        "detail": "选本地商家、电商选品或应用商店关键词一类，访谈 10 名站长现在怎么查数据、每月为工具花多少。",
+        "deliverable": "单领域需求规格与查询清单"
+      },
+      {
+        "phase": "阶段 02",
+        "stage_tag": "极速构建",
+        "title": "MCP 服务与额度账本",
+        "detail": "托管 MCP 服务暴露 3~5 个查询工具，接上游数据接口，额度扣减、结果缓存与跨会话记忆一并上线。",
+        "deliverable": "粘贴地址即查的完整闭环"
+      },
+      {
+        "phase": "阶段 03",
+        "stage_tag": "商业闭环",
+        "title": "试用与额度订阅",
+        "detail": "7 天试用给 100 额度跑通真实查询，35 美元月费含 1,000 额度，超量额度包加购；失败查询不扣额度。",
+        "deliverable": "试用、订阅、加购三轨计费上线"
+      },
+      {
+        "phase": "阶段 04",
+        "stage_tag": "渠道冷启",
+        "title": "对比页与免费工具冷启",
+        "detail": "做与大套件的对比页和免费单点查询工具承接搜索，在独立开发社群发真实查询案例帖。",
+        "deliverable": "首批 40 个付费订阅与查询日志样本"
+      }
+    ],
+    "pitfalls_to_avoid": "上游数据接口的条款与涨价直接决定毛利，额度定价要预留成本上涨空间；大套件已在推自家 MCP，差异化只能靠垂直领域与记忆功能，不能拼全量；查询结果是估算数据，页面须明示非官方口径。",
+    "tools": [
+      "托管 MCP 服务",
+      "上游 SEO 数据接口",
+      "额度账本与缓存",
+      "Lemon Squeezy 订阅"
+    ],
+    "source_url": "https://contextbolt.com/ai-info/",
+    "created_at": "2026-12-12",
+    "en": {
+      "title": "ContextBolt-Style SEO Data MCP Service: Keyword and Backlink Data Inside the AI Assistant, Sold as Monthly Credits",
+      "category": "AI Wrappers & B2B Solutions",
+      "tags": [
+        "SEO Data",
+        "MCP Service",
+        "AI Assistant",
+        "Credit Pricing",
+        "Indie"
+      ],
+      "summary": "Hosted SEO MCP server that puts live keyword, SERP and backlink data inside Claude, Cursor and other AI assistants, sold as a monthly credit plan instead of a full SEO suite.",
+      "verdict": "Lemon Squeezy-verified revenue for unbundling an expensive suite into in-chat lookups; upstream data terms and suite-owned MCP servers are the main risks, so replicators should pick one vertical dataset.",
+      "metrics": {
+        "difficulty_stars": 2,
+        "tech_barrier": "★★☆☆☆ (2/5)",
+        "cycle_time": "2-4 weeks to MVP",
+        "initial_cost": "$100-$300",
+        "startup_cost": "$100-$300",
+        "est_monthly_profit": "$500 - $1,800 / mo (replicator steady state, single vertical dataset)",
+        "revenue_model": "7-day free trial (100 credits) + $35/mo for 1,000 credits, top-ups from $9",
+        "clean_model": "Credit subscription"
+      },
+      "monetization_model": "7-day free trial (100 credits) + $35/mo for 1,000 credits, top-ups from $9",
+      "deep_dive": {
+        "opportunity": "Indie site owners checking one keyword difficulty either pay $129/mo for a suite they open twice a month or hop between free tools. Their AI assistant is already where they write code and content; what is missing is live data callable inside the conversation. The wedge is retailing wholesale data APIs as a $35 monthly credit plan, differentiated by cross-session memory that reports what changed since the last lookup and a dashboard that saves every result.",
+        "workflow": [
+          "Phase 01: Pick one vertical dataset; interview 10 site owners on how they check data today and what tools cost them.",
+          "Phase 02: Ship a hosted MCP server with 3-5 lookup tools, credit ledger, caching and cross-session memory.",
+          "Phase 03: Add a 7-day trial with 100 credits, $35 monthly plan and credit top-ups; failed lookups cost nothing.",
+          "Phase 04: Publish comparison pages and a free single-lookup tool; post real lookup cases in indie communities."
+        ],
+        "risk_and_pitfalls": "Upstream data terms and price rises decide the margin, so credit pricing needs headroom. Suites are shipping their own MCP servers; differentiation must come from a vertical dataset and memory, not breadth. Figures are estimates and must be labelled as such.",
+        "tools": [
+          "Hosted MCP server",
+          "Upstream SEO data API",
+          "Credit ledger and cache",
+          "Lemon Squeezy subscription"
+        ]
+      }
+    }
+  }
+]

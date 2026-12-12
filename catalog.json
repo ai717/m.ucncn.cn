@@ -1,9 +1,12 @@
 {
   "name": "MoneyLab Verified Blueprints Catalog",
   "site_url": "https://m.ucncn.cn/",
-  "updated_at": "2026-12-11",
-  "total_count": 55,
+  "updated_at": "2026-12-12",
+  "total_count": 58,
   "existing_slugs": [
+    "contextbolt-seo-data-mcp",
+    "stagebuilder-pro-stage-plot-rider",
+    "autoprintemail-order-email-auto-print",
     "storyshort-faceless-short-video-automation",
     "soundboost-ai-music-mastering",
     "rybbit-open-source-web-analytics-hosted",
@@ -84,6 +87,66 @@
     "无代码模板资产"
   ],
   "projects": [
+    {
+      "id": "ml-20261212-003",
+      "slug": "contextbolt-seo-data-mcp",
+      "title": "ContextBolt 式 SEO 数据 MCP 服务：把关键词与外链数据接进 AI 助手，按月订阅卖额度",
+      "category": "AI应用与服务",
+      "tags": [
+        "SEO数据",
+        "MCP服务",
+        "AI助手",
+        "按额度计费",
+        "独立开发"
+      ],
+      "score": 63,
+      "rating_tier": "C",
+      "summary": "给独立开发者和小站长把实时 SEO 数据接进 Claude、Cursor 等 AI 助手：粘贴一个 MCP 地址，就能在对话里查关键词难度、搜索量、竞品外链，不用买整套 SEO 工具订阅。对标 ContextBolt 经 TrustMRR/Lemon Squeezy 核实 2026-11-27 MRR 970 美元、63 个订阅、近 30 天收入 870 美元、累计 4,270 美元，官网定价 35 美元/月含 1,000 额度。",
+      "monetization_model": "7 天免费试用（100 额度）+ $35/月含 1,000 额度，额度包 $9 起加购（官网 2026-12 核实）",
+      "est_monthly_profit": "$500 ~ $1,800 / 月（复制者稳态，单一垂直数据口径；对标方 MRR $970 为早期读数，不作承诺）",
+      "landing_url_zh": "https://m.ucncn.cn/p/contextbolt-seo-data-mcp/",
+      "landing_url_en": "https://m.ucncn.cn/en/p/contextbolt-seo-data-mcp/"
+    },
+    {
+      "id": "ml-20261212-002",
+      "slug": "stagebuilder-pro-stage-plot-rider",
+      "title": "StageBuilder Pro 式舞台图工具：乐队摆位一键出舞台图、输入表和技术骑手 PDF，按月订阅",
+      "category": "出海/独立开发",
+      "tags": [
+        "舞台图",
+        "乐队巡演",
+        "技术骑手",
+        "垂直工具",
+        "订阅制"
+      ],
+      "score": 65,
+      "rating_tier": "C",
+      "summary": "给乐队、DJ 和巡演制作团队在浏览器里摆舞台：拖放乐器与设备生成 3D 与俯视图，自动出输入表和 PDF 技术骑手，演出前发给场地方。对标 StageBuilder Pro 经 TrustMRR/Stripe 核实 2026-11-02 MRR 1,398 美元、177 个订阅、近 30 天收入 2,043 美元、累计 13,696 美元；BizPeel 2026-12-11 公开渠道读数 MRR 约 1,730 美元、189 个订阅，仅作趋势参考，收入以 TrustMRR 为准。",
+      "monetization_model": "免费档（1 张云端舞台图）+ Pro $10/月（$100/年）+ Elite $20/月（$200/年）+ Lifetime $400 一次买断（官网 2026-12 核实）",
+      "est_monthly_profit": "$400 ~ $1,500 / 月（复制者稳态，单一乐队细分口径；对标方 MRR $1,398 为成熟读数，不作承诺）",
+      "landing_url_zh": "https://m.ucncn.cn/p/stagebuilder-pro-stage-plot-rider/",
+      "landing_url_en": "https://m.ucncn.cn/en/p/stagebuilder-pro-stage-plot-rider/"
+    },
+    {
+      "id": "ml-20261212-001",
+      "slug": "autoprintemail-order-email-auto-print",
+      "title": "AutoPrintEmail 式订单邮件自动打印：盯住订单邮箱，来信自动打到指定打印机，按台收月费或买断",
+      "category": "出海/独立开发",
+      "tags": [
+        "自动打印",
+        "订单邮箱",
+        "桌面应用",
+        "终身授权",
+        "小商家"
+      ],
+      "score": 68,
+      "rating_tier": "C",
+      "summary": "给仓库、药房、诊所、快递站这类还靠纸面流转的小商家做桌面应用：盯住 orders@、invoices@、fax@ 这类邮箱，新邮件和 PDF 附件一到就自动打到指定打印机，不用人工开邮箱点打印。对标 AutoPrintEmail 经 TrustMRR/Stripe 核实 2026-11-21 MRR 约 615 美元、31 个订阅、累计收入 26,320 美元，主要现金来自 499 美元终身授权，普通周月现金约 1,200~1,700 美元，累计打印 9 万多封。",
+      "monetization_model": "3 天免费试用 + $29/月/台 或 $499 一次买断/台（官网 2026-12 核实），不限邮箱数",
+      "est_monthly_profit": "$500 ~ $1,800 / 月（复制者稳态，单一纸面行业口径；对标方累计 $26,320、终身授权为主，不作承诺）",
+      "landing_url_zh": "https://m.ucncn.cn/p/autoprintemail-order-email-auto-print/",
+      "landing_url_en": "https://m.ucncn.cn/en/p/autoprintemail-order-email-auto-print/"
+    },
     {
       "id": "ml-20261211-001",
       "slug": "storyshort-faceless-short-video-automation",
