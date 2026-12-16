@@ -1,9 +1,12 @@
 {
   "name": "MoneyLab Verified Blueprints Catalog",
   "site_url": "https://m.ucncn.cn/",
-  "updated_at": "2026-12-12",
-  "total_count": 58,
+  "updated_at": "2026-12-16",
+  "total_count": 61,
   "existing_slugs": [
+    "subscribr-presell-youtube-script-tool",
+    "nordpolgruss-ai-santa-video",
+    "car-dealer-tracker-vehicle-profit-app",
     "contextbolt-seo-data-mcp",
     "stagebuilder-pro-stage-plot-rider",
     "autoprintemail-order-email-auto-print",
@@ -87,6 +90,66 @@
     "无代码模板资产"
   ],
   "projects": [
+    {
+      "id": "ml-20261216-112",
+      "slug": "subscribr-presell-youtube-script-tool",
+      "title": "Subscribr 式先预售再开发的 YouTube AI 脚本工具：阶梯价预售 50 个终身授权验证付费，再订阅收费",
+      "category": "AI应用与服务",
+      "tags": [
+        "YouTube创作者",
+        "AI脚本",
+        "预售验证",
+        "订阅制",
+        "程序化SEO"
+      ],
+      "score": 60,
+      "rating_tier": "C",
+      "summary": "给 YouTube 创作者的 AI 选题与脚本工具：创始人先用阶梯价预售 50 个终身授权（每 10 个涨一档、承诺退款、60 天交付），2~3 天收约 20,000 美元，再用 AI 编程建成产品，之后按订阅收费。对标 Subscribr 收入为创始人自述（C 级，未经支付核验）：通常约 30,000 美元/月订阅收入、过去一年销售超 700,000 美元、4,000+ 客户，月成本约 7,000 美元；现行官网定价已涨到 Growth 99 美元/月、Pro 249 美元/月、Max 499 美元/月（2026-11 核实）。复制者应复制的是预售验证法加单一创作者垂类，而不是整套功能，务实目标月入 1,000~3,500 美元。",
+      "monetization_model": "订阅制：Growth 99 美元/月、Pro 249 美元/月、Max 499 美元/月（官网 2026-11 核实）；冷启可用阶梯价终身授权预售验证",
+      "est_monthly_profit": "$1,000 ~ $3,500 / 月（复制者稳态，单一创作者垂类口径；对标方自述约 $30,000/月为成熟流水、未经支付核验，不作承诺）",
+      "landing_url_zh": "https://m.ucncn.cn/p/subscribr-presell-youtube-script-tool/",
+      "landing_url_en": "https://m.ucncn.cn/en/p/subscribr-presell-youtube-script-tool/"
+    },
+    {
+      "id": "ml-20261216-110",
+      "slug": "nordpolgruss-ai-santa-video",
+      "title": "Nordpolgruß 式 AI 圣诞老人念名视频：家长填孩子姓名与夸奖点，几分钟生成个性化节日视频，19.90 欧元一条",
+      "category": "AI应用与服务",
+      "tags": [
+        "AI视频",
+        "节日消费",
+        "个性化视频",
+        "一次性付费",
+        "家长付费"
+      ],
+      "score": 60,
+      "rating_tier": "C",
+      "summary": "单人运营的节日个性化视频站：家长填孩子姓名、今年的成就、宠物与愿望，先听姓名发音预览，付款后 AI 自动生成圣诞老人念名夸奖视频并邮件交付，19.90 欧元/条，兄弟姐妹 6.99 欧元加购、圣诞歌曲 19.90 欧元加购。对标 Nordpolgruß 经 TrustMRR/Stripe 支付验证：2026-11-17 上线，至 12-08 近 30 天收入 8,131 美元、近 7 天 6,224 美元，12-15 读数近 30 天约 13,200 美元（营收非利润，广告与 AI 成本未公开），MRR 为 0、全是一次性收入。复制者须提前 6~8 周布局单一国家与语言，并把同一流水线扩到生日、复活节等节点摊平季节性，务实目标单季 3,000~10,000 美元流水。",
+      "monetization_model": "一次性付费：首个孩子 19.90 欧元、每多一个兄弟姐妹 6.99 欧元、圣诞歌曲加购 19.90 欧元、照片入册约 4.90 欧元（对标方条款 2026-12 核实）",
+      "est_monthly_profit": "单季 $3,000 ~ $10,000 流水（节前 4~6 周集中，扣广告与 API 后利润率未验证；对标方近 30 天 $8,131~$13,200 为成熟读数，不作承诺）",
+      "landing_url_zh": "https://m.ucncn.cn/p/nordpolgruss-ai-santa-video/",
+      "landing_url_en": "https://m.ucncn.cn/en/p/nordpolgruss-ai-santa-video/"
+    },
+    {
+      "id": "ml-20261216-114",
+      "slug": "car-dealer-tracker-vehicle-profit-app",
+      "title": "Car Dealer Tracker 式二手车商单车利润核算 App：每车一卡记全成本，自动算真实净利，按月订阅",
+      "category": "出海/独立开发",
+      "tags": [
+        "二手车商",
+        "利润核算",
+        "垂直SaaS",
+        "订阅制",
+        "应用商店获客"
+      ],
+      "score": 63,
+      "rating_tier": "C",
+      "summary": "给独立二手车商与翻车小贩的单车利润核算 App：每辆车一张卡记录 VIN、照片、进价、维修、运输与买家付款，自动算扣全成本后的真实净利，免费 2 辆车、Solo 24.49 美元/月、Dealership 49 美元/月。对标 Car Dealer Tracker 经 TrustMRR/RevenueCat 支付验证（2026-12-15）：近 30 天收入 3,425 美元、MRR 1,657 美元/92 个订阅、累计 10,584 美元，MRR 连续 13 个月从 11 美元涨到 1,657 美元，应用商店自然搜索获客、零广告，创始人为前车商单人运营（营收非利润，成本自述约 32 美元/月加商店抽成）。复制者须选一个国家或车种切入，务实目标月入 600~2,000 美元。",
+      "monetization_model": "订阅制：免费 2 辆车，Solo 24.49 美元/月（189 美元/年），Dealership 49 美元/月（490 美元/年），官网与应用商店 2026-12 核实",
+      "est_monthly_profit": "$600 ~ $2,000 / 月（复制者稳态，单国单车种口径；对标方 MRR $1,657 为成熟读数，不作承诺）",
+      "landing_url_zh": "https://m.ucncn.cn/p/car-dealer-tracker-vehicle-profit-app/",
+      "landing_url_en": "https://m.ucncn.cn/en/p/car-dealer-tracker-vehicle-profit-app/"
+    },
     {
       "id": "ml-20261212-003",
       "slug": "contextbolt-seo-data-mcp",

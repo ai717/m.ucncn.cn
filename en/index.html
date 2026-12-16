@@ -98,7 +98,7 @@
       "@id": "https://m.ucncn.cn/en/#itemlist",
       "name": "Featured Micro-Business & Solopreneur Blueprints",
       "description": "Objectively deconstructed business playbooks with audited unit economics and executable turnkey AI agent skills.",
-      "numberOfItems": 58,
+      "numberOfItems": 61,
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -1383,6 +1383,167 @@
   <!-- Application Logic -->
   <script>
     const EMBEDDED_PROJECTS = [
+  {
+    "id": "ml-20261216-114",
+    "slug": "car-dealer-tracker-vehicle-profit-app",
+    "score": 63,
+    "rating_tier": "C",
+    "score_breakdown": {
+      "feasibility": 6,
+      "velocity": 6,
+      "ceiling": 6,
+      "reliability": 7
+    },
+    "source_url": "https://webhunter.io/en/stories/car-dealer-tracker",
+    "created_at": "2026-12-16",
+    "title": "Per-Vehicle Profit Tracker for Independent Used-Car Dealers",
+    "category": "Micro-SaaS & Automation",
+    "tags": [
+      "Used-Car Dealers",
+      "Profit Tracking",
+      "Vertical SaaS",
+      "Subscription",
+      "App Store"
+    ],
+    "summary": "One card per car records VIN, photos, purchase price, repairs, transport and buyer payments, computing true net profit after all costs. Free for 2 cars, Solo $24.49/month, Dealership $49/month. Payment-verified via TrustMRR/RevenueCat: $3,425 in 30 days, $1,657 MRR from 92 subscriptions, 13 straight months of MRR growth, zero ads. Copycats pick one country or segment, targeting $600-$2,000/month.",
+    "verdict": "Tier C, worth watching: verified subscription revenue rising for 13 months, dealer-friendly pricing, zero-ad app-store acquisition and very light costs; but the niche is narrow, MRR is only $1,657, the founder listed it for sale at $119,000, and outsiders easily get cost categories wrong. Best for builders with dealer access who enter one country first.",
+    "metrics": {
+      "difficulty_stars": 3,
+      "tech_barrier": "★★★☆☆ (3/5)",
+      "cycle_time": "4-6 weeks to single-platform MVP",
+      "initial_cost": "$170-$400",
+      "startup_cost": "$170-$400",
+      "est_monthly_profit": "$600-$2,000/month for a copycat in one country (benchmark MRR $1,657, not a promise)",
+      "revenue_model": "Subscription: free 2 cars, Solo $24.49/month, Dealership $49/month",
+      "clean_model": "Subscription"
+    },
+    "monetization_model": "Subscription: free 2 cars, Solo $24.49/month, Dealership $49/month",
+    "deep_dive": {
+      "opportunity": "Do one job well: one card per car, costs logged in seconds, net profit and days-in-stock computed automatically. A free 2-car tier gets real inventory into the app before the paywall, and low-competition app-store search terms deliver zero-ad acquisition. Localize tax and title-transfer cost categories for one country to build a moat.",
+      "workflow": [
+        "Phase 01: Interview 10-15 independent dealers, enumerate every per-vehicle cost category, pick one country or segment.",
+        "Phase 02: Ship a single-platform MVP: vehicle cards, cost ledger, buyer payments, net-profit and days-in-stock engine, exports.",
+        "Phase 03: Add RevenueCat or Paddle subscriptions with Solo and Dealership tiers and ASO around profit-tracking keywords.",
+        "Phase 04: Grow through dealer communities with profit-math case posts, localize tax and currency rules, push annual plans."
+      ],
+      "risk_and_pitfalls": "Verified MRR is revenue, not profit; the roughly 85% margin is founder-reported. The business was listed for sale at $119,000, so future update cadence is uncertain. The niche ceiling is set by independent dealer counts in one country. Outsiders must interview dealers to get cost categories right.",
+      "tools": [
+        "SwiftUI",
+        "Kotlin",
+        "Supabase",
+        "RevenueCat",
+        "Paddle",
+        "Cloudflare"
+      ]
+    }
+  },
+  {
+    "id": "ml-20261216-110",
+    "slug": "nordpolgruss-ai-santa-video",
+    "score": 60,
+    "rating_tier": "C",
+    "score_breakdown": {
+      "feasibility": 8,
+      "velocity": 6,
+      "ceiling": 5,
+      "reliability": 5
+    },
+    "source_url": "https://webhunter.io/en/stories/nordpolgruss",
+    "created_at": "2026-12-16",
+    "title": "AI Santa Name-Check Video: Personalized Holiday Videos for Parents at EUR 19.90",
+    "category": "AI Wrappers & B2B Solutions",
+    "tags": [
+      "AI Video",
+      "Seasonal Commerce",
+      "Personalized Video",
+      "One-Time Payment",
+      "Parents"
+    ],
+    "summary": "A solo-run seasonal video site: parents enter a child's name and praise points, preview the name pronunciation, pay EUR 19.90, and receive an AI Santa video greeting the child by name within minutes, with sibling and song add-ons. Payment-verified via TrustMRR/Stripe: launched 2026-11-17, $8,131 in the 30 days to Dec 8 and about $13,200 by Dec 15 (revenue, not profit), zero MRR. Copycats must launch 6-8 weeks early in one country and reuse the pipeline for birthdays and other holidays.",
+    "verdict": "Tier C, worth watching: an off-the-shelf AI pipeline reached payment-verified five-figure seasonal revenue in three weeks, but demand hard-stops on Dec 25, MRR is zero, acquisition depends on Meta ads with undisclosed cost, and child-data compliance is demanding. Only viable with early launch, one country and language, and year-round occasion expansion.",
+    "metrics": {
+      "difficulty_stars": 2,
+      "tech_barrier": "★★☆☆☆ (2/5)",
+      "cycle_time": "2-3 weeks to build, launch 6-8 weeks before season",
+      "initial_cost": "$100-$300",
+      "startup_cost": "$100-$300",
+      "est_monthly_profit": "$3,000-$10,000 revenue per season, concentrated in 4-6 pre-holiday weeks (benchmark $8,131-$13,200 per 30 days, not a promise)",
+      "revenue_model": "One-time: EUR 19.90 first child, EUR 6.99 per sibling, EUR 19.90 song add-on",
+      "clean_model": "One-time seasonal sales"
+    },
+    "monetization_model": "One-time: EUR 19.90 first child, EUR 6.99 per sibling, EUR 19.90 song add-on",
+    "deep_dive": {
+      "opportunity": "Turn the whole production line into one form: name, achievements, pet, wish. A pronunciation preview before payment removes the biggest objection; script, voice, lip-sync and email delivery then run automatically with near-zero marginal labor. Sibling and song add-ons lift order value at near-zero marginal cost, and the same pipeline with new characters covers birthdays and other occasions to flatten seasonality.",
+      "workflow": [
+        "Phase 01: Pick one country and language, map competitor pricing and a year-round occasion calendar, interview 10 parents on the EUR 19.90 price point.",
+        "Phase 02: Build the pipeline: form, script generation, voice synthesis, lip-sync on fixed character footage, storage and email delivery, with pre-payment name preview.",
+        "Phase 03: Add Stripe one-time payments and add-ons, parental consent, child-data minimization, automatic deletion and AI-content disclosure.",
+        "Phase 04: Test Meta ads 6-8 weeks early, scale only if acquisition cost stays under 30% of order value, then launch a birthday edition."
+      ],
+      "risk_and_pitfalls": "Verified revenue is not profit; ad and AI costs are undisclosed. Demand ends Dec 25 and MRR is zero without occasion expansion. Child names and photos require parental consent, minimization, expiry deletion and clear AI disclosure. Cheaper competitors exist; defend price with preview, speed and add-ons, not discounts.",
+      "tools": [
+        "Next.js",
+        "OpenAI",
+        "ElevenLabs",
+        "fal.ai",
+        "Stripe",
+        "Vercel"
+      ]
+    }
+  },
+  {
+    "id": "ml-20261216-112",
+    "slug": "subscribr-presell-youtube-script-tool",
+    "score": 60,
+    "rating_tier": "C",
+    "score_breakdown": {
+      "feasibility": 5,
+      "velocity": 6,
+      "ceiling": 8,
+      "reliability": 5
+    },
+    "source_url": "https://opcreport.cn/opc-report-2026-12-12-0005/",
+    "created_at": "2026-12-16",
+    "title": "Pre-Sell-Then-Build AI Script Tool for YouTube Creators",
+    "category": "AI Wrappers & B2B Solutions",
+    "tags": [
+      "YouTube Creators",
+      "AI Scripts",
+      "Pre-Sale Validation",
+      "Subscription",
+      "Programmatic SEO"
+    ],
+    "summary": "The founder pre-sold 50 lifetime licenses on a rising ladder with a refund promise and 60-day delivery, collecting about $20,000 before building, then moved to subscriptions now priced at $99-$499/month. Revenue is founder-reported and not payment-verified: about $30,000/month and over $700,000 in past-year sales. Copy the pre-sale method in one creator niche, targeting $1,000-$3,500/month.",
+    "verdict": "Tier C, worth watching: the pre-sale validates willingness to pay before any code, and subscription pricing is verified, but revenue is self-reported, the founder brought 25 years of experience and an audience, and general models keep absorbing script features. Pick one creator niche, pre-sell first, and stop if it does not sell.",
+    "metrics": {
+      "difficulty_stars": 3,
+      "tech_barrier": "★★★☆☆ (3/5)",
+      "cycle_time": "1 week pre-sale, 60 days to MVP",
+      "initial_cost": "$100-$500",
+      "startup_cost": "$100-$500",
+      "est_monthly_profit": "$1,000-$3,500/month for a copycat in one creator niche (benchmark self-reported $30,000/month, not a promise)",
+      "revenue_model": "Subscription: Growth $99/month, Pro $249/month, Max $499/month; tiered lifetime pre-sale for validation",
+      "clean_model": "Subscription"
+    },
+    "monetization_model": "Subscription: Growth $99/month, Pro $249/month, Max $499/month; tiered lifetime pre-sale for validation",
+    "deep_dive": {
+      "opportunity": "The arbitrage is sequencing: sell before building. Build a 1,000-person email list with free teardown content, pre-sell 50 lifetime licenses on a rising ladder with a refund promise and a 60-day deadline, and let pre-sale cash fund and validate the build. Serve one creator niche deeply - outlier teardowns, channel voice, script structure - and price against a professional creator's hourly rate.",
+      "workflow": [
+        "Phase 01: Pick one creator niche, build a 500-1,000 person email list with free teardown reports, interview 15 professional creators.",
+        "Phase 02: Pre-sell 50 lifetime licenses in five rising price tiers with refund promise and 60-day delivery; build only if the threshold is met.",
+        "Phase 03: Ship outlier teardown, topic generation and voice-matched scripts in 60 days, with per-user model-cost caps.",
+        "Phase 04: Move new users to subscription only, retire lifetime deals, and grow via programmatic SEO and creator word of mouth."
+      ],
+      "risk_and_pitfalls": "Revenue is founder-reported, not payment-verified. The founder's experience and audience inflate pre-sale conversion versus a newcomer. General models erode script features; moat must come from niche data and workflow embedding. Cap model costs per user and cap lifetime seats - they borrow from future revenue.",
+      "tools": [
+        "Claude Code",
+        "Next.js",
+        "Stripe",
+        "Email list tooling",
+        "Programmatic SEO"
+      ]
+    }
+  },
   {
     "id": "ml-20261212-001",
     "slug": "autoprintemail-order-email-auto-print",

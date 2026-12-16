@@ -1,0 +1,125 @@
+[
+  {
+    "id": "ml-20261216-114",
+    "title": "Car Dealer Tracker 式二手车商单车利润核算 App：每车一卡记全成本，自动算真实净利，按月订阅",
+    "title_en": "Per-Vehicle Profit Tracker for Independent Used-Car Dealers: One Card per Car, True Net Profit, Monthly Subscription",
+    "slug": "car-dealer-tracker-vehicle-profit-app",
+    "category": "出海/独立开发",
+    "tags": [
+      "二手车商",
+      "利润核算",
+      "垂直SaaS",
+      "订阅制",
+      "应用商店获客"
+    ],
+    "summary": "给独立二手车商与翻车小贩的单车利润核算 App：每辆车一张卡记录 VIN、照片、进价、维修、运输与买家付款，自动算扣全成本后的真实净利，免费 2 辆车、Solo 24.49 美元/月、Dealership 49 美元/月。对标 Car Dealer Tracker 经 TrustMRR/RevenueCat 支付验证（2026-12-15）：近 30 天收入 3,425 美元、MRR 1,657 美元/92 个订阅、累计 10,584 美元，MRR 连续 13 个月从 11 美元涨到 1,657 美元，应用商店自然搜索获客、零广告，创始人为前车商单人运营（营收非利润，成本自述约 32 美元/月加商店抽成）。复制者须选一个国家或车种切入，务实目标月入 600~2,000 美元。",
+    "summary_en": "A per-vehicle profit app for independent used-car dealers and flippers: one card per car records VIN, photos, purchase price, repairs, transport and buyer payments, then computes true net profit after all costs. Free for 2 cars, Solo $24.49/month, Dealership $49/month. The benchmark is payment-verified via TrustMRR/RevenueCat (2026-12-15): $3,425 in the last 30 days, $1,657 MRR from 92 subscriptions, $10,584 all time, MRR up 13 straight months from $11, acquired via app-store search with zero ads, run solo by a former dealer (revenue, not profit). Copycats should pick one country or vehicle segment, targeting $600-$2,000/month.",
+    "score": 63,
+    "rating_tier": "C",
+    "prototype": "C",
+    "verdict": "C 级值得观察：收入经 RevenueCat 支付验证、订阅曲线连续 13 个月抬升、客单价 24.49~49 美元对车商是小钱、应用商店自然搜索零广告获客，成本结构极轻；但垂类市场窄、MRR 仅 1,657 美元、创始人已以 119,000 美元挂牌出售，后续更新与支持存在不确定性，没有一线车商经验的人复制时容易做错成本口径。适合有行业资源或能蹲点访谈车商的人单国切入。",
+    "score_breakdown": {
+      "feasibility": 6,
+      "velocity": 6,
+      "ceiling": 6,
+      "reliability": 7
+    },
+    "metrics": {
+      "difficulty_stars": 3,
+      "tech_barrier": "★★★☆☆ (3/5)",
+      "cycle_time": "4~6 周出单平台 MVP，订阅爬坡以月计",
+      "initial_cost": "$170~$400（开发者账号、服务器、域名）",
+      "startup_cost": "$170~$400",
+      "est_monthly_profit": "$600 ~ $2,000 / 月（复制者稳态，单国单车种口径；对标方 MRR $1,657 为成熟读数，不作承诺）",
+      "revenue_model": "订阅制：免费 2 辆车，Solo 24.49 美元/月（189 美元/年），Dealership 49 美元/月（490 美元/年），官网与应用商店 2026-12 核实"
+    },
+    "monetization_model": "订阅制：免费 2 辆车，Solo 24.49 美元/月（189 美元/年），Dealership 49 美元/月（490 美元/年），官网与应用商店 2026-12 核实",
+    "core_thesis": {
+      "market_pain": "独立二手车商算利润靠脑子加表格：进价记得清，维修、运输、过户、利息、降价这些漏记成本最容易被忘，最后卖完才发现没赚钱甚至亏钱。大型经销商 DMS 系统贵且重，小车商用不起也不想学；通用记账软件又没有按车归集成本的概念。车商愿意为「每辆车到底赚多少」这个答案付每月一顿饭钱，因为算错一辆车的成本就够付几年订阅费。",
+      "opportunity_arbitrage": "切口是只做一件事并做到顺手：每车一卡、成本随手记、净利自动算、库存天数提醒降价。免费 2 辆车让车商先把真实库存录进来形成沉没成本，超过就付费；应用商店里「car dealer profit」类搜索词竞争小，自然流量零广告成本。创始人前车商身份保证成本口径与话术都对味，复制者要用蹲点访谈补齐行业经验，并选一个国家把税费与过户口径做本地化形成壁垒。"
+    },
+    "workflow_steps": [
+      {
+        "phase": "阶段 01",
+        "stage_tag": "逆向洞察",
+        "title": "蹲点访谈与成本口径定版",
+        "detail": "访谈 10~15 位独立车商，列全单车成本项（进价、维修、运输、过户、利息、佣金）与他们现在的记录方式，选定一个国家或车种作为首发市场。",
+        "deliverable": "成本口径清单与首发市场定版"
+      },
+      {
+        "phase": "阶段 02",
+        "stage_tag": "极速构建",
+        "title": "单平台 MVP 与利润引擎",
+        "detail": "先做一个平台：车辆卡片、成本流水、买家付款、净利与库存天数自动计算、CSV/PDF 导出；免费额度 2 辆车，超额触发订阅。",
+        "deliverable": "可上架的 MVP 与利润计算引擎"
+      },
+      {
+        "phase": "阶段 03",
+        "stage_tag": "商业闭环",
+        "title": "订阅与应用商店上架",
+        "detail": "接入 RevenueCat 或 Paddle 订阅，Solo 与 Dealership 两档定价，商店页面围绕利润核算关键词做 ASO，截图直接展示单车净利卡片。",
+        "deliverable": "订阅闭环与商店上架页"
+      },
+      {
+        "phase": "阶段 04",
+        "stage_tag": "渠道冷启",
+        "title": "车商社群冷启与本地化",
+        "detail": "进本地车商社群与论坛以算账案例分享获客，不投广告；按首发国家补税费、过户与货币口径，年付折扣提高留存。",
+        "deliverable": "首批 30 个付费车商与本地化版本"
+      }
+    ],
+    "pitfalls_to_avoid": "MRR 1,657 美元是支付验证的营收不是利润，创始人自述成本约 32 美元/月加 15% 商店抽成、毛利约 85% 未经审计；2026-12-15 已以 119,000 美元挂牌出售，买家接手后的更新节奏未知。垂类天花板有限，单国独立车商数量决定上限，不要按大市场估值。没有车商一线经验最容易错在成本口径与话术，必须访谈补齐。应用商店抽成与审核政策、订阅退款都会侵蚀收入，年付占比与流失率要盯紧。",
+    "tools": [
+      "SwiftUI",
+      "Kotlin",
+      "Supabase",
+      "RevenueCat",
+      "Paddle",
+      "Cloudflare"
+    ],
+    "source_url": "https://webhunter.io/en/stories/car-dealer-tracker",
+    "created_at": "2026-12-16",
+    "en": {
+      "title": "Per-Vehicle Profit Tracker for Independent Used-Car Dealers",
+      "category": "Micro-SaaS & Automation",
+      "tags": [
+        "Used-Car Dealers",
+        "Profit Tracking",
+        "Vertical SaaS",
+        "Subscription",
+        "App Store"
+      ],
+      "summary": "One card per car records VIN, photos, purchase price, repairs, transport and buyer payments, computing true net profit after all costs. Free for 2 cars, Solo $24.49/month, Dealership $49/month. Payment-verified via TrustMRR/RevenueCat: $3,425 in 30 days, $1,657 MRR from 92 subscriptions, 13 straight months of MRR growth, zero ads. Copycats pick one country or segment, targeting $600-$2,000/month.",
+      "verdict": "Tier C, worth watching: verified subscription revenue rising for 13 months, dealer-friendly pricing, zero-ad app-store acquisition and very light costs; but the niche is narrow, MRR is only $1,657, the founder listed it for sale at $119,000, and outsiders easily get cost categories wrong. Best for builders with dealer access who enter one country first.",
+      "metrics": {
+        "difficulty_stars": 3,
+        "tech_barrier": "★★★☆☆ (3/5)",
+        "cycle_time": "4-6 weeks to single-platform MVP",
+        "initial_cost": "$170-$400",
+        "startup_cost": "$170-$400",
+        "est_monthly_profit": "$600-$2,000/month for a copycat in one country (benchmark MRR $1,657, not a promise)",
+        "revenue_model": "Subscription: free 2 cars, Solo $24.49/month, Dealership $49/month",
+        "clean_model": "Subscription"
+      },
+      "monetization_model": "Subscription: free 2 cars, Solo $24.49/month, Dealership $49/month",
+      "deep_dive": {
+        "opportunity": "Do one job well: one card per car, costs logged in seconds, net profit and days-in-stock computed automatically. A free 2-car tier gets real inventory into the app before the paywall, and low-competition app-store search terms deliver zero-ad acquisition. Localize tax and title-transfer cost categories for one country to build a moat.",
+        "workflow": [
+          "Phase 01: Interview 10-15 independent dealers, enumerate every per-vehicle cost category, pick one country or segment.",
+          "Phase 02: Ship a single-platform MVP: vehicle cards, cost ledger, buyer payments, net-profit and days-in-stock engine, exports.",
+          "Phase 03: Add RevenueCat or Paddle subscriptions with Solo and Dealership tiers and ASO around profit-tracking keywords.",
+          "Phase 04: Grow through dealer communities with profit-math case posts, localize tax and currency rules, push annual plans."
+        ],
+        "risk_and_pitfalls": "Verified MRR is revenue, not profit; the roughly 85% margin is founder-reported. The business was listed for sale at $119,000, so future update cadence is uncertain. The niche ceiling is set by independent dealer counts in one country. Outsiders must interview dealers to get cost categories right.",
+        "tools": [
+          "SwiftUI",
+          "Kotlin",
+          "Supabase",
+          "RevenueCat",
+          "Paddle",
+          "Cloudflare"
+        ]
+      }
+    }
+  }
+]

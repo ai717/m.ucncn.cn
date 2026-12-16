@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="dark">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-NWJ2D2NRYK"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-NWJ2D2NRYK');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Car Dealer Tracker 式二手车商单车利润核算 App：每车一卡记全成本，自动算真实净利，按月订阅 - 商业模式尽调与落地SOP | 搞钱实验室 MoneyLab</title>
+  <meta name="description" content="搞钱实验室对【Car Dealer Tracker 式二手车商单车利润核算 App：每车一卡记全成本，自动算真实净利，按月订阅】的深度商业模式尽调。预期月利：$600 ~ $2,000 / 月（复制者稳态，单国单车种口径；对标方 MRR $1,657 为成熟读数，不作承诺）。包含真实商业逻辑、4步落地SOP、避坑防线与开箱即用 AI Prompt / SKILL.md。">
+  <meta name="keywords" content="二手车商, 利润核算, 垂直SaaS, 订阅制, 应用商店获客, MoneyLab, Solopreneur, Micro-SaaS">
+  <meta name="author" content="MoneyLab Research Team">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <link rel="canonical" href="https://m.ucncn.cn/p/car-dealer-tracker-vehicle-profit-app/">
+  <link rel="alternate" hreflang="zh-CN" href="https://m.ucncn.cn/p/car-dealer-tracker-vehicle-profit-app/">
+  <link rel="alternate" hreflang="en" href="https://m.ucncn.cn/en/p/car-dealer-tracker-vehicle-profit-app/">
+  <link rel="alternate" hreflang="x-default" href="https://m.ucncn.cn/en/p/car-dealer-tracker-vehicle-profit-app/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://m.ucncn.cn/p/car-dealer-tracker-vehicle-profit-app/">
+  <meta property="og:site_name" content="MoneyLab">
+  <meta property="og:title" content="Car Dealer Tracker 式二手车商单车利润核算 App：每车一卡记全成本，自动算真实净利，按月订阅">
+  <meta property="og:description" content="给独立二手车商与翻车小贩的单车利润核算 App：每辆车一张卡记录 VIN、照片、进价、维修、运输与买家付款，自动算扣全成本后的真实净利，免费 2 辆车、Solo 24.49 美元/月、Dealership 49 美元/月。对标 Car Dealer Tracker 经 TrustMRR/RevenueCat 支付验证（2026-12-15）：近 30 天收入 3,425 美元、MRR 1,657 美元/92 个订阅、累计 10,584 美元，MRR 连续 13 个月从 11 美元涨到 1,657 美元，应用商店自然搜索获客、零广告，创始人为前车商单人运营（营收非利润，成本自述约 32 美元/月加商店抽成）。复制者须选一个国家或车种切入，务实目标月入 600~2,000 美元。">
+  <meta property="og:image" content="https://m.ucncn.cn/moneylab_stripe_cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://m.ucncn.cn/p/car-dealer-tracker-vehicle-profit-app/">
+  <meta name="twitter:title" content="Car Dealer Tracker 式二手车商单车利润核算 App：每车一卡记全成本，自动算真实净利，按月订阅">
+  <meta name="twitter:description" content="给独立二手车商与翻车小贩的单车利润核算 App：每辆车一张卡记录 VIN、照片、进价、维修、运输与买家付款，自动算扣全成本后的真实净利，免费 2 辆车、Solo 24.49 美元/月、Dealership 49 美元/月。对标 Car Dealer Tracker 经 TrustMRR/RevenueCat 支付验证（2026-12-15）：近 30 天收入 3,425 美元、MRR 1,657 美元/92 个订阅、累计 10,584 美元，MRR 连续 13 个月从 11 美元涨到 1,657 美元，应用商店自然搜索获客、零广告，创始人为前车商单人运营（营收非利润，成本自述约 32 美元/月加商店抽成）。复制者须选一个国家或车种切入，务实目标月入 600~2,000 美元。">
+  <meta name="twitter:image" content="https://m.ucncn.cn/moneylab_stripe_cover.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="https://m.ucncn.cn/favicon.svg">
+
+  <!-- Tailwind CSS CDN with Custom Theme Tokens -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              black: '#060709',
+              surface: '#0f1218',
+              surfaceHover: '#161b24',
+              border: '#1c222e',
+              borderHighlight: '#2a3447',
+              textPrimary: '#f1f5f9',
+              textSecondary: '#94a3b8',
+              textMuted: '#64748b',
+              primary: '#10b981'
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "@id": "https://m.ucncn.cn/p/car-dealer-tracker-vehicle-profit-app/#article",
+      "headline": "Car Dealer Tracker 式二手车商单车利润核算 App：每车一卡记全成本，自动算真实净利，按月订阅",
+      "description": "给独立二手车商与翻车小贩的单车利润核算 App：每辆车一张卡记录 VIN、照片、进价、维修、运输与买家付款，自动算扣全成本后的真实净利，免费 2 辆车、Solo 24.49 美元/月、Dealership 49 美元/月。对标 Car Dealer Tracker 经 TrustMRR/RevenueCat 支付验证（2026-12-15）：近 30 天收入 3,425 美元、MRR 1,657 美元/92 个订阅、累计 10,584 美元，MRR 连续 13 个月从 11 美元涨到 1,657 美元，应用商店自然搜索获客、零广告，创始人为前车商单人运营（营收非利润，成本自述约 32 美元/月加商店抽成）。复制者须选一个国家或车种切入，务实目标月入 600~2,000 美元。",
+      "author": {
+        "@type": "Organization",
+        "name": "MoneyLab Research Team",
+        "url": "https://m.ucncn.cn/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "MoneyLab",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://m.ucncn.cn/favicon.svg"
+        }
+      },
+      "datePublished": "2026-12-16",
+      "dateModified": "2026-10-31",
+      "mainEntityOfPage": "https://m.ucncn.cn/p/car-dealer-tracker-vehicle-profit-app/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://m.ucncn.cn/p/car-dealer-tracker-vehicle-profit-app/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "搞钱实验室总库",
+          "item": "https://m.ucncn.cn/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "出海/独立开发",
+          "item": "https://m.ucncn.cn/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Car Dealer Tracker 式二手车商单车利润核算 App：每车一卡记全成本，自动算真实净利，按月订阅",
+          "item": "https://m.ucncn.cn/p/car-dealer-tracker-vehicle-profit-app/"
+        }
+      ]
+    },
+    {
+      "@type": "Product",
+      "@id": "https://m.ucncn.cn/p/car-dealer-tracker-vehicle-profit-app/#product",
+      "name": "Car Dealer Tracker 式二手车商单车利润核算 App：每车一卡记全成本，自动算真实净利，按月订阅 (Turnkey Execution Skill & Blueprint)",
+      "description": "给独立二手车商与翻车小贩的单车利润核算 App：每辆车一张卡记录 VIN、照片、进价、维修、运输与买家付款，自动算扣全成本后的真实净利，免费 2 辆车、Solo 24.49 美元/月、Dealership 49 美元/月。对标 Car Dealer Tracker 经 TrustMRR/RevenueCat 支付验证（2026-12-15）：近 30 天收入 3,425 美元、MRR 1,657 美元/92 个订阅、累计 10,584 美元，MRR 连续 13 个月从 11 美元涨到 1,657 美元，应用商店自然搜索获客、零广告，创始人为前车商单人运营（营收非利润，成本自述约 32 美元/月加商店抽成）。复制者须选一个国家或车种切入，务实目标月入 600~2,000 美元。",
+      "brand": {
+        "@type": "Brand",
+        "name": "MoneyLab"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "29.90",
+        "priceCurrency": "HKD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://m.ucncn.cn/p/car-dealer-tracker-vehicle-profit-app/"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": 38,
+        "bestRating": "5",
+        "worstRating": "1"
+      }
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://m.ucncn.cn/p/car-dealer-tracker-vehicle-profit-app/#howto",
+      "name": "如何落地变现【Car Dealer Tracker 式二手车商单车利润核算 App：每车一卡记全成本，自动算真实净利，按月订阅】的标准SOP路径",
+      "description": "给独立二手车商与翻车小贩的单车利润核算 App：每辆车一张卡记录 VIN、照片、进价、维修、运输与买家付款，自动算扣全成本后的真实净利，免费 2 辆车、Solo 24.49 美元/月、Dealership 49 美元/月。对标 Car Dealer Tracker 经 TrustMRR/RevenueCat 支付验证（2026-12-15）：近 30 天收入 3,425 美元、MRR 1,657 美元/92 个订阅、累计 10,584 美元，MRR 连续 13 个月从 11 美元涨到 1,657 美元，应用商店自然搜索获客、零广告，创始人为前车商单人运营（营收非利润，成本自述约 32 美元/月加商店抽成）。复制者须选一个国家或车种切入，务实目标月入 600~2,000 美元。",
+      "totalTime": "P7D",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "阶段 01: 蹲点访谈与成本口径定版",
+          "text": "访谈 10~15 位独立车商，列全单车成本项（进价、维修、运输、过户、利息、佣金）与他们现在的记录方式，选定一个国家或车种作为首发市场。 [阶段交付: 成本口径清单与首发市场定版]"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "阶段 02: 单平台 MVP 与利润引擎",
+          "text": "先做一个平台：车辆卡片、成本流水、买家付款、净利与库存天数自动计算、CSV/PDF 导出；免费额度 2 辆车，超额触发订阅。 [阶段交付: 可上架的 MVP 与利润计算引擎]"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "阶段 03: 订阅与应用商店上架",
+          "text": "接入 RevenueCat 或 Paddle 订阅，Solo 与 Dealership 两档定价，商店页面围绕利润核算关键词做 ASO，截图直接展示单车净利卡片。 [阶段交付: 订阅闭环与商店上架页]"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "阶段 04: 车商社群冷启与本地化",
+          "text": "进本地车商社群与论坛以算账案例分享获客，不投广告；按首发国家补税费、过户与货币口径，年付折扣提高留存。 [阶段交付: 首批 30 个付费车商与本地化版本]"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <style>
+    body {
+      background-color: #060709;
+      background-image: 
+        linear-gradient(to right, rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+  </style>
+</head>
+<body class="bg-[#060709] text-brand-textPrimary font-sans antialiased min-h-screen flex flex-col selection:bg-emerald-500/20 selection:text-emerald-400">
+
+  <!-- Global Header -->
+  <header class="sticky top-0 z-40 w-full backdrop-blur-md bg-[#060709]/90 border-b border-brand-border">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      
+      <!-- Logo + Breadcrumbs -->
+      <nav aria-label="Breadcrumb" class="flex items-center space-x-3">
+        <a href="../../" class="flex items-center space-x-2.5 group cursor-pointer">
+          <div class="relative flex items-center justify-center shrink-0">
+            <img 
+              src="https://m.ucncn.cn/favicon.svg" 
+              alt="MoneyLab" 
+              class="w-8 h-8 rounded-lg shadow-md shadow-emerald-500/20 group-hover:scale-105 group-hover:shadow-emerald-500/35 transition-all duration-300"
+            />
+            <span class="absolute inset-0 rounded-lg bg-emerald-500/20 blur-sm -z-10 group-hover:bg-emerald-500/35 transition-all"></span>
+          </div>
+          <span class="font-extrabold tracking-tight text-white text-base font-mono group-hover:text-emerald-400 transition-colors">MoneyLab</span>
+        </a>
+        <span class="text-slate-600 hidden sm:inline">/</span>
+        <span class="text-xs font-mono text-slate-400 truncate max-w-[160px] sm:max-w-[240px] hidden sm:inline">出海/独立开发</span>
+      </nav>
+
+      <!-- Right Controls -->
+      <div class="flex items-center space-x-3">
+        <a 
+          href="../en/p/car-dealer-tracker-vehicle-profit-app/" 
+          title="Switch to English Edition (EN)" 
+          class="px-2.5 py-1.5 rounded-lg bg-brand-surface hover:bg-brand-surfaceHover border border-brand-border text-xs font-mono font-bold text-brand-textSecondary hover:text-white transition-colors flex items-center space-x-1 shadow-2xs"
+        >
+          <span>🌐 EN</span>
+        </a>
+        <a 
+          href="../../" 
+          class="px-2.5 sm:px-3 py-1.5 rounded-lg bg-brand-surface hover:bg-brand-surfaceHover border border-brand-border text-xs font-mono text-slate-300 hover:text-white transition-colors"
+        >
+          <span class="hidden sm:inline">← 返回项目库</span>
+          <span class="sm:hidden">← 返回</span>
+        </a>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Main Article Content -->
+  <main class="flex-1 max-w-4xl mx-auto px-4 sm:px-6 py-10 w-full space-y-8">
+
+    <!-- Hero Card -->
+    <article class="rounded-2xl border border-brand-border bg-brand-surface/70 p-6 sm:p-8 space-y-5">
+      
+      <!-- Top Row Badges -->
+      <div class="flex flex-wrap items-center justify-between gap-3 text-xs font-mono">
+        <div class="flex items-center space-x-2">
+          <span class="px-2.5 py-1 rounded bg-slate-900 border border-brand-border text-emerald-400 font-semibold">
+            出海/独立开发
+          </span>
+          <span class="text-slate-500 font-mono">ID: ml-20261216-114</span>
+        </div>
+        <div class="px-3 py-1 rounded-md border text-xs font-bold font-mono tracking-wide bg-indigo-950/40 text-indigo-300 border-indigo-800/50">
+          Tier C · 63 / 100 pts
+        </div>
+      </div>
+
+      <!-- Title H1 -->
+      <h1 class="text-2xl sm:text-3xl lg:text-4xl font-black text-white tracking-tight leading-snug">
+        Car Dealer Tracker 式二手车商单车利润核算 App：每车一卡记全成本，自动算真实净利，按月订阅
+      </h1>
+
+      <!-- Executive Summary -->
+      <p class="text-sm sm:text-base text-slate-300 leading-relaxed font-sans">
+        给独立二手车商与翻车小贩的单车利润核算 App：每辆车一张卡记录 VIN、照片、进价、维修、运输与买家付款，自动算扣全成本后的真实净利，免费 2 辆车、Solo 24.49 美元/月、Dealership 49 美元/月。对标 Car Dealer Tracker 经 TrustMRR/RevenueCat 支付验证（2026-12-15）：近 30 天收入 3,425 美元、MRR 1,657 美元/92 个订阅、累计 10,584 美元，MRR 连续 13 个月从 11 美元涨到 1,657 美元，应用商店自然搜索获客、零广告，创始人为前车商单人运营（营收非利润，成本自述约 32 美元/月加商店抽成）。复制者须选一个国家或车种切入，务实目标月入 600~2,000 美元。
+      </p>
+
+      <!-- 4 Quantitative Metrics -->
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-3 border-t border-brand-border/60">
+        <div class="p-3.5 rounded-xl bg-slate-950/60 border border-brand-border space-y-1">
+          <span class="text-[11px] font-mono text-slate-400">预估月流水</span>
+          <p class="text-sm sm:text-base font-mono font-bold text-emerald-400 tracking-tight">$600 ~ $2,000 / 月（复制者稳态，单国单车种口径；对标方 MRR $1,657 为成熟读数，不作承诺）</p>
+        </div>
+        <div class="p-3.5 rounded-xl bg-slate-950/60 border border-brand-border space-y-1">
+          <span class="text-[11px] font-mono text-slate-400">验证周期</span>
+          <p class="text-sm sm:text-base font-mono font-bold text-slate-200">4~6 周出单平台 MVP，订阅爬坡以月计</p>
+        </div>
+        <div class="p-3.5 rounded-xl bg-slate-950/60 border border-brand-border space-y-1">
+          <span class="text-[11px] font-mono text-slate-400">启动资金壁垒</span>
+          <p class="text-sm sm:text-base font-mono font-bold text-teal-400">$170~$400（开发者账号、服务器、域名）</p>
+        </div>
+        <div class="p-3.5 rounded-xl bg-slate-950/60 border border-brand-border space-y-1">
+          <span class="text-[11px] font-mono text-slate-400">上手复杂度</span>
+          <p class="text-sm sm:text-base font-mono font-bold text-amber-400">★★★☆☆</p>
+        </div>
+      </div>
+
+    </article>
+
+    <!-- Institutional Verdict Callout -->
+    <section class="rounded-xl p-5 border border-emerald-500/30 bg-emerald-500/[0.04] space-y-2">
+      <div class="flex items-center space-x-2 text-emerald-400 font-mono text-xs font-bold uppercase tracking-wider">
+        <span>⚡</span>
+        <span>研究团队尽调核心结论</span>
+      </div>
+      <p class="text-sm text-slate-200 leading-relaxed font-sans font-medium">
+        C 级值得观察：收入经 RevenueCat 支付验证、订阅曲线连续 13 个月抬升、客单价 24.49~49 美元对车商是小钱、应用商店自然搜索零广告获客，成本结构极轻；但垂类市场窄、MRR 仅 1,657 美元、创始人已以 119,000 美元挂牌出售，后续更新与支持存在不确定性，没有一线车商经验的人复制时容易做错成本口径。适合有行业资源或能蹲点访谈车商的人单国切入。
+      </p>
+    </section>
+
+    <!-- Market Opportunity -->
+    <section class="rounded-2xl border border-brand-border bg-brand-surface/40 p-6 sm:p-7 space-y-3">
+      <h2 class="text-lg font-bold text-white flex items-center space-x-2 font-mono">
+        <span>🔍</span>
+        <span>市场痛点剖析与商机本质</span>
+      </h2>
+      <div class="space-y-3"><div class="p-4 rounded-xl bg-slate-900/60 border border-brand-border/80 text-xs sm:text-sm text-slate-300 leading-relaxed"><strong class="text-emerald-400 font-mono block mb-1">【真实市场痛点与供需断层】</strong>独立二手车商算利润靠脑子加表格：进价记得清，维修、运输、过户、利息、降价这些漏记成本最容易被忘，最后卖完才发现没赚钱甚至亏钱。大型经销商 DMS 系统贵且重，小车商用不起也不想学；通用记账软件又没有按车归集成本的概念。车商愿意为「每辆车到底赚多少」这个答案付每月一顿饭钱，因为算错一辆车的成本就够付几年订阅费。</div><div class="p-4 rounded-xl bg-slate-900/60 border border-brand-border/80 text-xs sm:text-sm text-slate-300 leading-relaxed"><strong class="text-teal-400 font-mono block mb-1">【破局机制与商业套利切口】</strong>切口是只做一件事并做到顺手：每车一卡、成本随手记、净利自动算、库存天数提醒降价。免费 2 辆车让车商先把真实库存录进来形成沉没成本，超过就付费；应用商店里「car dealer profit」类搜索词竞争小，自然流量零广告成本。创始人前车商身份保证成本口径与话术都对味，复制者要用蹲点访谈补齐行业经验，并选一个国家把税费与过户口径做本地化形成壁垒。</div></div>
+    </section>
+
+    <!-- 4-Step Execution Workflow (SOP) -->
+    <section class="rounded-2xl border border-brand-border bg-brand-surface/40 p-6 sm:p-7 space-y-4">
+      <h2 class="text-lg font-bold text-white flex items-center space-x-2 font-mono">
+        <span>🛠️</span>
+        <span>4 阶段落地实施 SOP</span>
+      </h2>
+      <div class="space-y-3">
+        
+        <div class="p-4 rounded-xl bg-slate-950/70 border border-brand-border/80 space-y-1.5">
+          <div class="flex items-center justify-between text-xs font-mono text-slate-400">
+            <span class="font-bold text-slate-200">阶段 01 · 蹲点访谈与成本口径定版</span>
+            <span class="px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-400 text-[10px] font-mono border border-emerald-500/20">逆向洞察</span>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed font-sans">访谈 10~15 位独立车商，列全单车成本项（进价、维修、运输、过户、利息、佣金）与他们现在的记录方式，选定一个国家或车种作为首发市场。</p>
+          <div class="mt-2 text-xs font-mono text-emerald-300 flex items-center space-x-1.5"><span class="text-slate-500">🏁 阶段交付物:</span><span>成本口径清单与首发市场定版</span></div>
+        </div>
+      
+        <div class="p-4 rounded-xl bg-slate-950/70 border border-brand-border/80 space-y-1.5">
+          <div class="flex items-center justify-between text-xs font-mono text-slate-400">
+            <span class="font-bold text-slate-200">阶段 02 · 单平台 MVP 与利润引擎</span>
+            <span class="px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-400 text-[10px] font-mono border border-emerald-500/20">极速构建</span>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed font-sans">先做一个平台：车辆卡片、成本流水、买家付款、净利与库存天数自动计算、CSV/PDF 导出；免费额度 2 辆车，超额触发订阅。</p>
+          <div class="mt-2 text-xs font-mono text-emerald-300 flex items-center space-x-1.5"><span class="text-slate-500">🏁 阶段交付物:</span><span>可上架的 MVP 与利润计算引擎</span></div>
+        </div>
+      
+        <div class="p-4 rounded-xl bg-slate-950/70 border border-brand-border/80 space-y-1.5">
+          <div class="flex items-center justify-between text-xs font-mono text-slate-400">
+            <span class="font-bold text-slate-200">阶段 03 · 订阅与应用商店上架</span>
+            <span class="px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-400 text-[10px] font-mono border border-emerald-500/20">商业闭环</span>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed font-sans">接入 RevenueCat 或 Paddle 订阅，Solo 与 Dealership 两档定价，商店页面围绕利润核算关键词做 ASO，截图直接展示单车净利卡片。</p>
+          <div class="mt-2 text-xs font-mono text-emerald-300 flex items-center space-x-1.5"><span class="text-slate-500">🏁 阶段交付物:</span><span>订阅闭环与商店上架页</span></div>
+        </div>
+      
+        <div class="p-4 rounded-xl bg-slate-950/70 border border-brand-border/80 space-y-1.5">
+          <div class="flex items-center justify-between text-xs font-mono text-slate-400">
+            <span class="font-bold text-slate-200">阶段 04 · 车商社群冷启与本地化</span>
+            <span class="px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-400 text-[10px] font-mono border border-emerald-500/20">渠道冷启</span>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed font-sans">进本地车商社群与论坛以算账案例分享获客，不投广告；按首发国家补税费、过户与货币口径，年付折扣提高留存。</p>
+          <div class="mt-2 text-xs font-mono text-emerald-300 flex items-center space-x-1.5"><span class="text-slate-500">🏁 阶段交付物:</span><span>首批 30 个付费车商与本地化版本</span></div>
+        </div>
+      
+      </div>
+    </section>
+
+    <!-- Pitfall Post-Mortem -->
+    <section class="rounded-2xl border border-rose-500/30 bg-rose-500/[0.03] p-6 sm:p-7 space-y-3">
+      <h2 class="text-lg font-bold text-rose-400 flex items-center space-x-2 font-mono">
+        <span>⚠️</span>
+        <span>避坑警戒与防范底线</span>
+      </h2>
+      <p class="text-sm text-rose-200/90 leading-relaxed font-sans">
+        MRR 1,657 美元是支付验证的营收不是利润，创始人自述成本约 32 美元/月加 15% 商店抽成、毛利约 85% 未经审计；2026-12-15 已以 119,000 美元挂牌出售，买家接手后的更新节奏未知。垂类天花板有限，单国独立车商数量决定上限，不要按大市场估值。没有车商一线经验最容易错在成本口径与话术，必须访谈补齐。应用商店抽成与审核政策、订阅退款都会侵蚀收入，年付占比与流失率要盯紧。
+      </p>
+    </section>
+
+    <!-- Weaponry & Tool Stack -->
+    <section class="rounded-2xl border border-brand-border bg-brand-surface/40 p-6 sm:p-7 space-y-3">
+      <h2 class="text-lg font-bold text-white flex items-center space-x-2 font-mono">
+        <span>🧰</span>
+        <span>推荐工程与武器库工具链</span>
+      </h2>
+      <div class="flex flex-wrap gap-2">
+        
+          <span class="px-3 py-1.5 rounded-lg bg-slate-950 border border-brand-border text-xs font-mono text-emerald-400 font-medium">
+            # SwiftUI
+          </span>
+        
+          <span class="px-3 py-1.5 rounded-lg bg-slate-950 border border-brand-border text-xs font-mono text-emerald-400 font-medium">
+            # Kotlin
+          </span>
+        
+          <span class="px-3 py-1.5 rounded-lg bg-slate-950 border border-brand-border text-xs font-mono text-emerald-400 font-medium">
+            # Supabase
+          </span>
+        
+          <span class="px-3 py-1.5 rounded-lg bg-slate-950 border border-brand-border text-xs font-mono text-emerald-400 font-medium">
+            # RevenueCat
+          </span>
+        
+          <span class="px-3 py-1.5 rounded-lg bg-slate-950 border border-brand-border text-xs font-mono text-emerald-400 font-medium">
+            # Paddle
+          </span>
+        
+          <span class="px-3 py-1.5 rounded-lg bg-slate-950 border border-brand-border text-xs font-mono text-emerald-400 font-medium">
+            # Cloudflare
+          </span>
+        
+      </div>
+    </section>
+
+    <!-- High-Converting CTA Box -->
+    <section class="rounded-2xl border-2 border-emerald-500/40 bg-gradient-to-b from-emerald-500/10 via-brand-surface to-brand-surface p-6 sm:p-8 text-center space-y-4 shadow-xl shadow-emerald-500/10">
+      <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-400 text-xs font-mono font-bold">
+        <span>⚡</span>
+        <span>Stripe 官方安全收单 · 支付后秒级授权</span>
+      </div>
+      <h3 class="text-xl sm:text-2xl font-black text-white tracking-tight">
+        立即解锁该项目一手未脱敏源帖线索与开箱即用 AI 技能包
+      </h3>
+      <p class="text-xs sm:text-sm text-slate-300 max-w-xl mx-auto leading-relaxed">
+        包含创始人未经清洗的一手信源讨论贴、完整交付物架构图、实操 Prompt 库以及直接可导入 Cursor 和 Claude Code 的 SKILL.md 技能包。
+      </p>
+      
+      <div class="pt-2">
+        <a 
+          href="../../#car-dealer-tracker-vehicle-profit-app" 
+          class="w-full sm:w-auto inline-flex items-center justify-center space-x-2 px-6 sm:px-8 py-3.5 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-400 hover:from-emerald-400 hover:to-teal-300 text-slate-950 font-black text-sm tracking-wide shadow-lg shadow-emerald-500/20 transition-all cursor-pointer group"
+        >
+          <span>⚡ 前往实验室主站解锁完整项目</span>
+          <span class="font-mono group-hover:translate-x-1 transition-transform">➔</span>
+        </a>
+      </div>
+
+      <!-- Overseas Pricing Benchmark -->
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-950/80 border border-brand-border text-[11px] font-mono text-slate-300">
+        <span class="text-amber-400 font-bold">💡 对标海外商业情报库</span>
+        <span class="text-slate-600">·</span>
+        <span class="text-slate-400">BizPeel / Exploding Topics 年费 $300~$1,000+</span>
+        <span class="text-slate-600">·</span>
+        <span class="text-emerald-400 font-bold">MoneyLab VIP 仅零头 HK$299 买断全年</span>
+      </div>
+
+      <div class="flex items-center justify-center space-x-4 text-xs font-mono text-slate-400 pt-1">
+        <span>单篇买断：HK$29.90 (约 ¥27.5)</span>
+        <span>·</span>
+        <span>年度 VIP：HK$299 全库畅享</span>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-brand-border bg-[#060709] py-8 text-xs font-mono text-slate-500 text-center">
+    <div class="max-w-5xl mx-auto px-4 space-y-2">
+      <p>MoneyLab © 2026. All Solopreneur Playbooks Verified & Deconstructed.</p>
+      <div class="space-x-3 text-slate-400">
+        <a href="../../" class="hover:text-emerald-400 transition-colors">项目库</a>
+        <span>·</span>
+        <a href="https://m.ucncn.cn/sitemap.xml" class="hover:text-emerald-400 transition-colors">Sitemap</a>
+        <span>·</span>
+        <a href="https://ucncn.cn" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-400 transition-colors">UCNCN Portal ↗</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

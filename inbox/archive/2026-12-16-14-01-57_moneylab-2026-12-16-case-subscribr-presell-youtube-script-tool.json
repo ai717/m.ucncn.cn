@@ -1,0 +1,123 @@
+[
+  {
+    "id": "ml-20261216-112",
+    "title": "Subscribr 式先预售再开发的 YouTube AI 脚本工具：阶梯价预售 50 个终身授权验证付费，再订阅收费",
+    "title_en": "Pre-Sell-Then-Build AI Script Tool for YouTube Creators: 50 Tiered Lifetime Licenses Validate Demand Before Subscription Pricing",
+    "slug": "subscribr-presell-youtube-script-tool",
+    "category": "AI应用与服务",
+    "tags": [
+      "YouTube创作者",
+      "AI脚本",
+      "预售验证",
+      "订阅制",
+      "程序化SEO"
+    ],
+    "summary": "给 YouTube 创作者的 AI 选题与脚本工具：创始人先用阶梯价预售 50 个终身授权（每 10 个涨一档、承诺退款、60 天交付），2~3 天收约 20,000 美元，再用 AI 编程建成产品，之后按订阅收费。对标 Subscribr 收入为创始人自述（C 级，未经支付核验）：通常约 30,000 美元/月订阅收入、过去一年销售超 700,000 美元、4,000+ 客户，月成本约 7,000 美元；现行官网定价已涨到 Growth 99 美元/月、Pro 249 美元/月、Max 499 美元/月（2026-11 核实）。复制者应复制的是预售验证法加单一创作者垂类，而不是整套功能，务实目标月入 1,000~3,500 美元。",
+    "summary_en": "An AI topic-and-script tool for YouTube creators whose founder pre-sold 50 lifetime licenses on a rising ladder (price up every 10 seats, refund promise, 60-day delivery), collecting about $20,000 in 2-3 days before building with AI coding tools, then moved to subscriptions. Benchmark revenue is founder-reported (tier C, not payment-verified): typically about $30,000/month, over $700,000 in sales in the past year, 4,000+ customers, about $7,000/month in costs; current site pricing is Growth $99/month, Pro $249/month, Max $499/month (checked Nov 2026). Copycats should copy the pre-sale validation method plus one creator niche, targeting $1,000-$3,500/month.",
+    "score": 60,
+    "rating_tier": "C",
+    "prototype": "C",
+    "verdict": "C 级值得观察：预售法把「有没有人付钱」在写代码前就验证完，阶梯价加退款承诺与 60 天交付期限是可迁移的真本事，99 美元起的订阅定价也已核实；但收入数字全为创始人自述未经支付核验，创始人有 25 年编程与创业退出背景和既有受众，通用大模型对脚本功能的替代压力大，库内创作者 AI 工具已不少。只宜切一个创作者垂类、先预售后开发，预售卖不动就停。",
+    "score_breakdown": {
+      "feasibility": 5,
+      "velocity": 6,
+      "ceiling": 8,
+      "reliability": 5
+    },
+    "metrics": {
+      "difficulty_stars": 3,
+      "tech_barrier": "★★★☆☆ (3/5)",
+      "cycle_time": "预售 1 周验证，60 天交付 MVP",
+      "initial_cost": "$100~$500（落地页、邮件工具、首批模型额度）",
+      "startup_cost": "$100~$500",
+      "est_monthly_profit": "$1,000 ~ $3,500 / 月（复制者稳态，单一创作者垂类口径；对标方自述约 $30,000/月为成熟流水、未经支付核验，不作承诺）",
+      "revenue_model": "订阅制：Growth 99 美元/月、Pro 249 美元/月、Max 499 美元/月（官网 2026-11 核实）；冷启可用阶梯价终身授权预售验证"
+    },
+    "monetization_model": "订阅制：Growth 99 美元/月、Pro 249 美元/月、Max 499 美元/月（官网 2026-11 核实）；冷启可用阶梯价终身授权预售验证",
+    "core_thesis": {
+      "market_pain": "靠 YouTube 吃饭的创作者最耗时间的不是拍摄，而是选题与脚本：找已经跑出来的同类爆款、拆结构、按自己频道语气写成能直接念的稿子，每条视频几小时。通用聊天机器人给的是套话，创作者要的是懂自己频道数据与语气的流水线。愿意付 99 美元以上月费的是已经有广告与赞助收入的职业创作者，他们买的是每周省下的十几小时和更高的爆款概率。",
+      "opportunity_arbitrage": "真正的套利在顺序：先卖后做。用内容与抽奖攒 1,000 人邮件名单，阶梯价预售 50 个终身授权、每 10 个涨价制造紧迫感、退款承诺消除风险、60 天交付期限倒逼自己。预售收入既是验证也是启动资金，卖不动只损失一周。产品只切一个垂类创作者，把爆款拆解、频道语气、脚本结构做深，靠程序化 SEO 与口碑获客，订阅价锚定职业创作者的时薪而不是消费级工具价。"
+    },
+    "workflow_steps": [
+      {
+        "phase": "阶段 01",
+        "stage_tag": "逆向洞察",
+        "title": "攒名单与垂类访谈",
+        "detail": "选一个创作者垂类（如财经解说、科技评测），用免费爆款拆解报告与抽奖攒 500~1,000 人邮件名单，访谈 15 位职业创作者确认脚本痛点与可接受月费。",
+        "deliverable": "邮件名单与 15 份访谈记录、垂类定版"
+      },
+      {
+        "phase": "阶段 02",
+        "stage_tag": "极速构建",
+        "title": "阶梯价预售验证",
+        "detail": "落地页写清功能清单、60 天交付与退款承诺，50 个终身授权分 5 档阶梯价预售；卖满或达到预设金额才开工，卖不动全额退款并复盘。",
+        "deliverable": "预售结果与是否开工的决策记录"
+      },
+      {
+        "phase": "阶段 03",
+        "stage_tag": "商业闭环",
+        "title": "60 天交付脚本流水线",
+        "detail": "只做爆款拆解、选题生成、按频道语气出脚本三件事，模型成本按用户配额封顶，预售用户先行内测并收集真实稿件反馈迭代。",
+        "deliverable": "可交付的脚本流水线与内测反馈"
+      },
+      {
+        "phase": "阶段 04",
+        "stage_tag": "渠道冷启",
+        "title": "转订阅与程序化 SEO 冷启",
+        "detail": "新用户只卖订阅、终身授权绝版制造稀缺；批量生成垂类选题与脚本模板页面吃搜索流量，创作者社群与口碑转介绍补量。",
+        "deliverable": "订阅定价页与首批 SEO 页面"
+      }
+    ],
+    "pitfalls_to_avoid": "收入数字为创始人自述、未经支付核验（C 级），30,000 美元/月与 700,000 美元年销售不可当作可复制承诺；创始人 25 年编程、做过 CTO 与创业退出、预售前已有受众积累，普通人复制预售的转化率会低很多。通用大模型写脚本能力持续增强，功能本身没有护城河，护城河只能是垂类数据、频道语气与工作流嵌入。模型成本是对标方最大开支（约 3,500 美元/月），必须做配额与缓存封顶。终身授权预售是透支未来收入，只用于验证、数量封顶，绝不长期卖。",
+    "tools": [
+      "Claude Code",
+      "Next.js",
+      "Stripe",
+      "邮件名单工具",
+      "程序化SEO"
+    ],
+    "source_url": "https://opcreport.cn/opc-report-2026-12-12-0005/",
+    "created_at": "2026-12-16",
+    "en": {
+      "title": "Pre-Sell-Then-Build AI Script Tool for YouTube Creators",
+      "category": "AI Wrappers & B2B Solutions",
+      "tags": [
+        "YouTube Creators",
+        "AI Scripts",
+        "Pre-Sale Validation",
+        "Subscription",
+        "Programmatic SEO"
+      ],
+      "summary": "The founder pre-sold 50 lifetime licenses on a rising ladder with a refund promise and 60-day delivery, collecting about $20,000 before building, then moved to subscriptions now priced at $99-$499/month. Revenue is founder-reported and not payment-verified: about $30,000/month and over $700,000 in past-year sales. Copy the pre-sale method in one creator niche, targeting $1,000-$3,500/month.",
+      "verdict": "Tier C, worth watching: the pre-sale validates willingness to pay before any code, and subscription pricing is verified, but revenue is self-reported, the founder brought 25 years of experience and an audience, and general models keep absorbing script features. Pick one creator niche, pre-sell first, and stop if it does not sell.",
+      "metrics": {
+        "difficulty_stars": 3,
+        "tech_barrier": "★★★☆☆ (3/5)",
+        "cycle_time": "1 week pre-sale, 60 days to MVP",
+        "initial_cost": "$100-$500",
+        "startup_cost": "$100-$500",
+        "est_monthly_profit": "$1,000-$3,500/month for a copycat in one creator niche (benchmark self-reported $30,000/month, not a promise)",
+        "revenue_model": "Subscription: Growth $99/month, Pro $249/month, Max $499/month; tiered lifetime pre-sale for validation",
+        "clean_model": "Subscription"
+      },
+      "monetization_model": "Subscription: Growth $99/month, Pro $249/month, Max $499/month; tiered lifetime pre-sale for validation",
+      "deep_dive": {
+        "opportunity": "The arbitrage is sequencing: sell before building. Build a 1,000-person email list with free teardown content, pre-sell 50 lifetime licenses on a rising ladder with a refund promise and a 60-day deadline, and let pre-sale cash fund and validate the build. Serve one creator niche deeply - outlier teardowns, channel voice, script structure - and price against a professional creator's hourly rate.",
+        "workflow": [
+          "Phase 01: Pick one creator niche, build a 500-1,000 person email list with free teardown reports, interview 15 professional creators.",
+          "Phase 02: Pre-sell 50 lifetime licenses in five rising price tiers with refund promise and 60-day delivery; build only if the threshold is met.",
+          "Phase 03: Ship outlier teardown, topic generation and voice-matched scripts in 60 days, with per-user model-cost caps.",
+          "Phase 04: Move new users to subscription only, retire lifetime deals, and grow via programmatic SEO and creator word of mouth."
+        ],
+        "risk_and_pitfalls": "Revenue is founder-reported, not payment-verified. The founder's experience and audience inflate pre-sale conversion versus a newcomer. General models erode script features; moat must come from niche data and workflow embedding. Cap model costs per user and cap lifetime seats - they borrow from future revenue.",
+        "tools": [
+          "Claude Code",
+          "Next.js",
+          "Stripe",
+          "Email list tooling",
+          "Programmatic SEO"
+        ]
+      }
+    }
+  }
+]

@@ -1,5 +1,372 @@
 [
   {
+    "id": "ml-20261216-112",
+    "title": "Subscribr 式先预售再开发的 YouTube AI 脚本工具：阶梯价预售 50 个终身授权验证付费，再订阅收费",
+    "title_en": "Pre-Sell-Then-Build AI Script Tool for YouTube Creators: 50 Tiered Lifetime Licenses Validate Demand Before Subscription Pricing",
+    "slug": "subscribr-presell-youtube-script-tool",
+    "category": "AI应用与服务",
+    "tags": [
+      "YouTube创作者",
+      "AI脚本",
+      "预售验证",
+      "订阅制",
+      "程序化SEO"
+    ],
+    "summary": "给 YouTube 创作者的 AI 选题与脚本工具：创始人先用阶梯价预售 50 个终身授权（每 10 个涨一档、承诺退款、60 天交付），2~3 天收约 20,000 美元，再用 AI 编程建成产品，之后按订阅收费。对标 Subscribr 收入为创始人自述（C 级，未经支付核验）：通常约 30,000 美元/月订阅收入、过去一年销售超 700,000 美元、4,000+ 客户，月成本约 7,000 美元；现行官网定价已涨到 Growth 99 美元/月、Pro 249 美元/月、Max 499 美元/月（2026-11 核实）。复制者应复制的是预售验证法加单一创作者垂类，而不是整套功能，务实目标月入 1,000~3,500 美元。",
+    "summary_en": "An AI topic-and-script tool for YouTube creators whose founder pre-sold 50 lifetime licenses on a rising ladder (price up every 10 seats, refund promise, 60-day delivery), collecting about $20,000 in 2-3 days before building with AI coding tools, then moved to subscriptions. Benchmark revenue is founder-reported (tier C, not payment-verified): typically about $30,000/month, over $700,000 in sales in the past year, 4,000+ customers, about $7,000/month in costs; current site pricing is Growth $99/month, Pro $249/month, Max $499/month (checked Nov 2026). Copycats should copy the pre-sale validation method plus one creator niche, targeting $1,000-$3,500/month.",
+    "score": 60,
+    "rating_tier": "C",
+    "prototype": "C",
+    "verdict": "C 级值得观察：预售法把「有没有人付钱」在写代码前就验证完，阶梯价加退款承诺与 60 天交付期限是可迁移的真本事，99 美元起的订阅定价也已核实；但收入数字全为创始人自述未经支付核验，创始人有 25 年编程与创业退出背景和既有受众，通用大模型对脚本功能的替代压力大，库内创作者 AI 工具已不少。只宜切一个创作者垂类、先预售后开发，预售卖不动就停。",
+    "score_breakdown": {
+      "feasibility": 5,
+      "velocity": 6,
+      "ceiling": 8,
+      "reliability": 5
+    },
+    "metrics": {
+      "difficulty_stars": 3,
+      "tech_barrier": "★★★☆☆ (3/5)",
+      "cycle_time": "预售 1 周验证，60 天交付 MVP",
+      "initial_cost": "$100~$500（落地页、邮件工具、首批模型额度）",
+      "startup_cost": "$100~$500",
+      "est_monthly_profit": "$1,000 ~ $3,500 / 月（复制者稳态，单一创作者垂类口径；对标方自述约 $30,000/月为成熟流水、未经支付核验，不作承诺）",
+      "revenue_model": "订阅制：Growth 99 美元/月、Pro 249 美元/月、Max 499 美元/月（官网 2026-11 核实）；冷启可用阶梯价终身授权预售验证"
+    },
+    "monetization_model": "订阅制：Growth 99 美元/月、Pro 249 美元/月、Max 499 美元/月（官网 2026-11 核实）；冷启可用阶梯价终身授权预售验证",
+    "core_thesis": {
+      "market_pain": "靠 YouTube 吃饭的创作者最耗时间的不是拍摄，而是选题与脚本：找已经跑出来的同类爆款、拆结构、按自己频道语气写成能直接念的稿子，每条视频几小时。通用聊天机器人给的是套话，创作者要的是懂自己频道数据与语气的流水线。愿意付 99 美元以上月费的是已经有广告与赞助收入的职业创作者，他们买的是每周省下的十几小时和更高的爆款概率。",
+      "opportunity_arbitrage": "真正的套利在顺序：先卖后做。用内容与抽奖攒 1,000 人邮件名单，阶梯价预售 50 个终身授权、每 10 个涨价制造紧迫感、退款承诺消除风险、60 天交付期限倒逼自己。预售收入既是验证也是启动资金，卖不动只损失一周。产品只切一个垂类创作者，把爆款拆解、频道语气、脚本结构做深，靠程序化 SEO 与口碑获客，订阅价锚定职业创作者的时薪而不是消费级工具价。"
+    },
+    "workflow_steps": [
+      {
+        "phase": "阶段 01",
+        "stage_tag": "逆向洞察",
+        "title": "攒名单与垂类访谈",
+        "detail": "选一个创作者垂类（如财经解说、科技评测），用免费爆款拆解报告与抽奖攒 500~1,000 人邮件名单，访谈 15 位职业创作者确认脚本痛点与可接受月费。",
+        "deliverable": "邮件名单与 15 份访谈记录、垂类定版"
+      },
+      {
+        "phase": "阶段 02",
+        "stage_tag": "极速构建",
+        "title": "阶梯价预售验证",
+        "detail": "落地页写清功能清单、60 天交付与退款承诺，50 个终身授权分 5 档阶梯价预售；卖满或达到预设金额才开工，卖不动全额退款并复盘。",
+        "deliverable": "预售结果与是否开工的决策记录"
+      },
+      {
+        "phase": "阶段 03",
+        "stage_tag": "商业闭环",
+        "title": "60 天交付脚本流水线",
+        "detail": "只做爆款拆解、选题生成、按频道语气出脚本三件事，模型成本按用户配额封顶，预售用户先行内测并收集真实稿件反馈迭代。",
+        "deliverable": "可交付的脚本流水线与内测反馈"
+      },
+      {
+        "phase": "阶段 04",
+        "stage_tag": "渠道冷启",
+        "title": "转订阅与程序化 SEO 冷启",
+        "detail": "新用户只卖订阅、终身授权绝版制造稀缺；批量生成垂类选题与脚本模板页面吃搜索流量，创作者社群与口碑转介绍补量。",
+        "deliverable": "订阅定价页与首批 SEO 页面"
+      }
+    ],
+    "pitfalls_to_avoid": "收入数字为创始人自述、未经支付核验（C 级），30,000 美元/月与 700,000 美元年销售不可当作可复制承诺；创始人 25 年编程、做过 CTO 与创业退出、预售前已有受众积累，普通人复制预售的转化率会低很多。通用大模型写脚本能力持续增强，功能本身没有护城河，护城河只能是垂类数据、频道语气与工作流嵌入。模型成本是对标方最大开支（约 3,500 美元/月），必须做配额与缓存封顶。终身授权预售是透支未来收入，只用于验证、数量封顶，绝不长期卖。",
+    "tools": [
+      "Claude Code",
+      "Next.js",
+      "Stripe",
+      "邮件名单工具",
+      "程序化SEO"
+    ],
+    "source_url": "https://opcreport.cn/opc-report-2026-12-12-0005/",
+    "created_at": "2026-12-16",
+    "en": {
+      "title": "Pre-Sell-Then-Build AI Script Tool for YouTube Creators",
+      "category": "AI Wrappers & B2B Solutions",
+      "tags": [
+        "YouTube Creators",
+        "AI Scripts",
+        "Pre-Sale Validation",
+        "Subscription",
+        "Programmatic SEO"
+      ],
+      "summary": "The founder pre-sold 50 lifetime licenses on a rising ladder with a refund promise and 60-day delivery, collecting about $20,000 before building, then moved to subscriptions now priced at $99-$499/month. Revenue is founder-reported and not payment-verified: about $30,000/month and over $700,000 in past-year sales. Copy the pre-sale method in one creator niche, targeting $1,000-$3,500/month.",
+      "verdict": "Tier C, worth watching: the pre-sale validates willingness to pay before any code, and subscription pricing is verified, but revenue is self-reported, the founder brought 25 years of experience and an audience, and general models keep absorbing script features. Pick one creator niche, pre-sell first, and stop if it does not sell.",
+      "metrics": {
+        "difficulty_stars": 3,
+        "tech_barrier": "★★★☆☆ (3/5)",
+        "cycle_time": "1 week pre-sale, 60 days to MVP",
+        "initial_cost": "$100-$500",
+        "startup_cost": "$100-$500",
+        "est_monthly_profit": "$1,000-$3,500/month for a copycat in one creator niche (benchmark self-reported $30,000/month, not a promise)",
+        "revenue_model": "Subscription: Growth $99/month, Pro $249/month, Max $499/month; tiered lifetime pre-sale for validation",
+        "clean_model": "Subscription"
+      },
+      "monetization_model": "Subscription: Growth $99/month, Pro $249/month, Max $499/month; tiered lifetime pre-sale for validation",
+      "deep_dive": {
+        "opportunity": "The arbitrage is sequencing: sell before building. Build a 1,000-person email list with free teardown content, pre-sell 50 lifetime licenses on a rising ladder with a refund promise and a 60-day deadline, and let pre-sale cash fund and validate the build. Serve one creator niche deeply - outlier teardowns, channel voice, script structure - and price against a professional creator's hourly rate.",
+        "workflow": [
+          "Phase 01: Pick one creator niche, build a 500-1,000 person email list with free teardown reports, interview 15 professional creators.",
+          "Phase 02: Pre-sell 50 lifetime licenses in five rising price tiers with refund promise and 60-day delivery; build only if the threshold is met.",
+          "Phase 03: Ship outlier teardown, topic generation and voice-matched scripts in 60 days, with per-user model-cost caps.",
+          "Phase 04: Move new users to subscription only, retire lifetime deals, and grow via programmatic SEO and creator word of mouth."
+        ],
+        "risk_and_pitfalls": "Revenue is founder-reported, not payment-verified. The founder's experience and audience inflate pre-sale conversion versus a newcomer. General models erode script features; moat must come from niche data and workflow embedding. Cap model costs per user and cap lifetime seats - they borrow from future revenue.",
+        "tools": [
+          "Claude Code",
+          "Next.js",
+          "Stripe",
+          "Email list tooling",
+          "Programmatic SEO"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ml-20261216-110",
+    "title": "Nordpolgruß 式 AI 圣诞老人念名视频：家长填孩子姓名与夸奖点，几分钟生成个性化节日视频，19.90 欧元一条",
+    "title_en": "AI Santa Name-Check Video: Parents Enter a Child's Name and Praise Points, Get a Personalized Holiday Video in Minutes at EUR 19.90",
+    "slug": "nordpolgruss-ai-santa-video",
+    "category": "AI应用与服务",
+    "tags": [
+      "AI视频",
+      "节日消费",
+      "个性化视频",
+      "一次性付费",
+      "家长付费"
+    ],
+    "summary": "单人运营的节日个性化视频站：家长填孩子姓名、今年的成就、宠物与愿望，先听姓名发音预览，付款后 AI 自动生成圣诞老人念名夸奖视频并邮件交付，19.90 欧元/条，兄弟姐妹 6.99 欧元加购、圣诞歌曲 19.90 欧元加购。对标 Nordpolgruß 经 TrustMRR/Stripe 支付验证：2026-11-17 上线，至 12-08 近 30 天收入 8,131 美元、近 7 天 6,224 美元，12-15 读数近 30 天约 13,200 美元（营收非利润，广告与 AI 成本未公开），MRR 为 0、全是一次性收入。复制者须提前 6~8 周布局单一国家与语言，并把同一流水线扩到生日、复活节等节点摊平季节性，务实目标单季 3,000~10,000 美元流水。",
+    "summary_en": "A solo-run seasonal personalized-video site: parents enter a child's name, this year's achievements, pet and wish, preview how the name is pronounced, pay, and receive an AI-generated Santa video greeting the child by name within minutes, at EUR 19.90 per video with EUR 6.99 sibling and EUR 19.90 song add-ons. The benchmark, Nordpolgruss, is payment-verified via TrustMRR/Stripe: launched 2026-11-17, $8,131 in the 30 days to Dec 8, $6,224 in the last 7 days, about $13,200 in 30 days by Dec 15 (revenue, not profit; ad and AI costs undisclosed), with zero MRR. A copycat must launch 6-8 weeks before the season in one country and language, then reuse the pipeline for birthdays and other holidays, targeting $3,000-$10,000 per season.",
+    "score": 60,
+    "rating_tier": "C",
+    "prototype": "C",
+    "verdict": "C 级值得观察：流水线全是现成 AI API 串联（文案、语音、口型同步）、单人三周做到支付验证的近 30 天 8,131 美元（12-15 读数约 13,200 美元），家长为仪式感付 19.90 欧元的理由具体；但需求在 12 月 25 日硬关闭、MRR 为 0、获客靠 Meta 广告且广告成本未公开，儿童数据与 AI 形象合规要求高。只适合提前布局、单国单语言、并扩到生日等全年节点的打法，节前临时跟风基本来不及。",
+    "score_breakdown": {
+      "feasibility": 8,
+      "velocity": 6,
+      "ceiling": 5,
+      "reliability": 5
+    },
+    "metrics": {
+      "difficulty_stars": 2,
+      "tech_barrier": "★★☆☆☆ (2/5)",
+      "cycle_time": "2~3 周出流水线，须提前 6~8 周上线",
+      "initial_cost": "$100~$300（域名、API 额度、首批广告测试）",
+      "startup_cost": "$100~$300",
+      "est_monthly_profit": "单季 $3,000 ~ $10,000 流水（节前 4~6 周集中，扣广告与 API 后利润率未验证；对标方近 30 天 $8,131~$13,200 为成熟读数，不作承诺）",
+      "revenue_model": "一次性付费：首个孩子 19.90 欧元、每多一个兄弟姐妹 6.99 欧元、圣诞歌曲加购 19.90 欧元、照片入册约 4.90 欧元（对标方条款 2026-12 核实）"
+    },
+    "monetization_model": "一次性付费：首个孩子 19.90 欧元、每多一个兄弟姐妹 6.99 欧元、圣诞歌曲加购 19.90 欧元、照片入册约 4.90 欧元（对标方条款 2026-12 核实）",
+    "core_thesis": {
+      "market_pain": "家长在圣诞前想给孩子一个「圣诞老人真的知道我名字」的仪式时刻：传统真人录制服务要预约、排队、价格高且交付慢；通用 AI 视频工具要家长自己写提示词、调语音、对口型，普通家长根本不会用。市面便宜的模板视频又是千篇一律的套话，孩子一听就知道不是说给自己的。家长愿意为省事和真实感付一顿快餐的钱，但只在节前几周有这个需求，过期需求归零。",
+      "opportunity_arbitrage": "切口是把整条流水线做成一个表单：姓名、成就、宠物、愿望四个字段，付款前先让家长听姓名发音预览消除最大顾虑，付款后文案、语音、口型同步、邮件交付全自动，单人零边际人工。加购设计放大客单：兄弟姐妹边际成本近零却收 6.99 欧元，歌曲再收一份 19.90 欧元。同一流水线换角色与台词模板即可复用到生日、入学、复活节，把一年一个月的生意摊成全年节点生意，这是复制者必须补上的一步。"
+    },
+    "workflow_steps": [
+      {
+        "phase": "阶段 01",
+        "stage_tag": "逆向洞察",
+        "title": "锁定单国单语言与节点日历",
+        "detail": "只选一个国家一种语言，先查当地同类产品价格带与广告素材，列出全年可复用节点（圣诞、生日、入学、复活节）与每个节点的提前量；访谈 10 位家长验证 19.90 欧元价位与发音预览是否消除顾虑。",
+        "deliverable": "单国定价与节点日历、10 份家长访谈记录"
+      },
+      {
+        "phase": "阶段 02",
+        "stage_tag": "极速构建",
+        "title": "串联 AI 生成流水线",
+        "detail": "表单收集姓名与夸奖点，文案模型生成台词，语音合成念名，口型同步驱动固定角色素材，成片存对象存储并邮件交付；姓名发音预览在付款前生成，失败自动重试与人工兜底队列齐备。",
+        "deliverable": "可运行的生成流水线与发音预览页"
+      },
+      {
+        "phase": "阶段 03",
+        "stage_tag": "商业闭环",
+        "title": "支付、加购与儿童数据合规",
+        "detail": "接入 Stripe 一次性支付与兄弟姐妹、歌曲加购；家长同意勾选、儿童数据最小化收集、成片与原始资料到期自动删除、AI 生成标识与退款重做规则写进条款与隐私政策。",
+        "deliverable": "支付与加购闭环、合规文本与数据删除任务"
+      },
+      {
+        "phase": "阶段 04",
+        "stage_tag": "渠道冷启",
+        "title": "节前广告冷启与节点扩围",
+        "detail": "提前 6~8 周小预算测 Meta 广告素材，以单均获客成本低于客单价三成为放量线；圣诞后立即上线生日版复用同一流水线与广告账户，验证全年节点收入占比。",
+        "deliverable": "广告测试报告与第二个节点版本"
+      }
+    ],
+    "pitfalls_to_avoid": "收入是 TrustMRR/Stripe 验证的流水不是利润，Meta 广告成本与 AI API 成本均未公开，净利可能远低于流水；看板早期累计 12,493 美元含产品上线前来源不明收入，已剔除、只认近 30 天口径。需求 12 月 25 日硬关闭，节后收入归零，没有全年节点扩围就是一年只卖一个月。涉及儿童姓名、照片与 AI 形象：必须家长同意、数据最小化、到期删除、明确 AI 生成标识，不得让儿童误以为真人实时通话。竞品价格更低，靠发音预览、交付速度与加购体验守住 19.90 欧元，不要陷入降价战。",
+    "tools": [
+      "Next.js",
+      "OpenAI",
+      "ElevenLabs",
+      "fal.ai",
+      "Stripe",
+      "Vercel"
+    ],
+    "source_url": "https://webhunter.io/en/stories/nordpolgruss",
+    "created_at": "2026-12-16",
+    "en": {
+      "title": "AI Santa Name-Check Video: Personalized Holiday Videos for Parents at EUR 19.90",
+      "category": "AI Wrappers & B2B Solutions",
+      "tags": [
+        "AI Video",
+        "Seasonal Commerce",
+        "Personalized Video",
+        "One-Time Payment",
+        "Parents"
+      ],
+      "summary": "A solo-run seasonal video site: parents enter a child's name and praise points, preview the name pronunciation, pay EUR 19.90, and receive an AI Santa video greeting the child by name within minutes, with sibling and song add-ons. Payment-verified via TrustMRR/Stripe: launched 2026-11-17, $8,131 in the 30 days to Dec 8 and about $13,200 by Dec 15 (revenue, not profit), zero MRR. Copycats must launch 6-8 weeks early in one country and reuse the pipeline for birthdays and other holidays.",
+      "verdict": "Tier C, worth watching: an off-the-shelf AI pipeline reached payment-verified five-figure seasonal revenue in three weeks, but demand hard-stops on Dec 25, MRR is zero, acquisition depends on Meta ads with undisclosed cost, and child-data compliance is demanding. Only viable with early launch, one country and language, and year-round occasion expansion.",
+      "metrics": {
+        "difficulty_stars": 2,
+        "tech_barrier": "★★☆☆☆ (2/5)",
+        "cycle_time": "2-3 weeks to build, launch 6-8 weeks before season",
+        "initial_cost": "$100-$300",
+        "startup_cost": "$100-$300",
+        "est_monthly_profit": "$3,000-$10,000 revenue per season, concentrated in 4-6 pre-holiday weeks (benchmark $8,131-$13,200 per 30 days, not a promise)",
+        "revenue_model": "One-time: EUR 19.90 first child, EUR 6.99 per sibling, EUR 19.90 song add-on",
+        "clean_model": "One-time seasonal sales"
+      },
+      "monetization_model": "One-time: EUR 19.90 first child, EUR 6.99 per sibling, EUR 19.90 song add-on",
+      "deep_dive": {
+        "opportunity": "Turn the whole production line into one form: name, achievements, pet, wish. A pronunciation preview before payment removes the biggest objection; script, voice, lip-sync and email delivery then run automatically with near-zero marginal labor. Sibling and song add-ons lift order value at near-zero marginal cost, and the same pipeline with new characters covers birthdays and other occasions to flatten seasonality.",
+        "workflow": [
+          "Phase 01: Pick one country and language, map competitor pricing and a year-round occasion calendar, interview 10 parents on the EUR 19.90 price point.",
+          "Phase 02: Build the pipeline: form, script generation, voice synthesis, lip-sync on fixed character footage, storage and email delivery, with pre-payment name preview.",
+          "Phase 03: Add Stripe one-time payments and add-ons, parental consent, child-data minimization, automatic deletion and AI-content disclosure.",
+          "Phase 04: Test Meta ads 6-8 weeks early, scale only if acquisition cost stays under 30% of order value, then launch a birthday edition."
+        ],
+        "risk_and_pitfalls": "Verified revenue is not profit; ad and AI costs are undisclosed. Demand ends Dec 25 and MRR is zero without occasion expansion. Child names and photos require parental consent, minimization, expiry deletion and clear AI disclosure. Cheaper competitors exist; defend price with preview, speed and add-ons, not discounts.",
+        "tools": [
+          "Next.js",
+          "OpenAI",
+          "ElevenLabs",
+          "fal.ai",
+          "Stripe",
+          "Vercel"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ml-20261216-114",
+    "title": "Car Dealer Tracker 式二手车商单车利润核算 App：每车一卡记全成本，自动算真实净利，按月订阅",
+    "title_en": "Per-Vehicle Profit Tracker for Independent Used-Car Dealers: One Card per Car, True Net Profit, Monthly Subscription",
+    "slug": "car-dealer-tracker-vehicle-profit-app",
+    "category": "出海/独立开发",
+    "tags": [
+      "二手车商",
+      "利润核算",
+      "垂直SaaS",
+      "订阅制",
+      "应用商店获客"
+    ],
+    "summary": "给独立二手车商与翻车小贩的单车利润核算 App：每辆车一张卡记录 VIN、照片、进价、维修、运输与买家付款，自动算扣全成本后的真实净利，免费 2 辆车、Solo 24.49 美元/月、Dealership 49 美元/月。对标 Car Dealer Tracker 经 TrustMRR/RevenueCat 支付验证（2026-12-15）：近 30 天收入 3,425 美元、MRR 1,657 美元/92 个订阅、累计 10,584 美元，MRR 连续 13 个月从 11 美元涨到 1,657 美元，应用商店自然搜索获客、零广告，创始人为前车商单人运营（营收非利润，成本自述约 32 美元/月加商店抽成）。复制者须选一个国家或车种切入，务实目标月入 600~2,000 美元。",
+    "summary_en": "A per-vehicle profit app for independent used-car dealers and flippers: one card per car records VIN, photos, purchase price, repairs, transport and buyer payments, then computes true net profit after all costs. Free for 2 cars, Solo $24.49/month, Dealership $49/month. The benchmark is payment-verified via TrustMRR/RevenueCat (2026-12-15): $3,425 in the last 30 days, $1,657 MRR from 92 subscriptions, $10,584 all time, MRR up 13 straight months from $11, acquired via app-store search with zero ads, run solo by a former dealer (revenue, not profit). Copycats should pick one country or vehicle segment, targeting $600-$2,000/month.",
+    "score": 63,
+    "rating_tier": "C",
+    "prototype": "C",
+    "verdict": "C 级值得观察：收入经 RevenueCat 支付验证、订阅曲线连续 13 个月抬升、客单价 24.49~49 美元对车商是小钱、应用商店自然搜索零广告获客，成本结构极轻；但垂类市场窄、MRR 仅 1,657 美元、创始人已以 119,000 美元挂牌出售，后续更新与支持存在不确定性，没有一线车商经验的人复制时容易做错成本口径。适合有行业资源或能蹲点访谈车商的人单国切入。",
+    "score_breakdown": {
+      "feasibility": 6,
+      "velocity": 6,
+      "ceiling": 6,
+      "reliability": 7
+    },
+    "metrics": {
+      "difficulty_stars": 3,
+      "tech_barrier": "★★★☆☆ (3/5)",
+      "cycle_time": "4~6 周出单平台 MVP，订阅爬坡以月计",
+      "initial_cost": "$170~$400（开发者账号、服务器、域名）",
+      "startup_cost": "$170~$400",
+      "est_monthly_profit": "$600 ~ $2,000 / 月（复制者稳态，单国单车种口径；对标方 MRR $1,657 为成熟读数，不作承诺）",
+      "revenue_model": "订阅制：免费 2 辆车，Solo 24.49 美元/月（189 美元/年），Dealership 49 美元/月（490 美元/年），官网与应用商店 2026-12 核实"
+    },
+    "monetization_model": "订阅制：免费 2 辆车，Solo 24.49 美元/月（189 美元/年），Dealership 49 美元/月（490 美元/年），官网与应用商店 2026-12 核实",
+    "core_thesis": {
+      "market_pain": "独立二手车商算利润靠脑子加表格：进价记得清，维修、运输、过户、利息、降价这些漏记成本最容易被忘，最后卖完才发现没赚钱甚至亏钱。大型经销商 DMS 系统贵且重，小车商用不起也不想学；通用记账软件又没有按车归集成本的概念。车商愿意为「每辆车到底赚多少」这个答案付每月一顿饭钱，因为算错一辆车的成本就够付几年订阅费。",
+      "opportunity_arbitrage": "切口是只做一件事并做到顺手：每车一卡、成本随手记、净利自动算、库存天数提醒降价。免费 2 辆车让车商先把真实库存录进来形成沉没成本，超过就付费；应用商店里「car dealer profit」类搜索词竞争小，自然流量零广告成本。创始人前车商身份保证成本口径与话术都对味，复制者要用蹲点访谈补齐行业经验，并选一个国家把税费与过户口径做本地化形成壁垒。"
+    },
+    "workflow_steps": [
+      {
+        "phase": "阶段 01",
+        "stage_tag": "逆向洞察",
+        "title": "蹲点访谈与成本口径定版",
+        "detail": "访谈 10~15 位独立车商，列全单车成本项（进价、维修、运输、过户、利息、佣金）与他们现在的记录方式，选定一个国家或车种作为首发市场。",
+        "deliverable": "成本口径清单与首发市场定版"
+      },
+      {
+        "phase": "阶段 02",
+        "stage_tag": "极速构建",
+        "title": "单平台 MVP 与利润引擎",
+        "detail": "先做一个平台：车辆卡片、成本流水、买家付款、净利与库存天数自动计算、CSV/PDF 导出；免费额度 2 辆车，超额触发订阅。",
+        "deliverable": "可上架的 MVP 与利润计算引擎"
+      },
+      {
+        "phase": "阶段 03",
+        "stage_tag": "商业闭环",
+        "title": "订阅与应用商店上架",
+        "detail": "接入 RevenueCat 或 Paddle 订阅，Solo 与 Dealership 两档定价，商店页面围绕利润核算关键词做 ASO，截图直接展示单车净利卡片。",
+        "deliverable": "订阅闭环与商店上架页"
+      },
+      {
+        "phase": "阶段 04",
+        "stage_tag": "渠道冷启",
+        "title": "车商社群冷启与本地化",
+        "detail": "进本地车商社群与论坛以算账案例分享获客，不投广告；按首发国家补税费、过户与货币口径，年付折扣提高留存。",
+        "deliverable": "首批 30 个付费车商与本地化版本"
+      }
+    ],
+    "pitfalls_to_avoid": "MRR 1,657 美元是支付验证的营收不是利润，创始人自述成本约 32 美元/月加 15% 商店抽成、毛利约 85% 未经审计；2026-12-15 已以 119,000 美元挂牌出售，买家接手后的更新节奏未知。垂类天花板有限，单国独立车商数量决定上限，不要按大市场估值。没有车商一线经验最容易错在成本口径与话术，必须访谈补齐。应用商店抽成与审核政策、订阅退款都会侵蚀收入，年付占比与流失率要盯紧。",
+    "tools": [
+      "SwiftUI",
+      "Kotlin",
+      "Supabase",
+      "RevenueCat",
+      "Paddle",
+      "Cloudflare"
+    ],
+    "source_url": "https://webhunter.io/en/stories/car-dealer-tracker",
+    "created_at": "2026-12-16",
+    "en": {
+      "title": "Per-Vehicle Profit Tracker for Independent Used-Car Dealers",
+      "category": "Micro-SaaS & Automation",
+      "tags": [
+        "Used-Car Dealers",
+        "Profit Tracking",
+        "Vertical SaaS",
+        "Subscription",
+        "App Store"
+      ],
+      "summary": "One card per car records VIN, photos, purchase price, repairs, transport and buyer payments, computing true net profit after all costs. Free for 2 cars, Solo $24.49/month, Dealership $49/month. Payment-verified via TrustMRR/RevenueCat: $3,425 in 30 days, $1,657 MRR from 92 subscriptions, 13 straight months of MRR growth, zero ads. Copycats pick one country or segment, targeting $600-$2,000/month.",
+      "verdict": "Tier C, worth watching: verified subscription revenue rising for 13 months, dealer-friendly pricing, zero-ad app-store acquisition and very light costs; but the niche is narrow, MRR is only $1,657, the founder listed it for sale at $119,000, and outsiders easily get cost categories wrong. Best for builders with dealer access who enter one country first.",
+      "metrics": {
+        "difficulty_stars": 3,
+        "tech_barrier": "★★★☆☆ (3/5)",
+        "cycle_time": "4-6 weeks to single-platform MVP",
+        "initial_cost": "$170-$400",
+        "startup_cost": "$170-$400",
+        "est_monthly_profit": "$600-$2,000/month for a copycat in one country (benchmark MRR $1,657, not a promise)",
+        "revenue_model": "Subscription: free 2 cars, Solo $24.49/month, Dealership $49/month",
+        "clean_model": "Subscription"
+      },
+      "monetization_model": "Subscription: free 2 cars, Solo $24.49/month, Dealership $49/month",
+      "deep_dive": {
+        "opportunity": "Do one job well: one card per car, costs logged in seconds, net profit and days-in-stock computed automatically. A free 2-car tier gets real inventory into the app before the paywall, and low-competition app-store search terms deliver zero-ad acquisition. Localize tax and title-transfer cost categories for one country to build a moat.",
+        "workflow": [
+          "Phase 01: Interview 10-15 independent dealers, enumerate every per-vehicle cost category, pick one country or segment.",
+          "Phase 02: Ship a single-platform MVP: vehicle cards, cost ledger, buyer payments, net-profit and days-in-stock engine, exports.",
+          "Phase 03: Add RevenueCat or Paddle subscriptions with Solo and Dealership tiers and ASO around profit-tracking keywords.",
+          "Phase 04: Grow through dealer communities with profit-math case posts, localize tax and currency rules, push annual plans."
+        ],
+        "risk_and_pitfalls": "Verified MRR is revenue, not profit; the roughly 85% margin is founder-reported. The business was listed for sale at $119,000, so future update cadence is uncertain. The niche ceiling is set by independent dealer counts in one country. Outsiders must interview dealers to get cost categories right.",
+        "tools": [
+          "SwiftUI",
+          "Kotlin",
+          "Supabase",
+          "RevenueCat",
+          "Paddle",
+          "Cloudflare"
+        ]
+      }
+    }
+  },
+  {
     "id": "ml-20261212-003",
     "title": "ContextBolt 式 SEO 数据 MCP 服务：把关键词与外链数据接进 AI 助手，按月订阅卖额度",
     "title_en": "ContextBolt-Style SEO Data MCP Service: Keyword and Backlink Data Inside the AI Assistant, Sold as Monthly Credits",
