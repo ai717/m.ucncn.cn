@@ -1,0 +1,121 @@
+[
+  {
+    "id": "ml-20261218-120",
+    "title": "收入归因分析工具：把流量来源接到 Stripe 等真实收款，9 美元/月起按事件量订阅",
+    "title_en": "Revenue Attribution Analytics for Founders: Connect Traffic Sources to Real Payments from $9/mo",
+    "slug": "revenue-attribution-analytics-for-founders",
+    "category": "出海/独立开发",
+    "tags": [
+      "网站分析",
+      "收入归因",
+      "独立开发者工具",
+      "订阅制",
+      "API与MCP"
+    ],
+    "summary": "面向创始人的收入归因网站分析：装一段脚本并连接 Stripe、Lemon Squeezy、Polar、Shopify，把每个流量来源、页面与渠道对应到真实收款，Starter 9 美元/月起按事件量阶梯定价，含 API 与 MCP。对标 DataFast 经 TrustMRR/Stripe 核验（2026-12-03 同步）：MRR 26,520 美元、活跃订阅 1,224 个、累计收入 355,007 美元（收入非利润，创始人关联方口径）。复制者须切一个垂类人群，务实目标月入 800~3,000 美元。",
+    "summary_en": "Revenue attribution analytics for founders: one script plus Stripe, Lemon Squeezy, Polar or Shopify connections tie every traffic source and page to real payments. Starter starts at $9/month by event volume, with API and MCP included. Benchmark DataFast is TrustMRR/Stripe-verified (synced 2026-12-03): $26,520 MRR, 1,224 active subscriptions, $355,007 all-time revenue (not profit). Copycats should pick one niche audience, targeting $800-$3,000/month.",
+    "score": 65,
+    "rating_tier": "C",
+    "prototype": "C",
+    "verdict": "C 级值得观察偏上：痛点极具象（哪个渠道真带来付费用户），收入经 Stripe 核验、定价阶梯已验证；分析赛道拥挤、对标高度依赖创始人个人受众，复制者必须换垂类切口而非正面克隆。",
+    "score_breakdown": {
+      "feasibility": 6,
+      "velocity": 6,
+      "ceiling": 8,
+      "reliability": 6
+    },
+    "metrics": {
+      "difficulty_stars": 3,
+      "tech_barrier": "★★★☆☆ (3/5)",
+      "cycle_time": "4~8 周出 MVP",
+      "initial_cost": "$100~$400（服务器与域名）",
+      "startup_cost": "$100~$400",
+      "est_monthly_profit": "$800 ~ $3,000 / 月（复制者稳态，单垂类口径）",
+      "revenue_model": "按事件量订阅 9~199 美元/月 + 年付 2 个月免费"
+    },
+    "monetization_model": "按事件量订阅 9~199 美元/月 + 年付 2 个月免费",
+    "core_thesis": {
+      "market_pain": "创始人看 GA 和普通分析工具只看到访问量、跳出率，看不到钱从哪来：投了十个渠道，不知道哪个带来付费用户，预算全靠感觉。企业级归因工具太贵太重，独立开发者用不起也装不动。",
+      "opportunity_arbitrage": "只回答一个问题：哪个来源带来收入。脚本记录访客与来源，结账时把访客 ID 写进支付元数据，收款事件回连来源，算出每渠道收入与每访客收入。9 美元起步价加事件量阶梯，让小站先用起来、长大自动升档。"
+    },
+    "workflow_steps": [
+      {
+        "phase": "阶段 01",
+        "stage_tag": "逆向洞察",
+        "title": "选一个垂类创始人",
+        "detail": "选一类人：Shopify 卖家、Newsletter 作者或插件开发者；确认他们现在用什么土办法对账。",
+        "deliverable": "垂类定位与对账痛点清单"
+      },
+      {
+        "phase": "阶段 02",
+        "stage_tag": "极速构建",
+        "title": "脚本加支付回连 MVP",
+        "detail": "访客 ID cookie、来源记录、Stripe 元数据回连、按来源汇总收入四件套先行，报表只做一页。",
+        "deliverable": "可自助安装的归因 MVP"
+      },
+      {
+        "phase": "阶段 03",
+        "stage_tag": "商业闭环",
+        "title": "事件量阶梯定价",
+        "detail": "9 美元/1 万事件起步，年付 2 个月免费，14 天免卡试用；超量升档不偷偷扣费。",
+        "deliverable": "订阅与升档闭环"
+      },
+      {
+        "phase": "阶段 04",
+        "stage_tag": "渠道冷启",
+        "title": "垂类社区与联盟",
+        "detail": "在垂类社区发真实归因案例，联盟佣金换创始人互相推荐；API/MCP 让 AI 工具也能读数据。",
+        "deliverable": "首批 30 个付费站点"
+      }
+    ],
+    "pitfalls_to_avoid": "隐私合规：默认 cookie 需同意横幅，提供无 cookie 模式并说明精度损失。归因精度：跨设备、隔周付款会丢归因，报表要标注口径不夸大。支付密钥只用只读受限密钥，绝不索要完整密钥。赛道拥挤，正面克隆必死，必须垂类切口。",
+    "tools": [
+      "JavaScript 埋点脚本",
+      "Stripe 受限密钥",
+      "Lemon Squeezy / Polar",
+      "API 与 MCP"
+    ],
+    "source_url": "https://startupmeridian.com/startups/datafast",
+    "created_at": "2026-12-18",
+    "en": {
+      "title": "Revenue Attribution Analytics for Founders",
+      "category": "Micro-SaaS & Automation",
+      "tags": [
+        "Web analytics",
+        "Revenue attribution",
+        "Indie founder tools",
+        "Subscription",
+        "API and MCP"
+      ],
+      "summary": "One script plus payment connections tie traffic sources to real revenue, from $9/month by event volume. Benchmark verified via TrustMRR/Stripe: $26,520 MRR, 1,224 subscriptions. Pick one niche audience; target $800-$3,000/month.",
+      "verdict": "Tier C: a concrete pain with Stripe-verified revenue and proven pricing ladder; crowded market and founder-audience dependence mean copycats need a niche wedge.",
+      "metrics": {
+        "difficulty_stars": 3,
+        "tech_barrier": "★★★☆☆ (3/5)",
+        "cycle_time": "4-8 weeks to MVP",
+        "initial_cost": "$100-$400",
+        "startup_cost": "$100-$400",
+        "est_monthly_profit": "$800-$3,000 / mo",
+        "revenue_model": "Event-volume subscription $9-$199/mo",
+        "clean_model": "Monthly SaaS"
+      },
+      "monetization_model": "Event-volume subscription $9-$199/mo",
+      "deep_dive": {
+        "opportunity": "Founders see pageviews but not which channel pays. A visitor-ID script plus checkout-metadata linking attributes each payment to its source, priced from $9 so small sites start cheap and upgrade as events grow.",
+        "workflow": [
+          "Phase 01: Pick one founder niche and document how they reconcile revenue today.",
+          "Phase 02: Build visitor script, source capture, Stripe metadata linking and a one-page revenue-by-source report.",
+          "Phase 03: Launch $9 per 10k events, yearly two months free, 14-day no-card trial.",
+          "Phase 04: Publish real attribution cases in the niche community and add affiliate commissions."
+        ],
+        "risk_and_pitfalls": "Cookie consent and a cookieless mode with stated accuracy loss; cross-device attribution gaps must be labelled. Use read-only restricted payment keys only. Do not clone head-on; take a niche wedge.",
+        "tools": [
+          "JavaScript tracking script",
+          "Stripe restricted keys",
+          "Lemon Squeezy / Polar",
+          "API and MCP"
+        ]
+      }
+    }
+  }
+]

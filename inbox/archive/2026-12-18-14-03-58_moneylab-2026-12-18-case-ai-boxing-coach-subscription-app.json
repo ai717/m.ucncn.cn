@@ -1,0 +1,121 @@
+[
+  {
+    "id": "ml-20261218-122",
+    "title": "AI 拳击教练订阅 App：视频分析动作技术，9.99 美元/月或 59.99 美元/年",
+    "title_en": "AI Boxing Coach Subscription App: Video Form Analysis at $9.99/mo or $59.99/yr",
+    "slug": "ai-boxing-coach-subscription-app",
+    "category": "出海/独立开发",
+    "tags": [
+      "AI健身教练",
+      "单项运动垂类",
+      "订阅App",
+      "视频分析",
+      "应用商店获客"
+    ],
+    "summary": "只做拳击一个项目的 AI 教练 App：上传或拍摄训练视频，分析动作技术并给个性化训练指导，9.99 美元/月或 59.99 美元/年（折扣年付 29.99 美元）。对标 Brawler 经 RevenueCat/TrustMRR 核验（2026-12-12，商店抽成前毛额）：MRR 约 32,900 美元、6,500 个活跃订阅、近 30 天收入 58,800 美元。复制者应换一个单项运动切入，务实目标月入 600~2,500 美元，并预留付费投放预算。",
+    "summary_en": "A single-sport AI boxing coach app: film or upload training video for form analysis and personalised guidance at $9.99/month or $59.99/year (discounted yearly $29.99). Benchmark Brawler is RevenueCat/TrustMRR-verified (2026-12-12, gross before store commission): about $32,900 MRR, 6,500 active subscriptions, $58,800 in the last 30 days. Copycats should pick a different single sport, targeting $600-$2,500/month with paid-acquisition budget reserved.",
+    "score": 60,
+    "rating_tier": "C",
+    "prototype": "C",
+    "verdict": "C 级值得观察：单项运动垂类是明确切口，收入经 RevenueCat 核验、定价简单；视频动作分析有技术门槛、增长依赖付费投放、留存未披露，换运动复制时要先验证该运动人群的付费意愿。",
+    "score_breakdown": {
+      "feasibility": 5,
+      "velocity": 5,
+      "ceiling": 8,
+      "reliability": 6
+    },
+    "metrics": {
+      "difficulty_stars": 4,
+      "tech_barrier": "★★★★☆ (4/5)",
+      "cycle_time": "6~10 周出单平台 MVP",
+      "initial_cost": "$300~$1,000（开发者账号与模型调用）",
+      "startup_cost": "$300~$1,000",
+      "est_monthly_profit": "$600 ~ $2,500 / 月（复制者稳态，扣投放前）",
+      "revenue_model": "订阅 9.99 美元/月或 59.99 美元/年"
+    },
+    "monetization_model": "订阅 9.99 美元/月或 59.99 美元/年",
+    "core_thesis": {
+      "market_pain": "业余拳手请不起私教逐次纠动作，通用健身 App 又不懂拳击：出拳轨迹、步法、防守空当没人指出，练得越多错得越牢。真人教练贵且约课难，视频教程不会看你的动作。",
+      "opportunity_arbitrage": "只做一个运动，把动作检查点做深：视频分析给技术评分与纠正建议，训练计划随评分调整。9.99/59.99 两档简单定价降低决策成本；应用商店搜索加短视频演示获客，付费投放放大已验证的素材。"
+    },
+    "workflow_steps": [
+      {
+        "phase": "阶段 01",
+        "stage_tag": "逆向洞察",
+        "title": "选一个单项运动",
+        "detail": "避开拳击正面竞争，选高尔夫挥杆、网球发球、攀岩或滑雪等动作可视化强的运动；访谈 10 名业余玩家。",
+        "deliverable": "运动选择与动作检查点清单"
+      },
+      {
+        "phase": "阶段 02",
+        "stage_tag": "极速构建",
+        "title": "视频评分 MVP",
+        "detail": "先做上传视频、关键点提取、3~5 个检查点评分与一句话纠正；计划功能后置。",
+        "deliverable": "可上架的评分 MVP"
+      },
+      {
+        "phase": "阶段 03",
+        "stage_tag": "商业闭环",
+        "title": "两档订阅定价",
+        "detail": "9.99 美元/月与 59.99 美元/年两档，折扣年付做促销锚点；免费只给一次完整评分。",
+        "deliverable": "订阅与免费额度闭环"
+      },
+      {
+        "phase": "阶段 04",
+        "stage_tag": "渠道冷启",
+        "title": "演示短视频加小额投放",
+        "detail": "发动作纠正前后对比短视频，自然量验证后再小额投放放大；盯 7 日留存再加预算。",
+        "deliverable": "首批 500 个订阅与留存基线"
+      }
+    ],
+    "pitfalls_to_avoid": "功效与安全：动作建议不替代真人教练，涉及伤病一律提示就医。投放依赖：广告费可能吃掉大半毛收入，先算单订阅获客成本再放量。商店抽成前毛额不是到手收入，定价要预留 15%~30% 抽成。视频隐私：训练视频默认不公开、可删除。",
+    "tools": [
+      "姿态关键点模型",
+      "RevenueCat 订阅",
+      "App Store / Google Play",
+      "短视频投放"
+    ],
+    "source_url": "https://theaireceipts.com/blog/how-much-does-brawler-make/",
+    "created_at": "2026-12-18",
+    "en": {
+      "title": "AI Boxing Coach Subscription App: Video Form Analysis",
+      "category": "Micro-SaaS & Automation",
+      "tags": [
+        "AI fitness coach",
+        "Single-sport niche",
+        "Subscription app",
+        "Video analysis",
+        "App-store acquisition"
+      ],
+      "summary": "Single-sport AI coach: video form analysis and personalised guidance at $9.99/month or $59.99/year. Benchmark verified via RevenueCat/TrustMRR: about $32,900 MRR and 6,500 subscriptions, gross before store commission. Pick a different sport; target $600-$2,500/month.",
+      "verdict": "Tier C: single-sport focus is a clear wedge with verified revenue and simple pricing; video analysis is technically hard, growth leans on paid ads, and retention is undisclosed.",
+      "metrics": {
+        "difficulty_stars": 4,
+        "tech_barrier": "★★★★☆ (4/5)",
+        "cycle_time": "6-10 weeks to single-platform MVP",
+        "initial_cost": "$300-$1,000",
+        "startup_cost": "$300-$1,000",
+        "est_monthly_profit": "$600-$2,500 / mo",
+        "revenue_model": "Subscription $9.99/mo or $59.99/yr",
+        "clean_model": "App subscription"
+      },
+      "monetization_model": "Subscription $9.99/mo or $59.99/yr",
+      "deep_dive": {
+        "opportunity": "Amateur fighters cannot afford a coach for every session and generic fitness apps do not understand boxing form. Deep single-sport checkpoints, scored from video, plus two simple price tiers make the offer easy to buy.",
+        "workflow": [
+          "Phase 01: Choose a different single sport with visible form checkpoints; interview ten amateurs.",
+          "Phase 02: Ship upload, keypoint extraction, 3-5 checkpoint scores and one-line corrections.",
+          "Phase 03: Price $9.99/month and $59.99/year; one free full score.",
+          "Phase 04: Post before/after correction clips; add small ad spend only after organic proof and day-7 retention."
+        ],
+        "risk_and_pitfalls": "Form advice never replaces a human coach or medical care. Ad spend can consume most gross revenue; store commission of 15-30% is not in the headline figures. Training videos stay private and deletable.",
+        "tools": [
+          "Pose keypoint models",
+          "RevenueCat",
+          "App Store / Google Play",
+          "Short-video ads"
+        ]
+      }
+    }
+  }
+]

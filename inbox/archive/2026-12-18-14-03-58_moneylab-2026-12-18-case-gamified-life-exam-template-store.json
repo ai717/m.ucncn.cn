@@ -1,0 +1,121 @@
+[
+  {
+    "id": "ml-20261218-116",
+    "title": "游戏化管理模板店：备考版 14.9 元、人生版 29.9 元，把计划做成任务经验升级系统",
+    "title_en": "Gamified Life and Exam Template Store: Quests, XP and Levels at CNY 14.9-29.9",
+    "slug": "gamified-life-exam-template-store",
+    "category": "国内虚拟电商",
+    "tags": [
+      "数字模板",
+      "游戏化系统",
+      "小红书店铺",
+      "备考工具",
+      "一次买断"
+    ],
+    "summary": "小红书店铺卖游戏化管理模板：备考版 14.9 元、人生版 29.9 元，把备考与人生管理做成任务、经验、升级系统，附视频教程，单次买断无订阅。对标账号约 1,141 粉，店铺自显销量两时点不一致（备考版 743~762 套、人生版 945~948 套），价乘量不是已核收入、未扣退款。复制者靠新垂类版本与新模板复购，务实目标月入 1,500~5,000 元。",
+    "summary_en": "A Xiaohongshu shop sells gamified management templates: an exam-prep edition at CNY 14.9 and a life edition at CNY 29.9, turning plans into quests, XP and levels with video tutorials, one-time purchase. The benchmark account has about 1,141 followers; shop-displayed sales differ between two snapshots (743-762 and 945-948 copies) and price-times-volume is not verified revenue. Copycats add new niche editions, targeting CNY 1,500-5,000/month.",
+    "score": 60,
+    "rating_tier": "C",
+    "prototype": "D",
+    "verdict": "C 级值得观察：制作门槛低、客单价贴合国内虚拟商品主流带，游戏化机制是明确差异点；销量为店铺自显且两时点不一致、模板极易仿制转卖、无订阅意味着要不断出新版本维持收入。",
+    "score_breakdown": {
+      "feasibility": 8,
+      "velocity": 6,
+      "ceiling": 5,
+      "reliability": 5
+    },
+    "metrics": {
+      "difficulty_stars": 2,
+      "tech_barrier": "★★☆☆☆ (2/5)",
+      "cycle_time": "1~2 周做出首版并上架",
+      "initial_cost": "¥0~¥300（设计与教程制作）",
+      "startup_cost": "¥0~¥300",
+      "est_monthly_profit": "¥1,500 ~ ¥5,000 / 月（复制者稳态）",
+      "revenue_model": "单次买断 14.9~29.9 元 + 新版本复购"
+    },
+    "monetization_model": "单次买断 14.9~29.9 元 + 新版本复购",
+    "core_thesis": {
+      "market_pain": "备考和自我管理人群买过很多计划表，用三天就放弃：普通待办没有即时反馈，枯燥感压过自律。现成效率工具太重太贵，免费模板又没有让人坚持的机制。",
+      "opportunity_arbitrage": "把任务拆成主线支线、完成给经验值、攒够升级解锁称号，用游戏反馈替代意志力。14.9~29.9 元正落在国内 C 端虚拟商品主流客单带，附视频教程降低上手门槛；每个新垂类（考研、考公、健身、记账）就是一款新 SKU。"
+    },
+    "workflow_steps": [
+      {
+        "phase": "阶段 01",
+        "stage_tag": "逆向洞察",
+        "title": "选一个垂类人群",
+        "detail": "只选一类人：备考党、考公党或健身新手；访谈 5 人确认他们放弃计划表的真实原因。",
+        "deliverable": "垂类定位与放弃原因清单"
+      },
+      {
+        "phase": "阶段 02",
+        "stage_tag": "极速构建",
+        "title": "任务经验升级模板",
+        "detail": "做主线任务、支线任务、经验值、等级、称号五件套，附 5 分钟上手视频；先卖最小版再迭代。",
+        "deliverable": "可上架模板 + 视频教程"
+      },
+      {
+        "phase": "阶段 03",
+        "stage_tag": "商业闭环",
+        "title": "店铺定价与防转卖",
+        "detail": "14.9 元引流版、29.9 元完整版；文件加购买者水印与版本标识，店铺自动发货。",
+        "deliverable": "双档定价与自动交付闭环"
+      },
+      {
+        "phase": "阶段 04",
+        "stage_tag": "渠道冷启",
+        "title": "小红书内容获客",
+        "detail": "发使用前后对比与升级打卡内容，评论区答疑；每 4~6 周出一款新垂类版本唤醒复购。",
+        "deliverable": "首月 100 套与新版本排期表"
+      }
+    ],
+    "pitfalls_to_avoid": "销量口径：店铺自显销量不是收入，不要拿价乘量宣传。仿制转卖：模板门槛低，靠持续出新版本和社群答疑守住，不靠防盗。功效宣称：不承诺上岸、逆袭等结果，只卖系统与陪伴感。退款与差评要预留客服时间。",
+    "tools": [
+      "Notion 或飞书多维表格",
+      "小红书店铺",
+      "视频教程录制",
+      "Python 经验值引擎原型"
+    ],
+    "source_url": "https://signalry.motionsite.pro/posts/shop-xiaohongshu-ban-he-thong-song-kieu-game-anh-shop-ghi-hon-1700-bo",
+    "created_at": "2026-12-18",
+    "en": {
+      "title": "Gamified Life and Exam Template Store: Quests, XP and Levels",
+      "category": "Pure Digital Assets",
+      "tags": [
+        "Digital templates",
+        "Gamification",
+        "Xiaohongshu shop",
+        "Exam prep",
+        "One-time purchase"
+      ],
+      "summary": "Gamified management templates at CNY 14.9 (exam) and CNY 29.9 (life): quests, XP and levels with video tutorials, one-time purchase. Displayed sales 743-948 copies per edition are shop-reported, not verified revenue. Target CNY 1,500-5,000/month via new niche editions.",
+      "verdict": "Tier C: low build barrier and proven price band, with gamification as the wedge; sales are self-displayed, templates are easy to copy, and no subscription means constant new editions.",
+      "metrics": {
+        "difficulty_stars": 2,
+        "tech_barrier": "★★☆☆☆ (2/5)",
+        "cycle_time": "1-2 weeks to first edition",
+        "initial_cost": "CNY 0-300",
+        "startup_cost": "CNY 0-300",
+        "est_monthly_profit": "CNY 1,500-5,000 / mo",
+        "revenue_model": "One-time CNY 14.9-29.9 + new-edition repeat sales",
+        "clean_model": "Digital template"
+      },
+      "monetization_model": "One-time CNY 14.9-29.9 + new-edition repeat sales",
+      "deep_dive": {
+        "opportunity": "Planners fail because they give no instant feedback. Quests, XP, levels and titles replace willpower with game feedback, priced inside the proven CNY 9.9-49 digital-goods band, with each new niche becoming a new SKU.",
+        "workflow": [
+          "Phase 01: Pick one niche (exam, civil-service, fitness) and interview five users on why planners failed.",
+          "Phase 02: Build main quests, side quests, XP, levels and titles plus a five-minute tutorial video.",
+          "Phase 03: Price CNY 14.9 entry and CNY 29.9 full, watermark files, automate shop delivery.",
+          "Phase 04: Post before/after and level-up content; ship a new niche edition every 4-6 weeks."
+        ],
+        "risk_and_pitfalls": "Displayed sales are not revenue; never market price-times-volume. Templates get copied, so defend with new editions and support. Never promise exam outcomes.",
+        "tools": [
+          "Notion or Feishu tables",
+          "Xiaohongshu shop",
+          "Tutorial video",
+          "Python XP engine prototype"
+        ]
+      }
+    }
+  }
+]

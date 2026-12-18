@@ -1,5 +1,604 @@
 [
   {
+    "id": "ml-20261218-120",
+    "title": "收入归因分析工具：把流量来源接到 Stripe 等真实收款，9 美元/月起按事件量订阅",
+    "title_en": "Revenue Attribution Analytics for Founders: Connect Traffic Sources to Real Payments from $9/mo",
+    "slug": "revenue-attribution-analytics-for-founders",
+    "category": "出海/独立开发",
+    "tags": [
+      "网站分析",
+      "收入归因",
+      "独立开发者工具",
+      "订阅制",
+      "API与MCP"
+    ],
+    "summary": "面向创始人的收入归因网站分析：装一段脚本并连接 Stripe、Lemon Squeezy、Polar、Shopify，把每个流量来源、页面与渠道对应到真实收款，Starter 9 美元/月起按事件量阶梯定价，含 API 与 MCP。对标 DataFast 经 TrustMRR/Stripe 核验（2026-12-03 同步）：MRR 26,520 美元、活跃订阅 1,224 个、累计收入 355,007 美元（收入非利润，创始人关联方口径）。复制者须切一个垂类人群，务实目标月入 800~3,000 美元。",
+    "summary_en": "Revenue attribution analytics for founders: one script plus Stripe, Lemon Squeezy, Polar or Shopify connections tie every traffic source and page to real payments. Starter starts at $9/month by event volume, with API and MCP included. Benchmark DataFast is TrustMRR/Stripe-verified (synced 2026-12-03): $26,520 MRR, 1,224 active subscriptions, $355,007 all-time revenue (not profit). Copycats should pick one niche audience, targeting $800-$3,000/month.",
+    "score": 65,
+    "rating_tier": "C",
+    "prototype": "C",
+    "verdict": "C 级值得观察偏上：痛点极具象（哪个渠道真带来付费用户），收入经 Stripe 核验、定价阶梯已验证；分析赛道拥挤、对标高度依赖创始人个人受众，复制者必须换垂类切口而非正面克隆。",
+    "score_breakdown": {
+      "feasibility": 6,
+      "velocity": 6,
+      "ceiling": 8,
+      "reliability": 6
+    },
+    "metrics": {
+      "difficulty_stars": 3,
+      "tech_barrier": "★★★☆☆ (3/5)",
+      "cycle_time": "4~8 周出 MVP",
+      "initial_cost": "$100~$400（服务器与域名）",
+      "startup_cost": "$100~$400",
+      "est_monthly_profit": "$800 ~ $3,000 / 月（复制者稳态，单垂类口径）",
+      "revenue_model": "按事件量订阅 9~199 美元/月 + 年付 2 个月免费"
+    },
+    "monetization_model": "按事件量订阅 9~199 美元/月 + 年付 2 个月免费",
+    "core_thesis": {
+      "market_pain": "创始人看 GA 和普通分析工具只看到访问量、跳出率，看不到钱从哪来：投了十个渠道，不知道哪个带来付费用户，预算全靠感觉。企业级归因工具太贵太重，独立开发者用不起也装不动。",
+      "opportunity_arbitrage": "只回答一个问题：哪个来源带来收入。脚本记录访客与来源，结账时把访客 ID 写进支付元数据，收款事件回连来源，算出每渠道收入与每访客收入。9 美元起步价加事件量阶梯，让小站先用起来、长大自动升档。"
+    },
+    "workflow_steps": [
+      {
+        "phase": "阶段 01",
+        "stage_tag": "逆向洞察",
+        "title": "选一个垂类创始人",
+        "detail": "选一类人：Shopify 卖家、Newsletter 作者或插件开发者；确认他们现在用什么土办法对账。",
+        "deliverable": "垂类定位与对账痛点清单"
+      },
+      {
+        "phase": "阶段 02",
+        "stage_tag": "极速构建",
+        "title": "脚本加支付回连 MVP",
+        "detail": "访客 ID cookie、来源记录、Stripe 元数据回连、按来源汇总收入四件套先行，报表只做一页。",
+        "deliverable": "可自助安装的归因 MVP"
+      },
+      {
+        "phase": "阶段 03",
+        "stage_tag": "商业闭环",
+        "title": "事件量阶梯定价",
+        "detail": "9 美元/1 万事件起步，年付 2 个月免费，14 天免卡试用；超量升档不偷偷扣费。",
+        "deliverable": "订阅与升档闭环"
+      },
+      {
+        "phase": "阶段 04",
+        "stage_tag": "渠道冷启",
+        "title": "垂类社区与联盟",
+        "detail": "在垂类社区发真实归因案例，联盟佣金换创始人互相推荐；API/MCP 让 AI 工具也能读数据。",
+        "deliverable": "首批 30 个付费站点"
+      }
+    ],
+    "pitfalls_to_avoid": "隐私合规：默认 cookie 需同意横幅，提供无 cookie 模式并说明精度损失。归因精度：跨设备、隔周付款会丢归因，报表要标注口径不夸大。支付密钥只用只读受限密钥，绝不索要完整密钥。赛道拥挤，正面克隆必死，必须垂类切口。",
+    "tools": [
+      "JavaScript 埋点脚本",
+      "Stripe 受限密钥",
+      "Lemon Squeezy / Polar",
+      "API 与 MCP"
+    ],
+    "source_url": "https://startupmeridian.com/startups/datafast",
+    "created_at": "2026-12-18",
+    "en": {
+      "title": "Revenue Attribution Analytics for Founders",
+      "category": "Micro-SaaS & Automation",
+      "tags": [
+        "Web analytics",
+        "Revenue attribution",
+        "Indie founder tools",
+        "Subscription",
+        "API and MCP"
+      ],
+      "summary": "One script plus payment connections tie traffic sources to real revenue, from $9/month by event volume. Benchmark verified via TrustMRR/Stripe: $26,520 MRR, 1,224 subscriptions. Pick one niche audience; target $800-$3,000/month.",
+      "verdict": "Tier C: a concrete pain with Stripe-verified revenue and proven pricing ladder; crowded market and founder-audience dependence mean copycats need a niche wedge.",
+      "metrics": {
+        "difficulty_stars": 3,
+        "tech_barrier": "★★★☆☆ (3/5)",
+        "cycle_time": "4-8 weeks to MVP",
+        "initial_cost": "$100-$400",
+        "startup_cost": "$100-$400",
+        "est_monthly_profit": "$800-$3,000 / mo",
+        "revenue_model": "Event-volume subscription $9-$199/mo",
+        "clean_model": "Monthly SaaS"
+      },
+      "monetization_model": "Event-volume subscription $9-$199/mo",
+      "deep_dive": {
+        "opportunity": "Founders see pageviews but not which channel pays. A visitor-ID script plus checkout-metadata linking attributes each payment to its source, priced from $9 so small sites start cheap and upgrade as events grow.",
+        "workflow": [
+          "Phase 01: Pick one founder niche and document how they reconcile revenue today.",
+          "Phase 02: Build visitor script, source capture, Stripe metadata linking and a one-page revenue-by-source report.",
+          "Phase 03: Launch $9 per 10k events, yearly two months free, 14-day no-card trial.",
+          "Phase 04: Publish real attribution cases in the niche community and add affiliate commissions."
+        ],
+        "risk_and_pitfalls": "Cookie consent and a cookieless mode with stated accuracy loss; cross-device attribution gaps must be labelled. Use read-only restricted payment keys only. Do not clone head-on; take a niche wedge.",
+        "tools": [
+          "JavaScript tracking script",
+          "Stripe restricted keys",
+          "Lemon Squeezy / Polar",
+          "API and MCP"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ml-20261218-116",
+    "title": "游戏化管理模板店：备考版 14.9 元、人生版 29.9 元，把计划做成任务经验升级系统",
+    "title_en": "Gamified Life and Exam Template Store: Quests, XP and Levels at CNY 14.9-29.9",
+    "slug": "gamified-life-exam-template-store",
+    "category": "国内虚拟电商",
+    "tags": [
+      "数字模板",
+      "游戏化系统",
+      "小红书店铺",
+      "备考工具",
+      "一次买断"
+    ],
+    "summary": "小红书店铺卖游戏化管理模板：备考版 14.9 元、人生版 29.9 元，把备考与人生管理做成任务、经验、升级系统，附视频教程，单次买断无订阅。对标账号约 1,141 粉，店铺自显销量两时点不一致（备考版 743~762 套、人生版 945~948 套），价乘量不是已核收入、未扣退款。复制者靠新垂类版本与新模板复购，务实目标月入 1,500~5,000 元。",
+    "summary_en": "A Xiaohongshu shop sells gamified management templates: an exam-prep edition at CNY 14.9 and a life edition at CNY 29.9, turning plans into quests, XP and levels with video tutorials, one-time purchase. The benchmark account has about 1,141 followers; shop-displayed sales differ between two snapshots (743-762 and 945-948 copies) and price-times-volume is not verified revenue. Copycats add new niche editions, targeting CNY 1,500-5,000/month.",
+    "score": 60,
+    "rating_tier": "C",
+    "prototype": "D",
+    "verdict": "C 级值得观察：制作门槛低、客单价贴合国内虚拟商品主流带，游戏化机制是明确差异点；销量为店铺自显且两时点不一致、模板极易仿制转卖、无订阅意味着要不断出新版本维持收入。",
+    "score_breakdown": {
+      "feasibility": 8,
+      "velocity": 6,
+      "ceiling": 5,
+      "reliability": 5
+    },
+    "metrics": {
+      "difficulty_stars": 2,
+      "tech_barrier": "★★☆☆☆ (2/5)",
+      "cycle_time": "1~2 周做出首版并上架",
+      "initial_cost": "¥0~¥300（设计与教程制作）",
+      "startup_cost": "¥0~¥300",
+      "est_monthly_profit": "¥1,500 ~ ¥5,000 / 月（复制者稳态）",
+      "revenue_model": "单次买断 14.9~29.9 元 + 新版本复购"
+    },
+    "monetization_model": "单次买断 14.9~29.9 元 + 新版本复购",
+    "core_thesis": {
+      "market_pain": "备考和自我管理人群买过很多计划表，用三天就放弃：普通待办没有即时反馈，枯燥感压过自律。现成效率工具太重太贵，免费模板又没有让人坚持的机制。",
+      "opportunity_arbitrage": "把任务拆成主线支线、完成给经验值、攒够升级解锁称号，用游戏反馈替代意志力。14.9~29.9 元正落在国内 C 端虚拟商品主流客单带，附视频教程降低上手门槛；每个新垂类（考研、考公、健身、记账）就是一款新 SKU。"
+    },
+    "workflow_steps": [
+      {
+        "phase": "阶段 01",
+        "stage_tag": "逆向洞察",
+        "title": "选一个垂类人群",
+        "detail": "只选一类人：备考党、考公党或健身新手；访谈 5 人确认他们放弃计划表的真实原因。",
+        "deliverable": "垂类定位与放弃原因清单"
+      },
+      {
+        "phase": "阶段 02",
+        "stage_tag": "极速构建",
+        "title": "任务经验升级模板",
+        "detail": "做主线任务、支线任务、经验值、等级、称号五件套，附 5 分钟上手视频；先卖最小版再迭代。",
+        "deliverable": "可上架模板 + 视频教程"
+      },
+      {
+        "phase": "阶段 03",
+        "stage_tag": "商业闭环",
+        "title": "店铺定价与防转卖",
+        "detail": "14.9 元引流版、29.9 元完整版；文件加购买者水印与版本标识，店铺自动发货。",
+        "deliverable": "双档定价与自动交付闭环"
+      },
+      {
+        "phase": "阶段 04",
+        "stage_tag": "渠道冷启",
+        "title": "小红书内容获客",
+        "detail": "发使用前后对比与升级打卡内容，评论区答疑；每 4~6 周出一款新垂类版本唤醒复购。",
+        "deliverable": "首月 100 套与新版本排期表"
+      }
+    ],
+    "pitfalls_to_avoid": "销量口径：店铺自显销量不是收入，不要拿价乘量宣传。仿制转卖：模板门槛低，靠持续出新版本和社群答疑守住，不靠防盗。功效宣称：不承诺上岸、逆袭等结果，只卖系统与陪伴感。退款与差评要预留客服时间。",
+    "tools": [
+      "Notion 或飞书多维表格",
+      "小红书店铺",
+      "视频教程录制",
+      "Python 经验值引擎原型"
+    ],
+    "source_url": "https://signalry.motionsite.pro/posts/shop-xiaohongshu-ban-he-thong-song-kieu-game-anh-shop-ghi-hon-1700-bo",
+    "created_at": "2026-12-18",
+    "en": {
+      "title": "Gamified Life and Exam Template Store: Quests, XP and Levels",
+      "category": "Pure Digital Assets",
+      "tags": [
+        "Digital templates",
+        "Gamification",
+        "Xiaohongshu shop",
+        "Exam prep",
+        "One-time purchase"
+      ],
+      "summary": "Gamified management templates at CNY 14.9 (exam) and CNY 29.9 (life): quests, XP and levels with video tutorials, one-time purchase. Displayed sales 743-948 copies per edition are shop-reported, not verified revenue. Target CNY 1,500-5,000/month via new niche editions.",
+      "verdict": "Tier C: low build barrier and proven price band, with gamification as the wedge; sales are self-displayed, templates are easy to copy, and no subscription means constant new editions.",
+      "metrics": {
+        "difficulty_stars": 2,
+        "tech_barrier": "★★☆☆☆ (2/5)",
+        "cycle_time": "1-2 weeks to first edition",
+        "initial_cost": "CNY 0-300",
+        "startup_cost": "CNY 0-300",
+        "est_monthly_profit": "CNY 1,500-5,000 / mo",
+        "revenue_model": "One-time CNY 14.9-29.9 + new-edition repeat sales",
+        "clean_model": "Digital template"
+      },
+      "monetization_model": "One-time CNY 14.9-29.9 + new-edition repeat sales",
+      "deep_dive": {
+        "opportunity": "Planners fail because they give no instant feedback. Quests, XP, levels and titles replace willpower with game feedback, priced inside the proven CNY 9.9-49 digital-goods band, with each new niche becoming a new SKU.",
+        "workflow": [
+          "Phase 01: Pick one niche (exam, civil-service, fitness) and interview five users on why planners failed.",
+          "Phase 02: Build main quests, side quests, XP, levels and titles plus a five-minute tutorial video.",
+          "Phase 03: Price CNY 14.9 entry and CNY 29.9 full, watermark files, automate shop delivery.",
+          "Phase 04: Post before/after and level-up content; ship a new niche edition every 4-6 weeks."
+        ],
+        "risk_and_pitfalls": "Displayed sales are not revenue; never market price-times-volume. Templates get copied, so defend with new editions and support. Never promise exam outcomes.",
+        "tools": [
+          "Notion or Feishu tables",
+          "Xiaohongshu shop",
+          "Tutorial video",
+          "Python XP engine prototype"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ml-20261218-115",
+    "title": "AI 技术小活接单：只接可验收的 Excel 合并、批量改名与文档替换，按单 200~500 元",
+    "title_en": "Verifiable AI Micro-Task Service: Spreadsheet Merges and Batch File Jobs at CNY 200-500 per Order",
+    "slug": "ai-verifiable-micro-task-service",
+    "category": "AI应用与服务",
+    "tags": [
+      "技术接单",
+      "Excel自动化",
+      "可验收交付",
+      "闲鱼小红书获客",
+      "复购服务"
+    ],
+    "summary": "在闲鱼、小红书和朋友介绍接 Excel 多表合并、Word 批量替换、批量改名等结果可当场验收的技术小活，单价 200~500 元含 2 次修改，电商客户月付 300 元复购整理商品表。对标作者自述（未经第三方核验）：2026 年 9 月中至 11 月底 23 单进账 2,640 元、61 小时；其中技术小活 6 单 960 元、12 小时、时薪约 80 元，明显优于简历文案类时薪约 27 元。复制者务实目标月入 1,500~4,000 元，靠需求确认单把边界写死。",
+    "summary_en": "Sell only verifiable micro-tasks on Xianyu, Xiaohongshu and referrals: spreadsheet merges, batch renames and document replacements at CNY 200-500 per order including two revisions, with a CNY 300/month repeat client for product-table cleanup. The benchmark author self-reports (not third-party verified) CNY 2,640 from 23 orders in 61 hours from mid-September to late November 2026; the 6 technical jobs alone paid CNY 960 in 12 hours, about CNY 80/hour, far above resume rewriting at about CNY 27/hour. A realistic copycat target is CNY 1,500-4,000/month, with a written scope sheet locking every boundary.",
+    "score": 65,
+    "rating_tier": "C",
+    "prototype": "C",
+    "verdict": "C 级值得观察偏上：门槛最低、见效最快，核心资产不是 AI 而是把交付物写死、只卖可验收结果的筛选纪律；天花板低、单价被 AI 普及持续压低，收入为作者自述未经流水核验，适合当现金流练兵场而非终局生意。",
+    "score_breakdown": {
+      "feasibility": 8,
+      "velocity": 8,
+      "ceiling": 4,
+      "reliability": 6
+    },
+    "metrics": {
+      "difficulty_stars": 2,
+      "tech_barrier": "★★☆☆☆ (2/5)",
+      "cycle_time": "3~7 天接第一单",
+      "initial_cost": "¥0~¥200（AI 工具订阅）",
+      "startup_cost": "¥0~¥200",
+      "est_monthly_profit": "¥1,500 ~ ¥4,000 / 月（复制者稳态）",
+      "revenue_model": "按单 200~500 元 + 月度复购 300 元/客户"
+    },
+    "monetization_model": "按单 200~500 元 + 月度复购 300 元/客户",
+    "core_thesis": {
+      "market_pain": "中小商家和个人手里堆着多表合并、批量改名、格式替换这类活：自己做要耗几小时，请程序员又太贵太重。简历文案类需求主观无底洞，改到第七版仍不满意；技术活的结果跑通就是跑通，验收三句话说完。",
+      "opportunity_arbitrage": "用 AI 出脚本把 0 到 60 分的初稿压缩到分钟级，自己只做需求拆解、验收和边界管理。接单前先发需求确认单（交付格式、必须包含、明确排除、待问问题），含 2 次修改、50% 定金、带水印预览，把返工从 3 版压到 1.5 版以内；只留可验收品类，砍掉卖情绪的活。"
+    },
+    "workflow_steps": [
+      {
+        "phase": "阶段 01",
+        "stage_tag": "逆向洞察",
+        "title": "锁定可验收品类清单",
+        "detail": "只列结果能当场核对的活：Excel 多表合并去重、Word 批量替换、文件批量改名、商品表月度整理；每类写死输入格式、输出格式和不包含项。",
+        "deliverable": "品类清单与每类报价带（200~500 元）"
+      },
+      {
+        "phase": "阶段 02",
+        "stage_tag": "极速构建",
+        "title": "需求确认单与脚本库",
+        "detail": "用 AI 把客户原话整理成需求确认单让客户回对；为每类活沉淀可复用脚本，交付前用客户真实样本前几行试跑。",
+        "deliverable": "需求确认单模板 + 4 类可运行脚本"
+      },
+      {
+        "phase": "阶段 03",
+        "stage_tag": "商业闭环",
+        "title": "定金与验收规则",
+        "detail": "先付 50% 定金，交付前发带水印预览，含 2 次修改、第 3 次起加收 30%；月度复购客户固定日期固定格式。",
+        "deliverable": "收款与修改规则写进每单确认单"
+      },
+      {
+        "phase": "阶段 04",
+        "stage_tag": "渠道冷启",
+        "title": "闲鱼小红书与转介绍",
+        "detail": "闲鱼标题避开代写论文等踩线词，用文档整理类表述；小红书发真实交付前后对比；朋友介绍单价最高，交付后主动要转介绍。",
+        "deliverable": "首月 5~10 单与至少 1 个月度复购客户"
+      }
+    ],
+    "pitfalls_to_avoid": "平台规则：代写论文等词会下架，标题用格式整理类表述。单价下行：AI 普及让客户开场就压价，靠边界清晰和交付确定性守价，不拼低价。数据合规：客户文件只用于本单、交付后删除，不外传。不要接主观文案类无底洞需求。",
+    "tools": [
+      "Python 标准库 csv/json",
+      "AI 编程助手",
+      "闲鱼",
+      "小红书"
+    ],
+    "source_url": "https://chris-z-su.github.io/2026/12/13/wechat/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/%E6%88%91%E9%9D%A0AI%E6%8E%A5%E5%8D%95%E4%B8%A4%E4%B8%AA%E6%9C%88%EF%BC%8C%E8%B5%9A%E4%BA%862640%E5%9D%97/",
+    "created_at": "2026-12-18",
+    "en": {
+      "title": "Verifiable AI Micro-Task Service: Spreadsheet Merges and Batch File Jobs",
+      "category": "AI Wrappers & B2B Solutions",
+      "tags": [
+        "Micro-task service",
+        "Spreadsheet automation",
+        "Verifiable deliverables",
+        "Marketplace acquisition",
+        "Repeat clients"
+      ],
+      "summary": "Sell only verifiable micro-tasks: spreadsheet merges, batch renames and document replacements at CNY 200-500 per order, plus CNY 300/month repeat cleanup clients. Benchmark self-reports CNY 960 from 6 technical jobs in 12 hours (about CNY 80/hour), unverified. Realistic target CNY 1,500-4,000/month.",
+      "verdict": "Tier C: lowest barrier and fastest first cash; the asset is scope discipline, not AI. Low ceiling, falling prices, self-reported revenue.",
+      "metrics": {
+        "difficulty_stars": 2,
+        "tech_barrier": "★★☆☆☆ (2/5)",
+        "cycle_time": "First order in 3-7 days",
+        "initial_cost": "CNY 0-200",
+        "startup_cost": "CNY 0-200",
+        "est_monthly_profit": "CNY 1,500-4,000 / mo",
+        "revenue_model": "CNY 200-500 per order + CNY 300/mo repeat clients",
+        "clean_model": "Per-order service"
+      },
+      "monetization_model": "CNY 200-500 per order + CNY 300/mo repeat clients",
+      "deep_dive": {
+        "opportunity": "Small merchants sit on merge, rename and format jobs too small for a developer and too tedious to do themselves. AI compresses the draft; the operator sells a locked scope sheet, two revisions, 50% deposit and a watermarked preview, keeping only jobs whose result can be checked on the spot.",
+        "workflow": [
+          "Phase 01: List only verifiable job types with fixed input/output formats and 200-500 CNY price bands.",
+          "Phase 02: Turn each client brief into a scope sheet for confirmation; build reusable scripts and test on real sample rows.",
+          "Phase 03: Take 50% deposit, send watermarked preview, include two revisions, charge 30% from the third.",
+          "Phase 04: Acquire via marketplaces and referrals; convert repeat cleanup work into a fixed monthly slot."
+        ],
+        "risk_and_pitfalls": "Marketplace wording rules can delist risky titles; AI adoption keeps pushing prices down, so defend price with certainty, not discounts. Delete client files after delivery; refuse subjective copywriting jobs with endless revisions.",
+        "tools": [
+          "Python csv/json",
+          "AI coding assistant",
+          "Xianyu",
+          "Xiaohongshu"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ml-20261218-122",
+    "title": "AI 拳击教练订阅 App：视频分析动作技术，9.99 美元/月或 59.99 美元/年",
+    "title_en": "AI Boxing Coach Subscription App: Video Form Analysis at $9.99/mo or $59.99/yr",
+    "slug": "ai-boxing-coach-subscription-app",
+    "category": "出海/独立开发",
+    "tags": [
+      "AI健身教练",
+      "单项运动垂类",
+      "订阅App",
+      "视频分析",
+      "应用商店获客"
+    ],
+    "summary": "只做拳击一个项目的 AI 教练 App：上传或拍摄训练视频，分析动作技术并给个性化训练指导，9.99 美元/月或 59.99 美元/年（折扣年付 29.99 美元）。对标 Brawler 经 RevenueCat/TrustMRR 核验（2026-12-12，商店抽成前毛额）：MRR 约 32,900 美元、6,500 个活跃订阅、近 30 天收入 58,800 美元。复制者应换一个单项运动切入，务实目标月入 600~2,500 美元，并预留付费投放预算。",
+    "summary_en": "A single-sport AI boxing coach app: film or upload training video for form analysis and personalised guidance at $9.99/month or $59.99/year (discounted yearly $29.99). Benchmark Brawler is RevenueCat/TrustMRR-verified (2026-12-12, gross before store commission): about $32,900 MRR, 6,500 active subscriptions, $58,800 in the last 30 days. Copycats should pick a different single sport, targeting $600-$2,500/month with paid-acquisition budget reserved.",
+    "score": 60,
+    "rating_tier": "C",
+    "prototype": "C",
+    "verdict": "C 级值得观察：单项运动垂类是明确切口，收入经 RevenueCat 核验、定价简单；视频动作分析有技术门槛、增长依赖付费投放、留存未披露，换运动复制时要先验证该运动人群的付费意愿。",
+    "score_breakdown": {
+      "feasibility": 5,
+      "velocity": 5,
+      "ceiling": 8,
+      "reliability": 6
+    },
+    "metrics": {
+      "difficulty_stars": 4,
+      "tech_barrier": "★★★★☆ (4/5)",
+      "cycle_time": "6~10 周出单平台 MVP",
+      "initial_cost": "$300~$1,000（开发者账号与模型调用）",
+      "startup_cost": "$300~$1,000",
+      "est_monthly_profit": "$600 ~ $2,500 / 月（复制者稳态，扣投放前）",
+      "revenue_model": "订阅 9.99 美元/月或 59.99 美元/年"
+    },
+    "monetization_model": "订阅 9.99 美元/月或 59.99 美元/年",
+    "core_thesis": {
+      "market_pain": "业余拳手请不起私教逐次纠动作，通用健身 App 又不懂拳击：出拳轨迹、步法、防守空当没人指出，练得越多错得越牢。真人教练贵且约课难，视频教程不会看你的动作。",
+      "opportunity_arbitrage": "只做一个运动，把动作检查点做深：视频分析给技术评分与纠正建议，训练计划随评分调整。9.99/59.99 两档简单定价降低决策成本；应用商店搜索加短视频演示获客，付费投放放大已验证的素材。"
+    },
+    "workflow_steps": [
+      {
+        "phase": "阶段 01",
+        "stage_tag": "逆向洞察",
+        "title": "选一个单项运动",
+        "detail": "避开拳击正面竞争，选高尔夫挥杆、网球发球、攀岩或滑雪等动作可视化强的运动；访谈 10 名业余玩家。",
+        "deliverable": "运动选择与动作检查点清单"
+      },
+      {
+        "phase": "阶段 02",
+        "stage_tag": "极速构建",
+        "title": "视频评分 MVP",
+        "detail": "先做上传视频、关键点提取、3~5 个检查点评分与一句话纠正；计划功能后置。",
+        "deliverable": "可上架的评分 MVP"
+      },
+      {
+        "phase": "阶段 03",
+        "stage_tag": "商业闭环",
+        "title": "两档订阅定价",
+        "detail": "9.99 美元/月与 59.99 美元/年两档，折扣年付做促销锚点；免费只给一次完整评分。",
+        "deliverable": "订阅与免费额度闭环"
+      },
+      {
+        "phase": "阶段 04",
+        "stage_tag": "渠道冷启",
+        "title": "演示短视频加小额投放",
+        "detail": "发动作纠正前后对比短视频，自然量验证后再小额投放放大；盯 7 日留存再加预算。",
+        "deliverable": "首批 500 个订阅与留存基线"
+      }
+    ],
+    "pitfalls_to_avoid": "功效与安全：动作建议不替代真人教练，涉及伤病一律提示就医。投放依赖：广告费可能吃掉大半毛收入，先算单订阅获客成本再放量。商店抽成前毛额不是到手收入，定价要预留 15%~30% 抽成。视频隐私：训练视频默认不公开、可删除。",
+    "tools": [
+      "姿态关键点模型",
+      "RevenueCat 订阅",
+      "App Store / Google Play",
+      "短视频投放"
+    ],
+    "source_url": "https://theaireceipts.com/blog/how-much-does-brawler-make/",
+    "created_at": "2026-12-18",
+    "en": {
+      "title": "AI Boxing Coach Subscription App: Video Form Analysis",
+      "category": "Micro-SaaS & Automation",
+      "tags": [
+        "AI fitness coach",
+        "Single-sport niche",
+        "Subscription app",
+        "Video analysis",
+        "App-store acquisition"
+      ],
+      "summary": "Single-sport AI coach: video form analysis and personalised guidance at $9.99/month or $59.99/year. Benchmark verified via RevenueCat/TrustMRR: about $32,900 MRR and 6,500 subscriptions, gross before store commission. Pick a different sport; target $600-$2,500/month.",
+      "verdict": "Tier C: single-sport focus is a clear wedge with verified revenue and simple pricing; video analysis is technically hard, growth leans on paid ads, and retention is undisclosed.",
+      "metrics": {
+        "difficulty_stars": 4,
+        "tech_barrier": "★★★★☆ (4/5)",
+        "cycle_time": "6-10 weeks to single-platform MVP",
+        "initial_cost": "$300-$1,000",
+        "startup_cost": "$300-$1,000",
+        "est_monthly_profit": "$600-$2,500 / mo",
+        "revenue_model": "Subscription $9.99/mo or $59.99/yr",
+        "clean_model": "App subscription"
+      },
+      "monetization_model": "Subscription $9.99/mo or $59.99/yr",
+      "deep_dive": {
+        "opportunity": "Amateur fighters cannot afford a coach for every session and generic fitness apps do not understand boxing form. Deep single-sport checkpoints, scored from video, plus two simple price tiers make the offer easy to buy.",
+        "workflow": [
+          "Phase 01: Choose a different single sport with visible form checkpoints; interview ten amateurs.",
+          "Phase 02: Ship upload, keypoint extraction, 3-5 checkpoint scores and one-line corrections.",
+          "Phase 03: Price $9.99/month and $59.99/year; one free full score.",
+          "Phase 04: Post before/after correction clips; add small ad spend only after organic proof and day-7 retention."
+        ],
+        "risk_and_pitfalls": "Form advice never replaces a human coach or medical care. Ad spend can consume most gross revenue; store commission of 15-30% is not in the headline figures. Training videos stay private and deletable.",
+        "tools": [
+          "Pose keypoint models",
+          "RevenueCat",
+          "App Store / Google Play",
+          "Short-video ads"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ml-20261213-004",
+    "title": "NotFair 式 AI 代管 Google Ads：自动排查浪费支出、经批准再改出价与关键词，按月订阅",
+    "title_en": "AI Agent That Manages Google Ads: Finds Wasted Spend, Fixes Bids and Keywords With Approval",
+    "slug": "notfair-ai-google-ads-manager",
+    "category": "AI应用与服务",
+    "tags": [
+      "Google Ads",
+      "AI Agent",
+      "B2B SaaS",
+      "广告优化",
+      "订阅制"
+    ],
+    "summary": "单人开发的 AI Agent 接入中小企业与代理商的 Google Ads 账户，自动找出出价过高、不转化关键词与无效展示位等浪费支出，提出修正并经客户批准后执行，带变更记录与回滚。对标 NotFair 经 TrustMRR/Stripe 支付验证 2026-12-07 同步 MRR 14,400 美元、120 个订阅、累计 65,400 美元以上（营收非利润），客单价约 120 美元/客户/月；2026-04 上线，首个完整月即 5,300 美元。复制者只宜切一个垂类广告主（如本地服务或独立站卖家），先做只读审计报告再开放经批准的写操作，务实目标月入 1,500~4,000 美元。",
+    "summary_en": "A solo-built AI agent connects to SMB and agency Google Ads accounts, finds wasted spend such as overpriced bids, non-converting keywords and irrelevant placements, and applies fixes only after customer approval, with change logs and rollback. The benchmark, NotFair, shows $14,400 MRR from 120 subscriptions and $65,400+ cumulative revenue, payment-verified via TrustMRR/Stripe synced 2026-12-07 (revenue, not profit), about $120 per customer per month; launched April 2026 with $5,300 in its first full month. A copycat should pick one advertiser niche, start with read-only audit reports, then add approval-gated write actions, targeting $1,500-$4,000/month.",
+    "score": 63,
+    "rating_tier": "C",
+    "prototype": "C",
+    "verdict": "C 级值得观察：收入经 TrustMRR/Stripe 支付验证、B2B 客单价约 120 美元/月明显高于消费级 AI 工具、买家为省广告预算付费的理由具体，官方 API 加批准与回滚让合规路径成立；但 Google Ads API 审核、账户写权限信任与 B2B 获客门槛都重，强依赖 Google 平台政策，且对标方已挂牌 150 万美元出售，复制者必须先用免费只读审计换信任、只切一个垂类，不可一上来做全自动代管。",
+    "score_breakdown": {
+      "feasibility": 5,
+      "velocity": 6,
+      "ceiling": 8,
+      "reliability": 6
+    },
+    "metrics": {
+      "difficulty_stars": 4,
+      "tech_barrier": "★★★★☆ (4/5)",
+      "cycle_time": "6~10 周出只读审计 MVP",
+      "initial_cost": "$100~$400",
+      "startup_cost": "$100~$400",
+      "est_monthly_profit": "$1,500 ~ $4,000 / 月（复制者稳态，单垂类口径；对标方月营收 14,400 美元为成熟流水、非利润，不作承诺）",
+      "revenue_model": "订阅制：免费版入门（7 天全功能后每月 300 次操作、2 个账户位）；Growth 约 79 美元/月年付（950 美元/年，月付 99 美元），5 个账户位、超额 10 美元/位/月"
+    },
+    "monetization_model": "订阅制：免费版入门（7 天全功能后每月 300 次操作、2 个账户位）；Growth 约 79 美元/月年付（950 美元/年，月付 99 美元），5 个账户位、超额 10 美元/位/月",
+    "core_thesis": {
+      "market_pain": "中小企业与小代理商每月在 Google Ads 上花几千到几万美元，却没人天天盯账户：出价被自动竞价推高、烧钱不转化的关键词长期挂着、预算漏进无关展示位与搜索词。请专职投手或代理商月费动辄上千美元，小广告主请不起；Google 自带优化建议又被怀疑站在平台卖量一边。买家要的不是又一个聊天机器人，而是有人把浪费找出来、算清每月漏多少钱，并安全地改掉。",
+      "opportunity_arbitrage": "切口是把 AI Agent 接在官方 Google Ads API 上做三件事：只读审计先算浪费账单（免费版让广告主亲眼看到漏损），修正动作一律生成待批准清单、客户点头才执行，每次变更留记录可回滚。用户自带 Claude/ChatGPT 等 AI 客户端调用，服务方不承担大模型额度成本，毛利结构轻；开源技能与连接器目录带来获客。复制者只切一个垂类（如牙科、暖通等本地服务或独立站卖家），用该垂类的浪费模式做审计模板，靠免费审计报告换付费订阅，客单价锚定省下预算的一小部分。"
+    },
+    "workflow_steps": [
+      {
+        "phase": "阶段 01",
+        "stage_tag": "逆向洞察",
+        "title": "锁定一个垂类广告主与浪费账单",
+        "detail": "只选一类广告主起步，如月广告预算 3,000~20,000 美元的本地服务商或独立站卖家。访谈 10 位：现在谁管账户、每月浪费在哪、愿为审计与代管付多少。收集其账户的脱敏导出数据，归纳该垂类最常见的三类浪费（不转化关键词、过高出价、无关搜索词）。没有明确浪费金额就不做。",
+        "deliverable": "单一垂类画像与三类浪费模式清单"
+      },
+      {
+        "phase": "阶段 02",
+        "stage_tag": "极速构建",
+        "title": "只读审计 MVP 与浪费报告",
+        "detail": "走官方 Google Ads API 与 OAuth 只读接入，先不碰写权限。审计引擎按规则打分：花费高零转化、转化成本超目标倍数、点击率异常低的关键词与展示位逐条列出，算出每月可省金额，生成一页浪费报告。规则引擎先行，AI 只负责把报告讲成人话与排序建议。",
+        "deliverable": "可接入真实账户并出浪费金额报告的只读 MVP"
+      },
+      {
+        "phase": "阶段 03",
+        "stage_tag": "商业闭环",
+        "title": "批准后执行、变更记录与回滚",
+        "detail": "申请 API 写权限后，修正动作只生成待批准清单（暂停关键词、加否定词、调出价上限），客户逐条或整批批准才执行；每次变更写审计日志并保存改前值，一键回滚。接 Stripe 订阅：免费版限操作次数与账户位，Growth 按账户位收费。绝不做无人确认的全自动改账户。",
+        "deliverable": "批准门禁、审计日志、回滚与订阅收费闭环"
+      },
+      {
+        "phase": "阶段 04",
+        "stage_tag": "渠道冷启",
+        "title": "免费审计获客与垂类口碑",
+        "detail": "把审计技能开源或上架 AI 连接器目录引流，落地页只承诺一件事：免费查出你账户每月浪费多少钱。为首批 10 个垂类客户免费做审计并陪跑一个月，记录省下金额与续费意愿，拿真实数字做案例。90 天拿不到 15 个付费客户就复盘垂类与定价。",
+        "deliverable": "首批付费客户与可核验的省钱案例数据"
+      }
+    ],
+    "pitfalls_to_avoid": "对标方月营收 14,400 美元是 TrustMRR/Stripe 支付验证的流水、不是利润，95% 毛利与 2,700+ 连接账户为创始人自述未验证；其 2026-10-20 已挂牌 150 万美元出售，增长持续性需观察。Google Ads API 有开发者令牌与权限审核，写操作一旦误改客户账户会直接造成广告损失，必须批准门禁加回滚、绝不无人值守全自动；不得绕过 Google 官方 API 爬账户或共享登录凭证。平台政策与自动竞价规则变化会影响审计口径，报告里要写清数据窗口与假设。B2B 销售周期长，免费用户多不等于付费转化，先验证审计到付费的转化率再扩功能。",
+    "tools": [
+      "Google Ads API",
+      "Python",
+      "FastAPI",
+      "Stripe",
+      "Supabase",
+      "MCP"
+    ],
+    "source_url": "https://opcreport.cn/opc-report-2026-12-09-0900/",
+    "created_at": "2026-12-13",
+    "en": {
+      "title": "AI Agent That Manages Google Ads: Finds Wasted Spend, Fixes Bids and Keywords With Approval",
+      "category": "AI Wrappers & B2B Solutions",
+      "tags": [
+        "Google Ads",
+        "AI Agent",
+        "B2B SaaS",
+        "Ad Optimization",
+        "Subscription"
+      ],
+      "summary": "A solo-built AI agent connects to SMB and agency Google Ads accounts, finds wasted spend such as overpriced bids, non-converting keywords and irrelevant placements, and applies fixes only after customer approval, with change logs and rollback. The benchmark, NotFair, shows $14,400 MRR from 120 subscriptions and $65,400+ cumulative revenue, payment-verified via TrustMRR/Stripe synced 2026-12-07 (revenue, not profit), about $120 per customer per month; launched April 2026 with $5,300 in its first full month. A copycat should pick one advertiser niche, start with read-only audit reports, then add approval-gated write actions, targeting $1,500-$4,000/month.",
+      "verdict": "C tier, worth watching: payment-verified revenue, B2B pricing around $120/month well above consumer AI tools, and a concrete reason to pay (saving ad budget), with official API access plus approval and rollback making the compliance path viable; but Google Ads API review, trust for write access, and B2B acquisition are heavy, platform policy dependence is real, and the benchmark is listed for sale at $1.5M, so a copycat must earn trust with free read-only audits in one niche first.",
+      "metrics": {
+        "difficulty_stars": 4,
+        "tech_barrier": "★★★★☆ (4/5)",
+        "cycle_time": "6-10 Weeks to Read-Only Audit MVP",
+        "initial_cost": "$100-$400",
+        "startup_cost": "$100-$400",
+        "est_monthly_profit": "$1,500 - $4,000 / mo (copycat steady state, single niche; benchmark revenue $14,400/mo is mature top line, not profit)",
+        "revenue_model": "Subscription: free tier to start (7 days full access, then 300 operations/mo, 2 account slots); Growth about $79/mo billed annually ($950/yr, $99 monthly), 5 account slots, extra slots $10/mo each",
+        "clean_model": "Subscription"
+      },
+      "monetization_model": "Subscription: free tier to start (7 days full access, then 300 operations/mo, 2 account slots); Growth about $79/mo billed annually ($950/yr, $99 monthly), 5 account slots, extra slots $10/mo each",
+      "deep_dive": {
+        "opportunity": "SMBs and small agencies spend thousands to tens of thousands of dollars a month on Google Ads with nobody watching the account daily: bids pushed up by automated bidding, keywords burning budget with zero conversions, spend leaking into irrelevant placements and search terms. A dedicated media buyer or agency costs over a thousand dollars a month, out of reach for small advertisers, and Google's own optimization tips are suspected of favoring the platform. The wedge is an AI agent on the official Google Ads API doing three things: a read-only audit that puts a dollar figure on the waste (the free tier lets advertisers see the leak), fix actions generated as an approval list that only executes after the customer agrees, and a change log with rollback for every edit. Users bring their own AI clients such as Claude or ChatGPT, so the service carries no model-usage cost; open-source skills and connector directories drive acquisition. A copycat should serve one advertiser niche, template its waste patterns, and price against a fraction of the budget saved.",
+        "workflow": [
+          "Phase 01: Pick one advertiser niche such as local services or DTC sellers spending $3,000-$20,000/mo; interview 10 advertisers about who manages the account, where waste hides, and willingness to pay; collect anonymized account exports and catalog the three most common waste patterns.",
+          "Phase 02: Build the read-only audit MVP on the official Google Ads API with OAuth read access only; score high-spend zero-conversion keywords, conversion costs far above target, and low-CTR placements, then produce a one-page waste report with monthly savings; rules first, AI only explains and ranks.",
+          "Phase 03: After API write-access approval, generate fix actions as an approval list (pause keywords, add negatives, cap bids) that executes only on customer approval, with audit logs, stored prior values and one-click rollback; add Stripe subscriptions priced by account slots; never auto-edit accounts unattended.",
+          "Phase 04: Open-source the audit skill or list in AI connector directories, promise one thing on the landing page (find how much your account wastes each month, free), run free audits for the first 10 niche customers, and publish verified savings cases; if 15 paying customers do not arrive in 90 days, revisit niche and pricing."
+        ],
+        "risk_and_pitfalls": "Benchmark revenue of $14,400/mo is payment-verified top line via TrustMRR/Stripe, not profit; the roughly 95% margin and 2,700+ connected accounts are founder-reported and unverified, and the business was listed for sale at $1.5M on 2026-10-20, so durability needs watching. The Google Ads API requires developer-token and access review, and a wrong write to a customer account causes direct ad losses, so approval gates and rollback are mandatory and unattended automation is off limits; never scrape accounts or share login credentials outside the official API. Platform policy and automated-bidding changes shift audit assumptions, so reports must state data windows and assumptions. B2B sales cycles are long and free users do not equal paying conversion; validate audit-to-paid conversion before expanding features.",
+        "tools": [
+          "Google Ads API",
+          "Python",
+          "FastAPI",
+          "Stripe",
+          "Supabase",
+          "MCP"
+        ]
+      }
+    }
+  },
+  {
     "id": "ml-20261216-112",
     "title": "Subscribr 式先预售再开发的 YouTube AI 脚本工具：阶梯价预售 50 个终身授权验证付费，再订阅收费",
     "title_en": "Pre-Sell-Then-Build AI Script Tool for YouTube Creators: 50 Tiered Lifetime Licenses Validate Demand Before Subscription Pricing",

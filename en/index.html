@@ -98,7 +98,7 @@
       "@id": "https://m.ucncn.cn/en/#itemlist",
       "name": "Featured Micro-Business & Solopreneur Blueprints",
       "description": "Objectively deconstructed business playbooks with audited unit economics and executable turnkey AI agent skills.",
-      "numberOfItems": 61,
+      "numberOfItems": 66,
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -1383,6 +1383,268 @@
   <!-- Application Logic -->
   <script>
     const EMBEDDED_PROJECTS = [
+  {
+    "id": "ml-20261213-004",
+    "slug": "notfair-ai-google-ads-manager",
+    "score": 63,
+    "rating_tier": "C",
+    "score_breakdown": {
+      "feasibility": 5,
+      "velocity": 6,
+      "ceiling": 8,
+      "reliability": 6
+    },
+    "source_url": "https://opcreport.cn/opc-report-2026-12-09-0900/",
+    "created_at": "2026-12-13",
+    "title": "AI Agent That Manages Google Ads: Finds Wasted Spend, Fixes Bids and Keywords With Approval",
+    "category": "AI Wrappers & B2B Solutions",
+    "tags": [
+      "Google Ads",
+      "AI Agent",
+      "B2B SaaS",
+      "Ad Optimization",
+      "Subscription"
+    ],
+    "summary": "A solo-built AI agent connects to SMB and agency Google Ads accounts, finds wasted spend such as overpriced bids, non-converting keywords and irrelevant placements, and applies fixes only after customer approval, with change logs and rollback. The benchmark, NotFair, shows $14,400 MRR from 120 subscriptions and $65,400+ cumulative revenue, payment-verified via TrustMRR/Stripe synced 2026-12-07 (revenue, not profit), about $120 per customer per month; launched April 2026 with $5,300 in its first full month. A copycat should pick one advertiser niche, start with read-only audit reports, then add approval-gated write actions, targeting $1,500-$4,000/month.",
+    "verdict": "C tier, worth watching: payment-verified revenue, B2B pricing around $120/month well above consumer AI tools, and a concrete reason to pay (saving ad budget), with official API access plus approval and rollback making the compliance path viable; but Google Ads API review, trust for write access, and B2B acquisition are heavy, platform policy dependence is real, and the benchmark is listed for sale at $1.5M, so a copycat must earn trust with free read-only audits in one niche first.",
+    "metrics": {
+      "difficulty_stars": 4,
+      "tech_barrier": "★★★★☆ (4/5)",
+      "cycle_time": "6-10 Weeks to Read-Only Audit MVP",
+      "initial_cost": "$100-$400",
+      "startup_cost": "$100-$400",
+      "est_monthly_profit": "$1,500 - $4,000 / mo (copycat steady state, single niche; benchmark revenue $14,400/mo is mature top line, not profit)",
+      "revenue_model": "Subscription: free tier to start (7 days full access, then 300 operations/mo, 2 account slots); Growth about $79/mo billed annually ($950/yr, $99 monthly), 5 account slots, extra slots $10/mo each",
+      "clean_model": "Subscription"
+    },
+    "monetization_model": "Subscription: free tier to start (7 days full access, then 300 operations/mo, 2 account slots); Growth about $79/mo billed annually ($950/yr, $99 monthly), 5 account slots, extra slots $10/mo each",
+    "deep_dive": {
+      "opportunity": "SMBs and small agencies spend thousands to tens of thousands of dollars a month on Google Ads with nobody watching the account daily: bids pushed up by automated bidding, keywords burning budget with zero conversions, spend leaking into irrelevant placements and search terms. A dedicated media buyer or agency costs over a thousand dollars a month, out of reach for small advertisers, and Google's own optimization tips are suspected of favoring the platform. The wedge is an AI agent on the official Google Ads API doing three things: a read-only audit that puts a dollar figure on the waste (the free tier lets advertisers see the leak), fix actions generated as an approval list that only executes after the customer agrees, and a change log with rollback for every edit. Users bring their own AI clients such as Claude or ChatGPT, so the service carries no model-usage cost; open-source skills and connector directories drive acquisition. A copycat should serve one advertiser niche, template its waste patterns, and price against a fraction of the budget saved.",
+      "workflow": [
+        "Phase 01: Pick one advertiser niche such as local services or DTC sellers spending $3,000-$20,000/mo; interview 10 advertisers about who manages the account, where waste hides, and willingness to pay; collect anonymized account exports and catalog the three most common waste patterns.",
+        "Phase 02: Build the read-only audit MVP on the official Google Ads API with OAuth read access only; score high-spend zero-conversion keywords, conversion costs far above target, and low-CTR placements, then produce a one-page waste report with monthly savings; rules first, AI only explains and ranks.",
+        "Phase 03: After API write-access approval, generate fix actions as an approval list (pause keywords, add negatives, cap bids) that executes only on customer approval, with audit logs, stored prior values and one-click rollback; add Stripe subscriptions priced by account slots; never auto-edit accounts unattended.",
+        "Phase 04: Open-source the audit skill or list in AI connector directories, promise one thing on the landing page (find how much your account wastes each month, free), run free audits for the first 10 niche customers, and publish verified savings cases; if 15 paying customers do not arrive in 90 days, revisit niche and pricing."
+      ],
+      "risk_and_pitfalls": "Benchmark revenue of $14,400/mo is payment-verified top line via TrustMRR/Stripe, not profit; the roughly 95% margin and 2,700+ connected accounts are founder-reported and unverified, and the business was listed for sale at $1.5M on 2026-10-20, so durability needs watching. The Google Ads API requires developer-token and access review, and a wrong write to a customer account causes direct ad losses, so approval gates and rollback are mandatory and unattended automation is off limits; never scrape accounts or share login credentials outside the official API. Platform policy and automated-bidding changes shift audit assumptions, so reports must state data windows and assumptions. B2B sales cycles are long and free users do not equal paying conversion; validate audit-to-paid conversion before expanding features.",
+      "tools": [
+        "Google Ads API",
+        "Python",
+        "FastAPI",
+        "Stripe",
+        "Supabase",
+        "MCP"
+      ]
+    }
+  },
+  {
+    "id": "ml-20261218-122",
+    "slug": "ai-boxing-coach-subscription-app",
+    "score": 60,
+    "rating_tier": "C",
+    "score_breakdown": {
+      "feasibility": 5,
+      "velocity": 5,
+      "ceiling": 8,
+      "reliability": 6
+    },
+    "source_url": "https://theaireceipts.com/blog/how-much-does-brawler-make/",
+    "created_at": "2026-12-18",
+    "title": "AI Boxing Coach Subscription App: Video Form Analysis",
+    "category": "Micro-SaaS & Automation",
+    "tags": [
+      "AI fitness coach",
+      "Single-sport niche",
+      "Subscription app",
+      "Video analysis",
+      "App-store acquisition"
+    ],
+    "summary": "Single-sport AI coach: video form analysis and personalised guidance at $9.99/month or $59.99/year. Benchmark verified via RevenueCat/TrustMRR: about $32,900 MRR and 6,500 subscriptions, gross before store commission. Pick a different sport; target $600-$2,500/month.",
+    "verdict": "Tier C: single-sport focus is a clear wedge with verified revenue and simple pricing; video analysis is technically hard, growth leans on paid ads, and retention is undisclosed.",
+    "metrics": {
+      "difficulty_stars": 4,
+      "tech_barrier": "★★★★☆ (4/5)",
+      "cycle_time": "6-10 weeks to single-platform MVP",
+      "initial_cost": "$300-$1,000",
+      "startup_cost": "$300-$1,000",
+      "est_monthly_profit": "$600-$2,500 / mo",
+      "revenue_model": "Subscription $9.99/mo or $59.99/yr",
+      "clean_model": "App subscription"
+    },
+    "monetization_model": "Subscription $9.99/mo or $59.99/yr",
+    "deep_dive": {
+      "opportunity": "Amateur fighters cannot afford a coach for every session and generic fitness apps do not understand boxing form. Deep single-sport checkpoints, scored from video, plus two simple price tiers make the offer easy to buy.",
+      "workflow": [
+        "Phase 01: Choose a different single sport with visible form checkpoints; interview ten amateurs.",
+        "Phase 02: Ship upload, keypoint extraction, 3-5 checkpoint scores and one-line corrections.",
+        "Phase 03: Price $9.99/month and $59.99/year; one free full score.",
+        "Phase 04: Post before/after correction clips; add small ad spend only after organic proof and day-7 retention."
+      ],
+      "risk_and_pitfalls": "Form advice never replaces a human coach or medical care. Ad spend can consume most gross revenue; store commission of 15-30% is not in the headline figures. Training videos stay private and deletable.",
+      "tools": [
+        "Pose keypoint models",
+        "RevenueCat",
+        "App Store / Google Play",
+        "Short-video ads"
+      ]
+    }
+  },
+  {
+    "id": "ml-20261218-115",
+    "slug": "ai-verifiable-micro-task-service",
+    "score": 65,
+    "rating_tier": "C",
+    "score_breakdown": {
+      "feasibility": 8,
+      "velocity": 8,
+      "ceiling": 4,
+      "reliability": 6
+    },
+    "source_url": "https://chris-z-su.github.io/2026/12/13/wechat/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/%E6%88%91%E9%9D%A0AI%E6%8E%A5%E5%8D%95%E4%B8%A4%E4%B8%AA%E6%9C%88%EF%BC%8C%E8%B5%9A%E4%BA%862640%E5%9D%97/",
+    "created_at": "2026-12-18",
+    "title": "Verifiable AI Micro-Task Service: Spreadsheet Merges and Batch File Jobs",
+    "category": "AI Wrappers & B2B Solutions",
+    "tags": [
+      "Micro-task service",
+      "Spreadsheet automation",
+      "Verifiable deliverables",
+      "Marketplace acquisition",
+      "Repeat clients"
+    ],
+    "summary": "Sell only verifiable micro-tasks: spreadsheet merges, batch renames and document replacements at CNY 200-500 per order, plus CNY 300/month repeat cleanup clients. Benchmark self-reports CNY 960 from 6 technical jobs in 12 hours (about CNY 80/hour), unverified. Realistic target CNY 1,500-4,000/month.",
+    "verdict": "Tier C: lowest barrier and fastest first cash; the asset is scope discipline, not AI. Low ceiling, falling prices, self-reported revenue.",
+    "metrics": {
+      "difficulty_stars": 2,
+      "tech_barrier": "★★☆☆☆ (2/5)",
+      "cycle_time": "First order in 3-7 days",
+      "initial_cost": "CNY 0-200",
+      "startup_cost": "CNY 0-200",
+      "est_monthly_profit": "CNY 1,500-4,000 / mo",
+      "revenue_model": "CNY 200-500 per order + CNY 300/mo repeat clients",
+      "clean_model": "Per-order service"
+    },
+    "monetization_model": "CNY 200-500 per order + CNY 300/mo repeat clients",
+    "deep_dive": {
+      "opportunity": "Small merchants sit on merge, rename and format jobs too small for a developer and too tedious to do themselves. AI compresses the draft; the operator sells a locked scope sheet, two revisions, 50% deposit and a watermarked preview, keeping only jobs whose result can be checked on the spot.",
+      "workflow": [
+        "Phase 01: List only verifiable job types with fixed input/output formats and 200-500 CNY price bands.",
+        "Phase 02: Turn each client brief into a scope sheet for confirmation; build reusable scripts and test on real sample rows.",
+        "Phase 03: Take 50% deposit, send watermarked preview, include two revisions, charge 30% from the third.",
+        "Phase 04: Acquire via marketplaces and referrals; convert repeat cleanup work into a fixed monthly slot."
+      ],
+      "risk_and_pitfalls": "Marketplace wording rules can delist risky titles; AI adoption keeps pushing prices down, so defend price with certainty, not discounts. Delete client files after delivery; refuse subjective copywriting jobs with endless revisions.",
+      "tools": [
+        "Python csv/json",
+        "AI coding assistant",
+        "Xianyu",
+        "Xiaohongshu"
+      ]
+    }
+  },
+  {
+    "id": "ml-20261218-116",
+    "slug": "gamified-life-exam-template-store",
+    "score": 60,
+    "rating_tier": "C",
+    "score_breakdown": {
+      "feasibility": 8,
+      "velocity": 6,
+      "ceiling": 5,
+      "reliability": 5
+    },
+    "source_url": "https://signalry.motionsite.pro/posts/shop-xiaohongshu-ban-he-thong-song-kieu-game-anh-shop-ghi-hon-1700-bo",
+    "created_at": "2026-12-18",
+    "title": "Gamified Life and Exam Template Store: Quests, XP and Levels",
+    "category": "Pure Digital Assets",
+    "tags": [
+      "Digital templates",
+      "Gamification",
+      "Xiaohongshu shop",
+      "Exam prep",
+      "One-time purchase"
+    ],
+    "summary": "Gamified management templates at CNY 14.9 (exam) and CNY 29.9 (life): quests, XP and levels with video tutorials, one-time purchase. Displayed sales 743-948 copies per edition are shop-reported, not verified revenue. Target CNY 1,500-5,000/month via new niche editions.",
+    "verdict": "Tier C: low build barrier and proven price band, with gamification as the wedge; sales are self-displayed, templates are easy to copy, and no subscription means constant new editions.",
+    "metrics": {
+      "difficulty_stars": 2,
+      "tech_barrier": "★★☆☆☆ (2/5)",
+      "cycle_time": "1-2 weeks to first edition",
+      "initial_cost": "CNY 0-300",
+      "startup_cost": "CNY 0-300",
+      "est_monthly_profit": "CNY 1,500-5,000 / mo",
+      "revenue_model": "One-time CNY 14.9-29.9 + new-edition repeat sales",
+      "clean_model": "Digital template"
+    },
+    "monetization_model": "One-time CNY 14.9-29.9 + new-edition repeat sales",
+    "deep_dive": {
+      "opportunity": "Planners fail because they give no instant feedback. Quests, XP, levels and titles replace willpower with game feedback, priced inside the proven CNY 9.9-49 digital-goods band, with each new niche becoming a new SKU.",
+      "workflow": [
+        "Phase 01: Pick one niche (exam, civil-service, fitness) and interview five users on why planners failed.",
+        "Phase 02: Build main quests, side quests, XP, levels and titles plus a five-minute tutorial video.",
+        "Phase 03: Price CNY 14.9 entry and CNY 29.9 full, watermark files, automate shop delivery.",
+        "Phase 04: Post before/after and level-up content; ship a new niche edition every 4-6 weeks."
+      ],
+      "risk_and_pitfalls": "Displayed sales are not revenue; never market price-times-volume. Templates get copied, so defend with new editions and support. Never promise exam outcomes.",
+      "tools": [
+        "Notion or Feishu tables",
+        "Xiaohongshu shop",
+        "Tutorial video",
+        "Python XP engine prototype"
+      ]
+    }
+  },
+  {
+    "id": "ml-20261218-120",
+    "slug": "revenue-attribution-analytics-for-founders",
+    "score": 65,
+    "rating_tier": "C",
+    "score_breakdown": {
+      "feasibility": 6,
+      "velocity": 6,
+      "ceiling": 8,
+      "reliability": 6
+    },
+    "source_url": "https://startupmeridian.com/startups/datafast",
+    "created_at": "2026-12-18",
+    "title": "Revenue Attribution Analytics for Founders",
+    "category": "Micro-SaaS & Automation",
+    "tags": [
+      "Web analytics",
+      "Revenue attribution",
+      "Indie founder tools",
+      "Subscription",
+      "API and MCP"
+    ],
+    "summary": "One script plus payment connections tie traffic sources to real revenue, from $9/month by event volume. Benchmark verified via TrustMRR/Stripe: $26,520 MRR, 1,224 subscriptions. Pick one niche audience; target $800-$3,000/month.",
+    "verdict": "Tier C: a concrete pain with Stripe-verified revenue and proven pricing ladder; crowded market and founder-audience dependence mean copycats need a niche wedge.",
+    "metrics": {
+      "difficulty_stars": 3,
+      "tech_barrier": "★★★☆☆ (3/5)",
+      "cycle_time": "4-8 weeks to MVP",
+      "initial_cost": "$100-$400",
+      "startup_cost": "$100-$400",
+      "est_monthly_profit": "$800-$3,000 / mo",
+      "revenue_model": "Event-volume subscription $9-$199/mo",
+      "clean_model": "Monthly SaaS"
+    },
+    "monetization_model": "Event-volume subscription $9-$199/mo",
+    "deep_dive": {
+      "opportunity": "Founders see pageviews but not which channel pays. A visitor-ID script plus checkout-metadata linking attributes each payment to its source, priced from $9 so small sites start cheap and upgrade as events grow.",
+      "workflow": [
+        "Phase 01: Pick one founder niche and document how they reconcile revenue today.",
+        "Phase 02: Build visitor script, source capture, Stripe metadata linking and a one-page revenue-by-source report.",
+        "Phase 03: Launch $9 per 10k events, yearly two months free, 14-day no-card trial.",
+        "Phase 04: Publish real attribution cases in the niche community and add affiliate commissions."
+      ],
+      "risk_and_pitfalls": "Cookie consent and a cookieless mode with stated accuracy loss; cross-device attribution gaps must be labelled. Use read-only restricted payment keys only. Do not clone head-on; take a niche wedge.",
+      "tools": [
+        "JavaScript tracking script",
+        "Stripe restricted keys",
+        "Lemon Squeezy / Polar",
+        "API and MCP"
+      ]
+    }
+  },
   {
     "id": "ml-20261216-114",
     "slug": "car-dealer-tracker-vehicle-profit-app",

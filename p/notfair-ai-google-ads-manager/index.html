@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="dark">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-NWJ2D2NRYK"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-NWJ2D2NRYK');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NotFair 式 AI 代管 Google Ads：自动排查浪费支出、经批准再改出价与关键词，按月订阅 - 商业模式尽调与落地SOP | 搞钱实验室 MoneyLab</title>
+  <meta name="description" content="搞钱实验室对【NotFair 式 AI 代管 Google Ads：自动排查浪费支出、经批准再改出价与关键词，按月订阅】的深度商业模式尽调。预期月利：$1,500 ~ $4,000 / 月（复制者稳态，单垂类口径；对标方月营收 14,400 美元为成熟流水、非利润，不作承诺）。包含真实商业逻辑、4步落地SOP、避坑防线与开箱即用 AI Prompt / SKILL.md。">
+  <meta name="keywords" content="Google Ads, AI Agent, B2B SaaS, 广告优化, 订阅制, MoneyLab, Solopreneur, Micro-SaaS">
+  <meta name="author" content="MoneyLab Research Team">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <link rel="canonical" href="https://m.ucncn.cn/p/notfair-ai-google-ads-manager/">
+  <link rel="alternate" hreflang="zh-CN" href="https://m.ucncn.cn/p/notfair-ai-google-ads-manager/">
+  <link rel="alternate" hreflang="en" href="https://m.ucncn.cn/en/p/notfair-ai-google-ads-manager/">
+  <link rel="alternate" hreflang="x-default" href="https://m.ucncn.cn/en/p/notfair-ai-google-ads-manager/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://m.ucncn.cn/p/notfair-ai-google-ads-manager/">
+  <meta property="og:site_name" content="MoneyLab">
+  <meta property="og:title" content="NotFair 式 AI 代管 Google Ads：自动排查浪费支出、经批准再改出价与关键词，按月订阅">
+  <meta property="og:description" content="单人开发的 AI Agent 接入中小企业与代理商的 Google Ads 账户，自动找出出价过高、不转化关键词与无效展示位等浪费支出，提出修正并经客户批准后执行，带变更记录与回滚。对标 NotFair 经 TrustMRR/Stripe 支付验证 2026-12-07 同步 MRR 14,400 美元、120 个订阅、累计 65,400 美元以上（营收非利润），客单价约 120 美元/客户/月；2026-04 上线，首个完整月即 5,300 美元。复制者只宜切一个垂类广告主（如本地服务或独立站卖家），先做只读审计报告再开放经批准的写操作，务实目标月入 1,500~4,000 美元。">
+  <meta property="og:image" content="https://m.ucncn.cn/moneylab_stripe_cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://m.ucncn.cn/p/notfair-ai-google-ads-manager/">
+  <meta name="twitter:title" content="NotFair 式 AI 代管 Google Ads：自动排查浪费支出、经批准再改出价与关键词，按月订阅">
+  <meta name="twitter:description" content="单人开发的 AI Agent 接入中小企业与代理商的 Google Ads 账户，自动找出出价过高、不转化关键词与无效展示位等浪费支出，提出修正并经客户批准后执行，带变更记录与回滚。对标 NotFair 经 TrustMRR/Stripe 支付验证 2026-12-07 同步 MRR 14,400 美元、120 个订阅、累计 65,400 美元以上（营收非利润），客单价约 120 美元/客户/月；2026-04 上线，首个完整月即 5,300 美元。复制者只宜切一个垂类广告主（如本地服务或独立站卖家），先做只读审计报告再开放经批准的写操作，务实目标月入 1,500~4,000 美元。">
+  <meta name="twitter:image" content="https://m.ucncn.cn/moneylab_stripe_cover.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="https://m.ucncn.cn/favicon.svg">
+
+  <!-- Tailwind CSS CDN with Custom Theme Tokens -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              black: '#060709',
+              surface: '#0f1218',
+              surfaceHover: '#161b24',
+              border: '#1c222e',
+              borderHighlight: '#2a3447',
+              textPrimary: '#f1f5f9',
+              textSecondary: '#94a3b8',
+              textMuted: '#64748b',
+              primary: '#10b981'
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "@id": "https://m.ucncn.cn/p/notfair-ai-google-ads-manager/#article",
+      "headline": "NotFair 式 AI 代管 Google Ads：自动排查浪费支出、经批准再改出价与关键词，按月订阅",
+      "description": "单人开发的 AI Agent 接入中小企业与代理商的 Google Ads 账户，自动找出出价过高、不转化关键词与无效展示位等浪费支出，提出修正并经客户批准后执行，带变更记录与回滚。对标 NotFair 经 TrustMRR/Stripe 支付验证 2026-12-07 同步 MRR 14,400 美元、120 个订阅、累计 65,400 美元以上（营收非利润），客单价约 120 美元/客户/月；2026-04 上线，首个完整月即 5,300 美元。复制者只宜切一个垂类广告主（如本地服务或独立站卖家），先做只读审计报告再开放经批准的写操作，务实目标月入 1,500~4,000 美元。",
+      "author": {
+        "@type": "Organization",
+        "name": "MoneyLab Research Team",
+        "url": "https://m.ucncn.cn/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "MoneyLab",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://m.ucncn.cn/favicon.svg"
+        }
+      },
+      "datePublished": "2026-12-13",
+      "dateModified": "2026-10-31",
+      "mainEntityOfPage": "https://m.ucncn.cn/p/notfair-ai-google-ads-manager/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://m.ucncn.cn/p/notfair-ai-google-ads-manager/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "搞钱实验室总库",
+          "item": "https://m.ucncn.cn/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "AI应用与服务",
+          "item": "https://m.ucncn.cn/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "NotFair 式 AI 代管 Google Ads：自动排查浪费支出、经批准再改出价与关键词，按月订阅",
+          "item": "https://m.ucncn.cn/p/notfair-ai-google-ads-manager/"
+        }
+      ]
+    },
+    {
+      "@type": "Product",
+      "@id": "https://m.ucncn.cn/p/notfair-ai-google-ads-manager/#product",
+      "name": "NotFair 式 AI 代管 Google Ads：自动排查浪费支出、经批准再改出价与关键词，按月订阅 (Turnkey Execution Skill & Blueprint)",
+      "description": "单人开发的 AI Agent 接入中小企业与代理商的 Google Ads 账户，自动找出出价过高、不转化关键词与无效展示位等浪费支出，提出修正并经客户批准后执行，带变更记录与回滚。对标 NotFair 经 TrustMRR/Stripe 支付验证 2026-12-07 同步 MRR 14,400 美元、120 个订阅、累计 65,400 美元以上（营收非利润），客单价约 120 美元/客户/月；2026-04 上线，首个完整月即 5,300 美元。复制者只宜切一个垂类广告主（如本地服务或独立站卖家），先做只读审计报告再开放经批准的写操作，务实目标月入 1,500~4,000 美元。",
+      "brand": {
+        "@type": "Brand",
+        "name": "MoneyLab"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "29.90",
+        "priceCurrency": "HKD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://m.ucncn.cn/p/notfair-ai-google-ads-manager/"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": 38,
+        "bestRating": "5",
+        "worstRating": "1"
+      }
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://m.ucncn.cn/p/notfair-ai-google-ads-manager/#howto",
+      "name": "如何落地变现【NotFair 式 AI 代管 Google Ads：自动排查浪费支出、经批准再改出价与关键词，按月订阅】的标准SOP路径",
+      "description": "单人开发的 AI Agent 接入中小企业与代理商的 Google Ads 账户，自动找出出价过高、不转化关键词与无效展示位等浪费支出，提出修正并经客户批准后执行，带变更记录与回滚。对标 NotFair 经 TrustMRR/Stripe 支付验证 2026-12-07 同步 MRR 14,400 美元、120 个订阅、累计 65,400 美元以上（营收非利润），客单价约 120 美元/客户/月；2026-04 上线，首个完整月即 5,300 美元。复制者只宜切一个垂类广告主（如本地服务或独立站卖家），先做只读审计报告再开放经批准的写操作，务实目标月入 1,500~4,000 美元。",
+      "totalTime": "P7D",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "阶段 01: 锁定一个垂类广告主与浪费账单",
+          "text": "只选一类广告主起步，如月广告预算 3,000~20,000 美元的本地服务商或独立站卖家。访谈 10 位：现在谁管账户、每月浪费在哪、愿为审计与代管付多少。收集其账户的脱敏导出数据，归纳该垂类最常见的三类浪费（不转化关键词、过高出价、无关搜索词）。没有明确浪费金额就不做。 [阶段交付: 单一垂类画像与三类浪费模式清单]"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "阶段 02: 只读审计 MVP 与浪费报告",
+          "text": "走官方 Google Ads API 与 OAuth 只读接入，先不碰写权限。审计引擎按规则打分：花费高零转化、转化成本超目标倍数、点击率异常低的关键词与展示位逐条列出，算出每月可省金额，生成一页浪费报告。规则引擎先行，AI 只负责把报告讲成人话与排序建议。 [阶段交付: 可接入真实账户并出浪费金额报告的只读 MVP]"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "阶段 03: 批准后执行、变更记录与回滚",
+          "text": "申请 API 写权限后，修正动作只生成待批准清单（暂停关键词、加否定词、调出价上限），客户逐条或整批批准才执行；每次变更写审计日志并保存改前值，一键回滚。接 Stripe 订阅：免费版限操作次数与账户位，Growth 按账户位收费。绝不做无人确认的全自动改账户。 [阶段交付: 批准门禁、审计日志、回滚与订阅收费闭环]"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "阶段 04: 免费审计获客与垂类口碑",
+          "text": "把审计技能开源或上架 AI 连接器目录引流，落地页只承诺一件事：免费查出你账户每月浪费多少钱。为首批 10 个垂类客户免费做审计并陪跑一个月，记录省下金额与续费意愿，拿真实数字做案例。90 天拿不到 15 个付费客户就复盘垂类与定价。 [阶段交付: 首批付费客户与可核验的省钱案例数据]"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <style>
+    body {
+      background-color: #060709;
+      background-image: 
+        linear-gradient(to right, rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+  </style>
+</head>
+<body class="bg-[#060709] text-brand-textPrimary font-sans antialiased min-h-screen flex flex-col selection:bg-emerald-500/20 selection:text-emerald-400">
+
+  <!-- Global Header -->
+  <header class="sticky top-0 z-40 w-full backdrop-blur-md bg-[#060709]/90 border-b border-brand-border">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      
+      <!-- Logo + Breadcrumbs -->
+      <nav aria-label="Breadcrumb" class="flex items-center space-x-3">
+        <a href="../../" class="flex items-center space-x-2.5 group cursor-pointer">
+          <div class="relative flex items-center justify-center shrink-0">
+            <img 
+              src="https://m.ucncn.cn/favicon.svg" 
+              alt="MoneyLab" 
+              class="w-8 h-8 rounded-lg shadow-md shadow-emerald-500/20 group-hover:scale-105 group-hover:shadow-emerald-500/35 transition-all duration-300"
+            />
+            <span class="absolute inset-0 rounded-lg bg-emerald-500/20 blur-sm -z-10 group-hover:bg-emerald-500/35 transition-all"></span>
+          </div>
+          <span class="font-extrabold tracking-tight text-white text-base font-mono group-hover:text-emerald-400 transition-colors">MoneyLab</span>
+        </a>
+        <span class="text-slate-600 hidden sm:inline">/</span>
+        <span class="text-xs font-mono text-slate-400 truncate max-w-[160px] sm:max-w-[240px] hidden sm:inline">AI应用与服务</span>
+      </nav>
+
+      <!-- Right Controls -->
+      <div class="flex items-center space-x-3">
+        <a 
+          href="../en/p/notfair-ai-google-ads-manager/" 
+          title="Switch to English Edition (EN)" 
+          class="px-2.5 py-1.5 rounded-lg bg-brand-surface hover:bg-brand-surfaceHover border border-brand-border text-xs font-mono font-bold text-brand-textSecondary hover:text-white transition-colors flex items-center space-x-1 shadow-2xs"
+        >
+          <span>🌐 EN</span>
+        </a>
+        <a 
+          href="../../" 
+          class="px-2.5 sm:px-3 py-1.5 rounded-lg bg-brand-surface hover:bg-brand-surfaceHover border border-brand-border text-xs font-mono text-slate-300 hover:text-white transition-colors"
+        >
+          <span class="hidden sm:inline">← 返回项目库</span>
+          <span class="sm:hidden">← 返回</span>
+        </a>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Main Article Content -->
+  <main class="flex-1 max-w-4xl mx-auto px-4 sm:px-6 py-10 w-full space-y-8">
+
+    <!-- Hero Card -->
+    <article class="rounded-2xl border border-brand-border bg-brand-surface/70 p-6 sm:p-8 space-y-5">
+      
+      <!-- Top Row Badges -->
+      <div class="flex flex-wrap items-center justify-between gap-3 text-xs font-mono">
+        <div class="flex items-center space-x-2">
+          <span class="px-2.5 py-1 rounded bg-slate-900 border border-brand-border text-emerald-400 font-semibold">
+            AI应用与服务
+          </span>
+          <span class="text-slate-500 font-mono">ID: ml-20261213-004</span>
+        </div>
+        <div class="px-3 py-1 rounded-md border text-xs font-bold font-mono tracking-wide bg-indigo-950/40 text-indigo-300 border-indigo-800/50">
+          Tier C · 63 / 100 pts
+        </div>
+      </div>
+
+      <!-- Title H1 -->
+      <h1 class="text-2xl sm:text-3xl lg:text-4xl font-black text-white tracking-tight leading-snug">
+        NotFair 式 AI 代管 Google Ads：自动排查浪费支出、经批准再改出价与关键词，按月订阅
+      </h1>
+
+      <!-- Executive Summary -->
+      <p class="text-sm sm:text-base text-slate-300 leading-relaxed font-sans">
+        单人开发的 AI Agent 接入中小企业与代理商的 Google Ads 账户，自动找出出价过高、不转化关键词与无效展示位等浪费支出，提出修正并经客户批准后执行，带变更记录与回滚。对标 NotFair 经 TrustMRR/Stripe 支付验证 2026-12-07 同步 MRR 14,400 美元、120 个订阅、累计 65,400 美元以上（营收非利润），客单价约 120 美元/客户/月；2026-04 上线，首个完整月即 5,300 美元。复制者只宜切一个垂类广告主（如本地服务或独立站卖家），先做只读审计报告再开放经批准的写操作，务实目标月入 1,500~4,000 美元。
+      </p>
+
+      <!-- 4 Quantitative Metrics -->
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-3 border-t border-brand-border/60">
+        <div class="p-3.5 rounded-xl bg-slate-950/60 border border-brand-border space-y-1">
+          <span class="text-[11px] font-mono text-slate-400">预估月流水</span>
+          <p class="text-sm sm:text-base font-mono font-bold text-emerald-400 tracking-tight">$1,500 ~ $4,000 / 月（复制者稳态，单垂类口径；对标方月营收 14,400 美元为成熟流水、非利润，不作承诺）</p>
+        </div>
+        <div class="p-3.5 rounded-xl bg-slate-950/60 border border-brand-border space-y-1">
+          <span class="text-[11px] font-mono text-slate-400">验证周期</span>
+          <p class="text-sm sm:text-base font-mono font-bold text-slate-200">6~10 周出只读审计 MVP</p>
+        </div>
+        <div class="p-3.5 rounded-xl bg-slate-950/60 border border-brand-border space-y-1">
+          <span class="text-[11px] font-mono text-slate-400">启动资金壁垒</span>
+          <p class="text-sm sm:text-base font-mono font-bold text-teal-400">$100~$400</p>
+        </div>
+        <div class="p-3.5 rounded-xl bg-slate-950/60 border border-brand-border space-y-1">
+          <span class="text-[11px] font-mono text-slate-400">上手复杂度</span>
+          <p class="text-sm sm:text-base font-mono font-bold text-amber-400">★★★★☆</p>
+        </div>
+      </div>
+
+    </article>
+
+    <!-- Institutional Verdict Callout -->
+    <section class="rounded-xl p-5 border border-emerald-500/30 bg-emerald-500/[0.04] space-y-2">
+      <div class="flex items-center space-x-2 text-emerald-400 font-mono text-xs font-bold uppercase tracking-wider">
+        <span>⚡</span>
+        <span>研究团队尽调核心结论</span>
+      </div>
+      <p class="text-sm text-slate-200 leading-relaxed font-sans font-medium">
+        C 级值得观察：收入经 TrustMRR/Stripe 支付验证、B2B 客单价约 120 美元/月明显高于消费级 AI 工具、买家为省广告预算付费的理由具体，官方 API 加批准与回滚让合规路径成立；但 Google Ads API 审核、账户写权限信任与 B2B 获客门槛都重，强依赖 Google 平台政策，且对标方已挂牌 150 万美元出售，复制者必须先用免费只读审计换信任、只切一个垂类，不可一上来做全自动代管。
+      </p>
+    </section>
+
+    <!-- Market Opportunity -->
+    <section class="rounded-2xl border border-brand-border bg-brand-surface/40 p-6 sm:p-7 space-y-3">
+      <h2 class="text-lg font-bold text-white flex items-center space-x-2 font-mono">
+        <span>🔍</span>
+        <span>市场痛点剖析与商机本质</span>
+      </h2>
+      <div class="space-y-3"><div class="p-4 rounded-xl bg-slate-900/60 border border-brand-border/80 text-xs sm:text-sm text-slate-300 leading-relaxed"><strong class="text-emerald-400 font-mono block mb-1">【真实市场痛点与供需断层】</strong>中小企业与小代理商每月在 Google Ads 上花几千到几万美元，却没人天天盯账户：出价被自动竞价推高、烧钱不转化的关键词长期挂着、预算漏进无关展示位与搜索词。请专职投手或代理商月费动辄上千美元，小广告主请不起；Google 自带优化建议又被怀疑站在平台卖量一边。买家要的不是又一个聊天机器人，而是有人把浪费找出来、算清每月漏多少钱，并安全地改掉。</div><div class="p-4 rounded-xl bg-slate-900/60 border border-brand-border/80 text-xs sm:text-sm text-slate-300 leading-relaxed"><strong class="text-teal-400 font-mono block mb-1">【破局机制与商业套利切口】</strong>切口是把 AI Agent 接在官方 Google Ads API 上做三件事：只读审计先算浪费账单（免费版让广告主亲眼看到漏损），修正动作一律生成待批准清单、客户点头才执行，每次变更留记录可回滚。用户自带 Claude/ChatGPT 等 AI 客户端调用，服务方不承担大模型额度成本，毛利结构轻；开源技能与连接器目录带来获客。复制者只切一个垂类（如牙科、暖通等本地服务或独立站卖家），用该垂类的浪费模式做审计模板，靠免费审计报告换付费订阅，客单价锚定省下预算的一小部分。</div></div>
+    </section>
+
+    <!-- 4-Step Execution Workflow (SOP) -->
+    <section class="rounded-2xl border border-brand-border bg-brand-surface/40 p-6 sm:p-7 space-y-4">
+      <h2 class="text-lg font-bold text-white flex items-center space-x-2 font-mono">
+        <span>🛠️</span>
+        <span>4 阶段落地实施 SOP</span>
+      </h2>
+      <div class="space-y-3">
+        
+        <div class="p-4 rounded-xl bg-slate-950/70 border border-brand-border/80 space-y-1.5">
+          <div class="flex items-center justify-between text-xs font-mono text-slate-400">
+            <span class="font-bold text-slate-200">阶段 01 · 锁定一个垂类广告主与浪费账单</span>
+            <span class="px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-400 text-[10px] font-mono border border-emerald-500/20">逆向洞察</span>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed font-sans">只选一类广告主起步，如月广告预算 3,000~20,000 美元的本地服务商或独立站卖家。访谈 10 位：现在谁管账户、每月浪费在哪、愿为审计与代管付多少。收集其账户的脱敏导出数据，归纳该垂类最常见的三类浪费（不转化关键词、过高出价、无关搜索词）。没有明确浪费金额就不做。</p>
+          <div class="mt-2 text-xs font-mono text-emerald-300 flex items-center space-x-1.5"><span class="text-slate-500">🏁 阶段交付物:</span><span>单一垂类画像与三类浪费模式清单</span></div>
+        </div>
+      
+        <div class="p-4 rounded-xl bg-slate-950/70 border border-brand-border/80 space-y-1.5">
+          <div class="flex items-center justify-between text-xs font-mono text-slate-400">
+            <span class="font-bold text-slate-200">阶段 02 · 只读审计 MVP 与浪费报告</span>
+            <span class="px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-400 text-[10px] font-mono border border-emerald-500/20">极速构建</span>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed font-sans">走官方 Google Ads API 与 OAuth 只读接入，先不碰写权限。审计引擎按规则打分：花费高零转化、转化成本超目标倍数、点击率异常低的关键词与展示位逐条列出，算出每月可省金额，生成一页浪费报告。规则引擎先行，AI 只负责把报告讲成人话与排序建议。</p>
+          <div class="mt-2 text-xs font-mono text-emerald-300 flex items-center space-x-1.5"><span class="text-slate-500">🏁 阶段交付物:</span><span>可接入真实账户并出浪费金额报告的只读 MVP</span></div>
+        </div>
+      
+        <div class="p-4 rounded-xl bg-slate-950/70 border border-brand-border/80 space-y-1.5">
+          <div class="flex items-center justify-between text-xs font-mono text-slate-400">
+            <span class="font-bold text-slate-200">阶段 03 · 批准后执行、变更记录与回滚</span>
+            <span class="px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-400 text-[10px] font-mono border border-emerald-500/20">商业闭环</span>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed font-sans">申请 API 写权限后，修正动作只生成待批准清单（暂停关键词、加否定词、调出价上限），客户逐条或整批批准才执行；每次变更写审计日志并保存改前值，一键回滚。接 Stripe 订阅：免费版限操作次数与账户位，Growth 按账户位收费。绝不做无人确认的全自动改账户。</p>
+          <div class="mt-2 text-xs font-mono text-emerald-300 flex items-center space-x-1.5"><span class="text-slate-500">🏁 阶段交付物:</span><span>批准门禁、审计日志、回滚与订阅收费闭环</span></div>
+        </div>
+      
+        <div class="p-4 rounded-xl bg-slate-950/70 border border-brand-border/80 space-y-1.5">
+          <div class="flex items-center justify-between text-xs font-mono text-slate-400">
+            <span class="font-bold text-slate-200">阶段 04 · 免费审计获客与垂类口碑</span>
+            <span class="px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-400 text-[10px] font-mono border border-emerald-500/20">渠道冷启</span>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed font-sans">把审计技能开源或上架 AI 连接器目录引流，落地页只承诺一件事：免费查出你账户每月浪费多少钱。为首批 10 个垂类客户免费做审计并陪跑一个月，记录省下金额与续费意愿，拿真实数字做案例。90 天拿不到 15 个付费客户就复盘垂类与定价。</p>
+          <div class="mt-2 text-xs font-mono text-emerald-300 flex items-center space-x-1.5"><span class="text-slate-500">🏁 阶段交付物:</span><span>首批付费客户与可核验的省钱案例数据</span></div>
+        </div>
+      
+      </div>
+    </section>
+
+    <!-- Pitfall Post-Mortem -->
+    <section class="rounded-2xl border border-rose-500/30 bg-rose-500/[0.03] p-6 sm:p-7 space-y-3">
+      <h2 class="text-lg font-bold text-rose-400 flex items-center space-x-2 font-mono">
+        <span>⚠️</span>
+        <span>避坑警戒与防范底线</span>
+      </h2>
+      <p class="text-sm text-rose-200/90 leading-relaxed font-sans">
+        对标方月营收 14,400 美元是 TrustMRR/Stripe 支付验证的流水、不是利润，95% 毛利与 2,700+ 连接账户为创始人自述未验证；其 2026-10-20 已挂牌 150 万美元出售，增长持续性需观察。Google Ads API 有开发者令牌与权限审核，写操作一旦误改客户账户会直接造成广告损失，必须批准门禁加回滚、绝不无人值守全自动；不得绕过 Google 官方 API 爬账户或共享登录凭证。平台政策与自动竞价规则变化会影响审计口径，报告里要写清数据窗口与假设。B2B 销售周期长，免费用户多不等于付费转化，先验证审计到付费的转化率再扩功能。
+      </p>
+    </section>
+
+    <!-- Weaponry & Tool Stack -->
+    <section class="rounded-2xl border border-brand-border bg-brand-surface/40 p-6 sm:p-7 space-y-3">
+      <h2 class="text-lg font-bold text-white flex items-center space-x-2 font-mono">
+        <span>🧰</span>
+        <span>推荐工程与武器库工具链</span>
+      </h2>
+      <div class="flex flex-wrap gap-2">
+        
+          <span class="px-3 py-1.5 rounded-lg bg-slate-950 border border-brand-border text-xs font-mono text-emerald-400 font-medium">
+            # Google Ads API
+          </span>
+        
+          <span class="px-3 py-1.5 rounded-lg bg-slate-950 border border-brand-border text-xs font-mono text-emerald-400 font-medium">
+            # Python
+          </span>
+        
+          <span class="px-3 py-1.5 rounded-lg bg-slate-950 border border-brand-border text-xs font-mono text-emerald-400 font-medium">
+            # FastAPI
+          </span>
+        
+          <span class="px-3 py-1.5 rounded-lg bg-slate-950 border border-brand-border text-xs font-mono text-emerald-400 font-medium">
+            # Stripe
+          </span>
+        
+          <span class="px-3 py-1.5 rounded-lg bg-slate-950 border border-brand-border text-xs font-mono text-emerald-400 font-medium">
+            # Supabase
+          </span>
+        
+          <span class="px-3 py-1.5 rounded-lg bg-slate-950 border border-brand-border text-xs font-mono text-emerald-400 font-medium">
+            # MCP
+          </span>
+        
+      </div>
+    </section>
+
+    <!-- High-Converting CTA Box -->
+    <section class="rounded-2xl border-2 border-emerald-500/40 bg-gradient-to-b from-emerald-500/10 via-brand-surface to-brand-surface p-6 sm:p-8 text-center space-y-4 shadow-xl shadow-emerald-500/10">
+      <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-400 text-xs font-mono font-bold">
+        <span>⚡</span>
+        <span>Stripe 官方安全收单 · 支付后秒级授权</span>
+      </div>
+      <h3 class="text-xl sm:text-2xl font-black text-white tracking-tight">
+        立即解锁该项目一手未脱敏源帖线索与开箱即用 AI 技能包
+      </h3>
+      <p class="text-xs sm:text-sm text-slate-300 max-w-xl mx-auto leading-relaxed">
+        包含创始人未经清洗的一手信源讨论贴、完整交付物架构图、实操 Prompt 库以及直接可导入 Cursor 和 Claude Code 的 SKILL.md 技能包。
+      </p>
+      
+      <div class="pt-2">
+        <a 
+          href="../../#notfair-ai-google-ads-manager" 
+          class="w-full sm:w-auto inline-flex items-center justify-center space-x-2 px-6 sm:px-8 py-3.5 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-400 hover:from-emerald-400 hover:to-teal-300 text-slate-950 font-black text-sm tracking-wide shadow-lg shadow-emerald-500/20 transition-all cursor-pointer group"
+        >
+          <span>⚡ 前往实验室主站解锁完整项目</span>
+          <span class="font-mono group-hover:translate-x-1 transition-transform">➔</span>
+        </a>
+      </div>
+
+      <!-- Overseas Pricing Benchmark -->
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-950/80 border border-brand-border text-[11px] font-mono text-slate-300">
+        <span class="text-amber-400 font-bold">💡 对标海外商业情报库</span>
+        <span class="text-slate-600">·</span>
+        <span class="text-slate-400">BizPeel / Exploding Topics 年费 $300~$1,000+</span>
+        <span class="text-slate-600">·</span>
+        <span class="text-emerald-400 font-bold">MoneyLab VIP 仅零头 HK$299 买断全年</span>
+      </div>
+
+      <div class="flex items-center justify-center space-x-4 text-xs font-mono text-slate-400 pt-1">
+        <span>单篇买断：HK$29.90 (约 ¥27.5)</span>
+        <span>·</span>
+        <span>年度 VIP：HK$299 全库畅享</span>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-brand-border bg-[#060709] py-8 text-xs font-mono text-slate-500 text-center">
+    <div class="max-w-5xl mx-auto px-4 space-y-2">
+      <p>MoneyLab © 2026. All Solopreneur Playbooks Verified & Deconstructed.</p>
+      <div class="space-x-3 text-slate-400">
+        <a href="../../" class="hover:text-emerald-400 transition-colors">项目库</a>
+        <span>·</span>
+        <a href="https://m.ucncn.cn/sitemap.xml" class="hover:text-emerald-400 transition-colors">Sitemap</a>
+        <span>·</span>
+        <a href="https://ucncn.cn" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-400 transition-colors">UCNCN Portal ↗</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

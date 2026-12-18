@@ -1,0 +1,121 @@
+[
+  {
+    "id": "ml-20261218-115",
+    "title": "AI 技术小活接单：只接可验收的 Excel 合并、批量改名与文档替换，按单 200~500 元",
+    "title_en": "Verifiable AI Micro-Task Service: Spreadsheet Merges and Batch File Jobs at CNY 200-500 per Order",
+    "slug": "ai-verifiable-micro-task-service",
+    "category": "AI应用与服务",
+    "tags": [
+      "技术接单",
+      "Excel自动化",
+      "可验收交付",
+      "闲鱼小红书获客",
+      "复购服务"
+    ],
+    "summary": "在闲鱼、小红书和朋友介绍接 Excel 多表合并、Word 批量替换、批量改名等结果可当场验收的技术小活，单价 200~500 元含 2 次修改，电商客户月付 300 元复购整理商品表。对标作者自述（未经第三方核验）：2026 年 9 月中至 11 月底 23 单进账 2,640 元、61 小时；其中技术小活 6 单 960 元、12 小时、时薪约 80 元，明显优于简历文案类时薪约 27 元。复制者务实目标月入 1,500~4,000 元，靠需求确认单把边界写死。",
+    "summary_en": "Sell only verifiable micro-tasks on Xianyu, Xiaohongshu and referrals: spreadsheet merges, batch renames and document replacements at CNY 200-500 per order including two revisions, with a CNY 300/month repeat client for product-table cleanup. The benchmark author self-reports (not third-party verified) CNY 2,640 from 23 orders in 61 hours from mid-September to late November 2026; the 6 technical jobs alone paid CNY 960 in 12 hours, about CNY 80/hour, far above resume rewriting at about CNY 27/hour. A realistic copycat target is CNY 1,500-4,000/month, with a written scope sheet locking every boundary.",
+    "score": 65,
+    "rating_tier": "C",
+    "prototype": "C",
+    "verdict": "C 级值得观察偏上：门槛最低、见效最快，核心资产不是 AI 而是把交付物写死、只卖可验收结果的筛选纪律；天花板低、单价被 AI 普及持续压低，收入为作者自述未经流水核验，适合当现金流练兵场而非终局生意。",
+    "score_breakdown": {
+      "feasibility": 8,
+      "velocity": 8,
+      "ceiling": 4,
+      "reliability": 6
+    },
+    "metrics": {
+      "difficulty_stars": 2,
+      "tech_barrier": "★★☆☆☆ (2/5)",
+      "cycle_time": "3~7 天接第一单",
+      "initial_cost": "¥0~¥200（AI 工具订阅）",
+      "startup_cost": "¥0~¥200",
+      "est_monthly_profit": "¥1,500 ~ ¥4,000 / 月（复制者稳态）",
+      "revenue_model": "按单 200~500 元 + 月度复购 300 元/客户"
+    },
+    "monetization_model": "按单 200~500 元 + 月度复购 300 元/客户",
+    "core_thesis": {
+      "market_pain": "中小商家和个人手里堆着多表合并、批量改名、格式替换这类活：自己做要耗几小时，请程序员又太贵太重。简历文案类需求主观无底洞，改到第七版仍不满意；技术活的结果跑通就是跑通，验收三句话说完。",
+      "opportunity_arbitrage": "用 AI 出脚本把 0 到 60 分的初稿压缩到分钟级，自己只做需求拆解、验收和边界管理。接单前先发需求确认单（交付格式、必须包含、明确排除、待问问题），含 2 次修改、50% 定金、带水印预览，把返工从 3 版压到 1.5 版以内；只留可验收品类，砍掉卖情绪的活。"
+    },
+    "workflow_steps": [
+      {
+        "phase": "阶段 01",
+        "stage_tag": "逆向洞察",
+        "title": "锁定可验收品类清单",
+        "detail": "只列结果能当场核对的活：Excel 多表合并去重、Word 批量替换、文件批量改名、商品表月度整理；每类写死输入格式、输出格式和不包含项。",
+        "deliverable": "品类清单与每类报价带（200~500 元）"
+      },
+      {
+        "phase": "阶段 02",
+        "stage_tag": "极速构建",
+        "title": "需求确认单与脚本库",
+        "detail": "用 AI 把客户原话整理成需求确认单让客户回对；为每类活沉淀可复用脚本，交付前用客户真实样本前几行试跑。",
+        "deliverable": "需求确认单模板 + 4 类可运行脚本"
+      },
+      {
+        "phase": "阶段 03",
+        "stage_tag": "商业闭环",
+        "title": "定金与验收规则",
+        "detail": "先付 50% 定金，交付前发带水印预览，含 2 次修改、第 3 次起加收 30%；月度复购客户固定日期固定格式。",
+        "deliverable": "收款与修改规则写进每单确认单"
+      },
+      {
+        "phase": "阶段 04",
+        "stage_tag": "渠道冷启",
+        "title": "闲鱼小红书与转介绍",
+        "detail": "闲鱼标题避开代写论文等踩线词，用文档整理类表述；小红书发真实交付前后对比；朋友介绍单价最高，交付后主动要转介绍。",
+        "deliverable": "首月 5~10 单与至少 1 个月度复购客户"
+      }
+    ],
+    "pitfalls_to_avoid": "平台规则：代写论文等词会下架，标题用格式整理类表述。单价下行：AI 普及让客户开场就压价，靠边界清晰和交付确定性守价，不拼低价。数据合规：客户文件只用于本单、交付后删除，不外传。不要接主观文案类无底洞需求。",
+    "tools": [
+      "Python 标准库 csv/json",
+      "AI 编程助手",
+      "闲鱼",
+      "小红书"
+    ],
+    "source_url": "https://chris-z-su.github.io/2026/12/13/wechat/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/%E6%88%91%E9%9D%A0AI%E6%8E%A5%E5%8D%95%E4%B8%A4%E4%B8%AA%E6%9C%88%EF%BC%8C%E8%B5%9A%E4%BA%862640%E5%9D%97/",
+    "created_at": "2026-12-18",
+    "en": {
+      "title": "Verifiable AI Micro-Task Service: Spreadsheet Merges and Batch File Jobs",
+      "category": "AI Wrappers & B2B Solutions",
+      "tags": [
+        "Micro-task service",
+        "Spreadsheet automation",
+        "Verifiable deliverables",
+        "Marketplace acquisition",
+        "Repeat clients"
+      ],
+      "summary": "Sell only verifiable micro-tasks: spreadsheet merges, batch renames and document replacements at CNY 200-500 per order, plus CNY 300/month repeat cleanup clients. Benchmark self-reports CNY 960 from 6 technical jobs in 12 hours (about CNY 80/hour), unverified. Realistic target CNY 1,500-4,000/month.",
+      "verdict": "Tier C: lowest barrier and fastest first cash; the asset is scope discipline, not AI. Low ceiling, falling prices, self-reported revenue.",
+      "metrics": {
+        "difficulty_stars": 2,
+        "tech_barrier": "★★☆☆☆ (2/5)",
+        "cycle_time": "First order in 3-7 days",
+        "initial_cost": "CNY 0-200",
+        "startup_cost": "CNY 0-200",
+        "est_monthly_profit": "CNY 1,500-4,000 / mo",
+        "revenue_model": "CNY 200-500 per order + CNY 300/mo repeat clients",
+        "clean_model": "Per-order service"
+      },
+      "monetization_model": "CNY 200-500 per order + CNY 300/mo repeat clients",
+      "deep_dive": {
+        "opportunity": "Small merchants sit on merge, rename and format jobs too small for a developer and too tedious to do themselves. AI compresses the draft; the operator sells a locked scope sheet, two revisions, 50% deposit and a watermarked preview, keeping only jobs whose result can be checked on the spot.",
+        "workflow": [
+          "Phase 01: List only verifiable job types with fixed input/output formats and 200-500 CNY price bands.",
+          "Phase 02: Turn each client brief into a scope sheet for confirmation; build reusable scripts and test on real sample rows.",
+          "Phase 03: Take 50% deposit, send watermarked preview, include two revisions, charge 30% from the third.",
+          "Phase 04: Acquire via marketplaces and referrals; convert repeat cleanup work into a fixed monthly slot."
+        ],
+        "risk_and_pitfalls": "Marketplace wording rules can delist risky titles; AI adoption keeps pushing prices down, so defend price with certainty, not discounts. Delete client files after delivery; refuse subjective copywriting jobs with endless revisions.",
+        "tools": [
+          "Python csv/json",
+          "AI coding assistant",
+          "Xianyu",
+          "Xiaohongshu"
+        ]
+      }
+    }
+  }
+]

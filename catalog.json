@@ -1,9 +1,14 @@
 {
   "name": "MoneyLab Verified Blueprints Catalog",
   "site_url": "https://m.ucncn.cn/",
-  "updated_at": "2026-12-16",
-  "total_count": 61,
+  "updated_at": "2026-12-18",
+  "total_count": 66,
   "existing_slugs": [
+    "revenue-attribution-analytics-for-founders",
+    "gamified-life-exam-template-store",
+    "ai-verifiable-micro-task-service",
+    "ai-boxing-coach-subscription-app",
+    "notfair-ai-google-ads-manager",
     "subscribr-presell-youtube-script-tool",
     "nordpolgruss-ai-santa-video",
     "car-dealer-tracker-vehicle-profit-app",
@@ -90,6 +95,106 @@
     "无代码模板资产"
   ],
   "projects": [
+    {
+      "id": "ml-20261218-120",
+      "slug": "revenue-attribution-analytics-for-founders",
+      "title": "收入归因分析工具：把流量来源接到 Stripe 等真实收款，9 美元/月起按事件量订阅",
+      "category": "出海/独立开发",
+      "tags": [
+        "网站分析",
+        "收入归因",
+        "独立开发者工具",
+        "订阅制",
+        "API与MCP"
+      ],
+      "score": 65,
+      "rating_tier": "C",
+      "summary": "面向创始人的收入归因网站分析：装一段脚本并连接 Stripe、Lemon Squeezy、Polar、Shopify，把每个流量来源、页面与渠道对应到真实收款，Starter 9 美元/月起按事件量阶梯定价，含 API 与 MCP。对标 DataFast 经 TrustMRR/Stripe 核验（2026-12-03 同步）：MRR 26,520 美元、活跃订阅 1,224 个、累计收入 355,007 美元（收入非利润，创始人关联方口径）。复制者须切一个垂类人群，务实目标月入 800~3,000 美元。",
+      "monetization_model": "按事件量订阅 9~199 美元/月 + 年付 2 个月免费",
+      "est_monthly_profit": "$800 ~ $3,000 / 月（复制者稳态，单垂类口径）",
+      "landing_url_zh": "https://m.ucncn.cn/p/revenue-attribution-analytics-for-founders/",
+      "landing_url_en": "https://m.ucncn.cn/en/p/revenue-attribution-analytics-for-founders/"
+    },
+    {
+      "id": "ml-20261218-116",
+      "slug": "gamified-life-exam-template-store",
+      "title": "游戏化管理模板店：备考版 14.9 元、人生版 29.9 元，把计划做成任务经验升级系统",
+      "category": "国内虚拟电商",
+      "tags": [
+        "数字模板",
+        "游戏化系统",
+        "小红书店铺",
+        "备考工具",
+        "一次买断"
+      ],
+      "score": 60,
+      "rating_tier": "C",
+      "summary": "小红书店铺卖游戏化管理模板：备考版 14.9 元、人生版 29.9 元，把备考与人生管理做成任务、经验、升级系统，附视频教程，单次买断无订阅。对标账号约 1,141 粉，店铺自显销量两时点不一致（备考版 743~762 套、人生版 945~948 套），价乘量不是已核收入、未扣退款。复制者靠新垂类版本与新模板复购，务实目标月入 1,500~5,000 元。",
+      "monetization_model": "单次买断 14.9~29.9 元 + 新版本复购",
+      "est_monthly_profit": "¥1,500 ~ ¥5,000 / 月（复制者稳态）",
+      "landing_url_zh": "https://m.ucncn.cn/p/gamified-life-exam-template-store/",
+      "landing_url_en": "https://m.ucncn.cn/en/p/gamified-life-exam-template-store/"
+    },
+    {
+      "id": "ml-20261218-115",
+      "slug": "ai-verifiable-micro-task-service",
+      "title": "AI 技术小活接单：只接可验收的 Excel 合并、批量改名与文档替换，按单 200~500 元",
+      "category": "AI应用与服务",
+      "tags": [
+        "技术接单",
+        "Excel自动化",
+        "可验收交付",
+        "闲鱼小红书获客",
+        "复购服务"
+      ],
+      "score": 65,
+      "rating_tier": "C",
+      "summary": "在闲鱼、小红书和朋友介绍接 Excel 多表合并、Word 批量替换、批量改名等结果可当场验收的技术小活，单价 200~500 元含 2 次修改，电商客户月付 300 元复购整理商品表。对标作者自述（未经第三方核验）：2026 年 9 月中至 11 月底 23 单进账 2,640 元、61 小时；其中技术小活 6 单 960 元、12 小时、时薪约 80 元，明显优于简历文案类时薪约 27 元。复制者务实目标月入 1,500~4,000 元，靠需求确认单把边界写死。",
+      "monetization_model": "按单 200~500 元 + 月度复购 300 元/客户",
+      "est_monthly_profit": "¥1,500 ~ ¥4,000 / 月（复制者稳态）",
+      "landing_url_zh": "https://m.ucncn.cn/p/ai-verifiable-micro-task-service/",
+      "landing_url_en": "https://m.ucncn.cn/en/p/ai-verifiable-micro-task-service/"
+    },
+    {
+      "id": "ml-20261218-122",
+      "slug": "ai-boxing-coach-subscription-app",
+      "title": "AI 拳击教练订阅 App：视频分析动作技术，9.99 美元/月或 59.99 美元/年",
+      "category": "出海/独立开发",
+      "tags": [
+        "AI健身教练",
+        "单项运动垂类",
+        "订阅App",
+        "视频分析",
+        "应用商店获客"
+      ],
+      "score": 60,
+      "rating_tier": "C",
+      "summary": "只做拳击一个项目的 AI 教练 App：上传或拍摄训练视频，分析动作技术并给个性化训练指导，9.99 美元/月或 59.99 美元/年（折扣年付 29.99 美元）。对标 Brawler 经 RevenueCat/TrustMRR 核验（2026-12-12，商店抽成前毛额）：MRR 约 32,900 美元、6,500 个活跃订阅、近 30 天收入 58,800 美元。复制者应换一个单项运动切入，务实目标月入 600~2,500 美元，并预留付费投放预算。",
+      "monetization_model": "订阅 9.99 美元/月或 59.99 美元/年",
+      "est_monthly_profit": "$600 ~ $2,500 / 月（复制者稳态，扣投放前）",
+      "landing_url_zh": "https://m.ucncn.cn/p/ai-boxing-coach-subscription-app/",
+      "landing_url_en": "https://m.ucncn.cn/en/p/ai-boxing-coach-subscription-app/"
+    },
+    {
+      "id": "ml-20261213-004",
+      "slug": "notfair-ai-google-ads-manager",
+      "title": "NotFair 式 AI 代管 Google Ads：自动排查浪费支出、经批准再改出价与关键词，按月订阅",
+      "category": "AI应用与服务",
+      "tags": [
+        "Google Ads",
+        "AI Agent",
+        "B2B SaaS",
+        "广告优化",
+        "订阅制"
+      ],
+      "score": 63,
+      "rating_tier": "C",
+      "summary": "单人开发的 AI Agent 接入中小企业与代理商的 Google Ads 账户，自动找出出价过高、不转化关键词与无效展示位等浪费支出，提出修正并经客户批准后执行，带变更记录与回滚。对标 NotFair 经 TrustMRR/Stripe 支付验证 2026-12-07 同步 MRR 14,400 美元、120 个订阅、累计 65,400 美元以上（营收非利润），客单价约 120 美元/客户/月；2026-04 上线，首个完整月即 5,300 美元。复制者只宜切一个垂类广告主（如本地服务或独立站卖家），先做只读审计报告再开放经批准的写操作，务实目标月入 1,500~4,000 美元。",
+      "monetization_model": "订阅制：免费版入门（7 天全功能后每月 300 次操作、2 个账户位）；Growth 约 79 美元/月年付（950 美元/年，月付 99 美元），5 个账户位、超额 10 美元/位/月",
+      "est_monthly_profit": "$1,500 ~ $4,000 / 月（复制者稳态，单垂类口径；对标方月营收 14,400 美元为成熟流水、非利润，不作承诺）",
+      "landing_url_zh": "https://m.ucncn.cn/p/notfair-ai-google-ads-manager/",
+      "landing_url_en": "https://m.ucncn.cn/en/p/notfair-ai-google-ads-manager/"
+    },
     {
       "id": "ml-20261216-112",
       "slug": "subscribr-presell-youtube-script-tool",
