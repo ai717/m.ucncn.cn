@@ -1,5 +1,57 @@
 [
   {
+    "id": "ml-20261220-127",
+    "slug": "verified-revenue-leaderboard-niche-marketplace",
+    "score": 65,
+    "rating_tier": "C",
+    "score_breakdown": {
+      "feasibility": 6,
+      "velocity": 6,
+      "ceiling": 7,
+      "reliability": 7
+    },
+    "source_url": "https://siliconbyway.com/marc-lou-micro-saas-empire-solo-founder/",
+    "created_at": "2026-12-20",
+    "title": "Niche Verified-Revenue Leaderboard",
+    "category": "Micro-SaaS & Automation",
+    "tags": [
+      "Verified revenue",
+      "Niche leaderboard",
+      "Indie founders",
+      "Micro-acquisitions",
+      "Ads and deal fees"
+    ],
+    "summary": "Founders in one niche connect a read-only payment key; revenue syncs and ranks publicly for free, while the operator earns from ad placements, $29/$199/$499 sale-listing packs and a 3% deal fee. Benchmark TrustMRR is Stripe read-only verified: $13,491 MRR, $36,419 last 30 days (revenue, not profit). Take a niche wedge; target $800-$3,000/month.",
+    "verdict": "Tier C: trustworthy numbers as the product, with ads, listing packs and deal fees proven; founder-audience dependence and an occupied general leaderboard mean copycats need a niche and a two-sided cold start plan.",
+    "metrics": {
+      "difficulty_stars": 3,
+      "tech_barrier": "★★★☆☆ (3/5)",
+      "cycle_time": "3-6 weeks to MVP",
+      "initial_cost": "$100-$300",
+      "startup_cost": "$100-$300",
+      "est_monthly_profit": "$800-$3,000 / mo",
+      "revenue_model": "Ad placements + $29/$199/$499 listing packs + 3% deal fee",
+      "clean_model": "Ads and marketplace fees"
+    },
+    "monetization_model": "Free listing; ad placements + $29/$199/$499 sale-listing packs + 3% deal fee via third-party escrow",
+    "deep_dive": {
+      "opportunity": "Revenue screenshots are easy to fake, so founders who want credibility or an exit have no trusted public numbers page. A read-only payment sync turns their real revenue into a public ranking; they get exposure and a backlink, the operator gets a self-updating verified database that advertisers and buyers pay to reach.",
+      "workflow": [
+        "Phase 01: Pick one niche (Shopify apps, Chrome extensions or Gumroad sellers) and interview 10 founders plus 5 buyers.",
+        "Phase 02: Build read-only sync for one payment provider: all-time, last-30-day, MRR and active subscriptions, plus public profile pages.",
+        "Phase 03: Sell ad placements and $29/$199/$499 listing packs first; add deal fees with third-party escrow only when real deals appear.",
+        "Phase 04: Personally recruit 20 revenue-earning founders with a shareable verified badge and publish weekly ranking changes."
+      ],
+      "risk_and_pitfalls": "Read-only restricted keys only, encrypted at rest, one-click disconnect; never ask for keys that can charge. Label revenue as gross flow, not profit, with sync timestamps; keep self-reported asking prices separate from verified figures. Use third-party escrow and never hold buyer funds. Do not clone the general leaderboard; take a niche.",
+      "tools": [
+        "Stripe restricted read-only keys",
+        "RevenueCat / Lemon Squeezy / Polar",
+        "Leaderboard and public profile pages",
+        "Third-party escrow"
+      ]
+    }
+  },
+  {
     "id": "ml-20261213-004",
     "slug": "notfair-ai-google-ads-manager",
     "score": 63,

@@ -1,9 +1,10 @@
 {
   "name": "MoneyLab Verified Blueprints Catalog",
   "site_url": "https://m.ucncn.cn/",
-  "updated_at": "2026-12-18",
-  "total_count": 66,
+  "updated_at": "2026-12-22",
+  "total_count": 67,
   "existing_slugs": [
+    "verified-revenue-leaderboard-niche-marketplace",
     "revenue-attribution-analytics-for-founders",
     "gamified-life-exam-template-store",
     "ai-verifiable-micro-task-service",
@@ -95,6 +96,26 @@
     "无代码模板资产"
   ],
   "projects": [
+    {
+      "id": "ml-20261220-127",
+      "slug": "verified-revenue-leaderboard-niche-marketplace",
+      "title": "垂类收入核验榜单：创始人接只读支付接口自动上榜，卖广告位、挂牌包与成交佣金",
+      "category": "出海/独立开发",
+      "tags": [
+        "收入核验",
+        "垂类榜单",
+        "独立开发者",
+        "微型并购",
+        "广告与佣金"
+      ],
+      "score": 65,
+      "rating_tier": "C",
+      "summary": "给一个垂类（如 Shopify 应用、Chrome 插件或 Gumroad 卖家）做收入核验榜单：创始人接只读支付接口，系统自动同步累计收入、近 30 天收入与 MRR 并公开上榜，上榜免费换数据与外链，靠广告位、出售挂牌包（29/199/499 美元）和 3% 成交佣金赚钱。对标 TrustMRR 经 Stripe 只读接口核验（2026-12-06 同步）：MRR 13,491 美元、近 30 天 36,419 美元、累计 443,457 美元（流水非利润）；其 MRR 主要来自广告位。复制者绝不能正面克隆通用榜，必须切一个垂类，务实目标月入 800~3,000 美元。",
+      "monetization_model": "广告位月租 + 出售挂牌包 29/199/499 美元 + 3% 成交佣金",
+      "est_monthly_profit": "$800 ~ $3,000 / 月（复制者稳态，单垂类口径）",
+      "landing_url_zh": "https://m.ucncn.cn/p/verified-revenue-leaderboard-niche-marketplace/",
+      "landing_url_en": "https://m.ucncn.cn/en/p/verified-revenue-leaderboard-niche-marketplace/"
+    },
     {
       "id": "ml-20261218-120",
       "slug": "revenue-attribution-analytics-for-founders",
