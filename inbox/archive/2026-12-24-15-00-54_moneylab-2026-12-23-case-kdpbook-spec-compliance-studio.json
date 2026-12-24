@@ -1,0 +1,121 @@
+[
+  {
+    "id": "ml-20261223-132",
+    "title": "KDP 印刷规格合规工作室：只切一个书种，把 trim/bleed/封面脊宽/校验做成订阅工具（对标 kdpbook）",
+    "title_en": "KDP Spec-Compliance Studio: One Book Type, Trim/Bleed/Spine Validation as a Subscription",
+    "slug": "kdpbook-spec-compliance-studio",
+    "category": "AI应用与服务",
+    "tags": [
+      "Amazon KDP",
+      "印刷规格校验",
+      "AI写书配图",
+      "封面全包尺寸",
+      "垂直AI封装"
+    ],
+    "summary": "围绕 Amazon KDP 印刷规格做写书、配图、排版、校验与导出（内页/全包封面/EPUB）的订阅工具，对标 kdpbook.io：$25/49/99 月、年付 10 个月价、免费 2000 credits 带水印。TrustMRR/Stripe 核验（2026-12-21）：MRR $15,623、540 个订阅、近 30 天 $22,529、86 天累计 $31,773（流水非利润），70% 利润率系创始人自填未核验；2026-09-26 上线，已挂牌 $1M 出售。复制者只切一个书种做规格合规工作室，务实月入 $600~$2,500。",
+    "summary_en": "A subscription studio built around Amazon KDP print specs: writing, illustration, layout, validation and export of interiors, full-wrap covers and EPUB. Benchmark kdpbook.io charges $25/$49/$99 per month (annual = 10 months), with 2,000 free watermarked credits. TrustMRR/Stripe verified 2026-12-21: $15,623 MRR, 540 subscriptions, $22,529 last 30 days, $31,773 over 86 days (revenue, not profit); the 70% margin is founder-stated and unverified. Launched 2026-09-26 and listed for sale at $1M. Copycats should serve one book type only, targeting $600-$2,500/month.",
+    "score": 60,
+    "rating_tier": "C",
+    "prototype": "C",
+    "verdict": "C 级值得观察：规格合规是 KDP 作者真金白银的痛点（被拒稿、封面错位），收入经 Stripe 核验且客单价撑得起订阅；但抗风险仅 4 分——Amazon AI 内容政策与封号、版权、广告与 API 成本、以及上线不到三个月即挂牌 $1M 出售的信号，都要求复制者只切一个书种、小步验证。",
+    "score_breakdown": {
+      "feasibility": 6,
+      "velocity": 7,
+      "ceiling": 7,
+      "reliability": 4
+    },
+    "metrics": {
+      "difficulty_stars": 3,
+      "tech_barrier": "★★★☆☆ (3/5)",
+      "cycle_time": "2~4 周出 MVP（先校验器，后生成）",
+      "initial_cost": "$100~$300（域名、服务器、AI API 额度）",
+      "startup_cost": "$100~$300",
+      "est_monthly_profit": "$600 ~ $2,500 / 月（复制者稳态，单书种口径）",
+      "revenue_model": "订阅 $25/49/99 月（年付 10 个月价）+ 免费 credits 带水印转化"
+    },
+    "monetization_model": "订阅 $25/49/99 月，年付按 10 个月价；免费 2000 credits 带水印做转化入口",
+    "core_thesis": {
+      "market_pain": "KDP 作者最怕的不是写不出，而是上传被拒：trim 尺寸选错、bleed 没留够、页数变了封面脊宽没重算、内页边距压进装订线。通用 AI 写书工具只管生成文字，不管印刷规格，作者最后还要在 KDP 预览器里反复返工。与库内已有项目的区别必须说清：colorcraft-kdp-publishing 是涂色书赛道，gettbook-ai-ebook-generator 是『想法变整本电子书』；本案切口不同——不拼生成量，拼 KDP 印刷规格合规（trim/bleed/封面脊宽/校验清单），卖的是『一次过审』的确定性。",
+      "opportunity_arbitrage": "规格规则是公开、确定、可编码的：trim 尺寸表、0.125 英寸 bleed、按页数与纸型算脊宽、全包封面尺寸、按页数分档的内边距。把这套规则做成校验器当免费钩子，再把写书/配图/排版/导出（内页、全包封面、EPUB）串成订阅工作流，边际成本主要是 AI API 与获客广告。复制者不要做全品类书，只切一个书种（如低内容日志本、儿童绘本、食谱或工作手册），模板与校验清单为该书种调到极致，务实月入 $600~$2,500；对标方 540 个订阅、MRR $15,623 说明付费意愿真实，但其挂牌出售也提示别把天花板想得太高。"
+    },
+    "workflow_steps": [
+      {
+        "phase": "阶段 01",
+        "stage_tag": "逆向洞察",
+        "title": "只选一个书种，摸清拒稿清单",
+        "detail": "选一个书种（如儿童绘本或低内容日志本），在 KDP 社区与作者群收集 20 个真实拒稿/返工案例，归类到 trim、bleed、脊宽、边距、字体嵌入五类，确认哪类最痛。",
+        "deliverable": "单书种定位与拒稿原因清单"
+      },
+      {
+        "phase": "阶段 02",
+        "stage_tag": "极速构建",
+        "title": "先上规格校验器，再接生成",
+        "detail": "先做免费的 KDP 规格校验器（trim/bleed/脊宽/全包封面/边距），这是确定性代码、零 API 成本；再接 AI 写书与配图、排版导出内页/全包封面/EPUB，导出前强制过校验清单。",
+        "deliverable": "可用的校验器 + 单书种生成导出 MVP"
+      },
+      {
+        "phase": "阶段 03",
+        "stage_tag": "商业闭环",
+        "title": "credits 免费档 + 三档订阅",
+        "detail": "免费给足量 credits 但带水印，让作者先跑通一本；付费 $25/49/99 分档（按 credits 与导出次数），年付 10 个月价。盯紧每本书的 API 成本，credits 定价必须覆盖生成与配图成本加支付手续费。",
+        "deliverable": "支付与 credits 计量闭环、单书成本表"
+      },
+      {
+        "phase": "阶段 04",
+        "stage_tag": "渠道冷启",
+        "title": "用校验工具做获客入口",
+        "detail": "把校验器做成免费 SEO 工具页（『KDP 封面尺寸计算器』『脊宽计算器』类长尾词），在 KDP 作者社区真诚答疑导流；先拿到 30 个付费作者再考虑扩第二个书种。",
+        "deliverable": "首批 30 个付费订阅与校验器自然流量"
+      }
+    ],
+    "pitfalls_to_avoid": "风险四条：①Amazon AI 内容政策与封号——必须要求用户按 KDP 规则披露 AI 生成内容，绝不教绕过披露、刷量或批量低质上架，账号风险要写进产品提示；②版权——配图与文本生成要做侵权提醒与来源留痕，不承诺『无版权风险』；③广告与 API 成本——KDP 作者获客广告不便宜，配图 API 按张计费，credits 定价算不清就会越卖越亏；④挂牌出售信号——对标方 2026-09-26 上线、不到三个月挂牌 $1M，70% 利润率系创始人自填未核验，收入数字是流水非利润，复制者别按 $15,623 MRR 线性外推。规格数值以 Amazon KDP 官方帮助页为准并定期复核，校验器只做辅助、不保证过审。",
+    "tools": [
+      "KDP 规格校验器（trim/bleed/脊宽）",
+      "AI 文本与配图 API",
+      "PDF/EPUB 导出管线",
+      "Stripe 订阅与 credits 计量"
+    ],
+    "source_url": "https://theaireceipts.com/blog/how-much-does-kdpbook-make/",
+    "created_at": "2026-12-23",
+    "en": {
+      "title": "KDP Spec-Compliance Studio",
+      "category": "AI Wrappers & B2B Solutions",
+      "tags": [
+        "Amazon KDP",
+        "Print spec validation",
+        "AI book illustration",
+        "Full-wrap cover sizing",
+        "Vertical AI wrapper"
+      ],
+      "summary": "A subscription studio around Amazon KDP print specs: writing, illustration, layout, validation and export of interiors, full-wrap covers and EPUB. Benchmark kdpbook.io: $25/$49/$99 per month, annual at 10 months, 2,000 free watermarked credits. Stripe-verified via TrustMRR on 2026-12-21: $15,623 MRR, 540 subscriptions, $22,529 last 30 days, $31,773 over 86 days (revenue, not profit); 70% margin is founder-stated, unverified. Launched 2026-09-26, listed for sale at $1M. Serve one book type; target $600-$2,500/month.",
+      "verdict": "Tier C: spec compliance is a paid pain for KDP authors and revenue is Stripe-verified, but reliability scores only 4 - Amazon AI-content policy and account risk, copyright, ad and API costs, and a $1M sale listing under three months after launch all argue for a single-book-type wedge.",
+      "metrics": {
+        "difficulty_stars": 3,
+        "tech_barrier": "★★★☆☆ (3/5)",
+        "cycle_time": "2-4 weeks to MVP (validator first)",
+        "initial_cost": "$100-$300",
+        "startup_cost": "$100-$300",
+        "est_monthly_profit": "$600-$2,500 / mo",
+        "revenue_model": "Subscription $25/$49/$99/mo, annual = 10 months, free watermarked credits",
+        "clean_model": "Subscription with credits"
+      },
+      "monetization_model": "Subscription $25/$49/$99 per month, annual priced at 10 months; 2,000 free watermarked credits as the conversion entry",
+      "deep_dive": {
+        "opportunity": "KDP authors fear rejection more than writing: wrong trim size, missing bleed, spine width not recalculated after page-count changes, margins inside the gutter. Generic AI book generators ignore print specs. This wedge is different from coloring-book tools and idea-to-ebook generators already in the catalog: it sells spec compliance (trim, bleed, spine width, validation checklist) and first-pass approval. The rules are public and encodable, so a free validator becomes the acquisition hook and generation/export becomes the subscription. Copycats should serve exactly one book type.",
+        "workflow": [
+          "Phase 01: Pick one book type and collect 20 real KDP rejection/rework cases, grouped by trim, bleed, spine, margins and font embedding.",
+          "Phase 02: Ship the free KDP spec validator first (deterministic, zero API cost), then AI writing/illustration and interior, full-wrap cover and EPUB export gated by the checklist.",
+          "Phase 03: Free watermarked credits plus $25/$49/$99 tiers; price credits to cover text/image API cost and payment fees per book.",
+          "Phase 04: Use the validator as an SEO tool page (cover size and spine calculators) and answer questions in KDP author communities; reach 30 paying authors before adding a second book type."
+        ],
+        "risk_and_pitfalls": "Amazon AI-content policy and account bans: require disclosure per KDP rules, never teach evasion or mass low-quality uploads. Copyright: warn on generated text/images and keep provenance, never promise zero risk. Ad and API costs can erase margin if credits are mispriced. The benchmark listed for sale at $1M under three months after its 2026-09-26 launch, its 70% margin is founder-stated and unverified, and figures are revenue, not profit. Always re-check spec values against official KDP help pages; the validator assists but cannot guarantee approval.",
+        "tools": [
+          "KDP spec validator (trim/bleed/spine)",
+          "AI text and image APIs",
+          "PDF/EPUB export pipeline",
+          "Stripe subscriptions and credits metering"
+        ]
+      }
+    }
+  }
+]

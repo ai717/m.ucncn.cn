@@ -1,5 +1,255 @@
 [
   {
+    "id": "ml-20261223-132",
+    "slug": "kdpbook-spec-compliance-studio",
+    "score": 60,
+    "rating_tier": "C",
+    "score_breakdown": {
+      "feasibility": 6,
+      "velocity": 7,
+      "ceiling": 7,
+      "reliability": 4
+    },
+    "source_url": "https://theaireceipts.com/blog/how-much-does-kdpbook-make/",
+    "created_at": "2026-12-23",
+    "title": "KDP Spec-Compliance Studio",
+    "category": "AI Wrappers & B2B Solutions",
+    "tags": [
+      "Amazon KDP",
+      "Print spec validation",
+      "AI book illustration",
+      "Full-wrap cover sizing",
+      "Vertical AI wrapper"
+    ],
+    "summary": "A subscription studio around Amazon KDP print specs: writing, illustration, layout, validation and export of interiors, full-wrap covers and EPUB. Benchmark kdpbook.io: $25/$49/$99 per month, annual at 10 months, 2,000 free watermarked credits. Stripe-verified via TrustMRR on 2026-12-21: $15,623 MRR, 540 subscriptions, $22,529 last 30 days, $31,773 over 86 days (revenue, not profit); 70% margin is founder-stated, unverified. Launched 2026-09-26, listed for sale at $1M. Serve one book type; target $600-$2,500/month.",
+    "verdict": "Tier C: spec compliance is a paid pain for KDP authors and revenue is Stripe-verified, but reliability scores only 4 - Amazon AI-content policy and account risk, copyright, ad and API costs, and a $1M sale listing under three months after launch all argue for a single-book-type wedge.",
+    "metrics": {
+      "difficulty_stars": 3,
+      "tech_barrier": "★★★☆☆ (3/5)",
+      "cycle_time": "2-4 weeks to MVP (validator first)",
+      "initial_cost": "$100-$300",
+      "startup_cost": "$100-$300",
+      "est_monthly_profit": "$600-$2,500 / mo",
+      "revenue_model": "Subscription $25/$49/$99/mo, annual = 10 months, free watermarked credits",
+      "clean_model": "Subscription with credits"
+    },
+    "monetization_model": "Subscription $25/$49/$99 per month, annual priced at 10 months; 2,000 free watermarked credits as the conversion entry",
+    "deep_dive": {
+      "opportunity": "KDP authors fear rejection more than writing: wrong trim size, missing bleed, spine width not recalculated after page-count changes, margins inside the gutter. Generic AI book generators ignore print specs. This wedge is different from coloring-book tools and idea-to-ebook generators already in the catalog: it sells spec compliance (trim, bleed, spine width, validation checklist) and first-pass approval. The rules are public and encodable, so a free validator becomes the acquisition hook and generation/export becomes the subscription. Copycats should serve exactly one book type.",
+      "workflow": [
+        "Phase 01: Pick one book type and collect 20 real KDP rejection/rework cases, grouped by trim, bleed, spine, margins and font embedding.",
+        "Phase 02: Ship the free KDP spec validator first (deterministic, zero API cost), then AI writing/illustration and interior, full-wrap cover and EPUB export gated by the checklist.",
+        "Phase 03: Free watermarked credits plus $25/$49/$99 tiers; price credits to cover text/image API cost and payment fees per book.",
+        "Phase 04: Use the validator as an SEO tool page (cover size and spine calculators) and answer questions in KDP author communities; reach 30 paying authors before adding a second book type."
+      ],
+      "risk_and_pitfalls": "Amazon AI-content policy and account bans: require disclosure per KDP rules, never teach evasion or mass low-quality uploads. Copyright: warn on generated text/images and keep provenance, never promise zero risk. Ad and API costs can erase margin if credits are mispriced. The benchmark listed for sale at $1M under three months after its 2026-09-26 launch, its 70% margin is founder-stated and unverified, and figures are revenue, not profit. Always re-check spec values against official KDP help pages; the validator assists but cannot guarantee approval.",
+      "tools": [
+        "KDP spec validator (trim/bleed/spine)",
+        "AI text and image APIs",
+        "PDF/EPUB export pipeline",
+        "Stripe subscriptions and credits metering"
+      ]
+    }
+  },
+  {
+    "id": "ml-20261223-139",
+    "slug": "per-send-newsletter-platform",
+    "score": 60,
+    "rating_tier": "C",
+    "score_breakdown": {
+      "feasibility": 6,
+      "velocity": 5,
+      "ceiling": 7,
+      "reliability": 6
+    },
+    "source_url": "https://webhunter.io/en/stories/mailcheap",
+    "created_at": "2026-12-23",
+    "title": "Per-Send Newsletter Platform for Dormant Lists",
+    "category": "Micro-SaaS & Automation",
+    "tags": [
+      "Newsletter",
+      "Per-send pricing",
+      "Amazon SES",
+      "Creator tools",
+      "Migration-led growth"
+    ],
+    "summary": "Charge by emails sent, not subscribers stored: from $19/month including 20,000 emails, tiers $19/$39/$79/$149/$349/$799, annual billing with 2 months free, plus an open-source self-hosted version on Amazon SES at about $0.10 per 1,000 emails. Benchmark MailCheap is TrustMRR/Stripe verified (2026-12-12): $4,726 MRR, 144 subscriptions, $8,268 all-time (revenue, not profit). Serve dormant-list, low-frequency creators or one vertical, and win with free migration; target $500-$2,500/month.",
+    "verdict": "Tier C: per-send pricing attacks a real billing pain and revenue is verified, but the founder's roughly 430k X followers make the cold start non-replicable; deliverability and incumbent competition mean copycats need a vertical wedge plus migration service.",
+    "metrics": {
+      "difficulty_stars": 3,
+      "tech_barrier": "★★★☆☆ (3/5)",
+      "cycle_time": "4-8 weeks to a chargeable MVP",
+      "initial_cost": "$100-$400",
+      "startup_cost": "$100-$400",
+      "est_monthly_profit": "$500-$2,500 / mo",
+      "revenue_model": "Per-send tiers $19/$39/$79/$149/$349/$799 per month, annual billing 2 months free",
+      "clean_model": "Per-send SaaS subscription"
+    },
+    "monetization_model": "Per-send subscription from $19/month including 20,000 emails; tiers $19/$39/$79/$149/$349/$799; annual billing with 2 months free; open-source self-hosted option on Amazon SES at about $0.10 per 1,000 emails",
+    "deep_dive": {
+      "opportunity": "Mainstream newsletter platforms bill by subscriber count, so creators with large dormant lists pay every month for people they never email. Charging by actual sends on Amazon SES (about $0.10 per 1,000 emails) leaves wide margin at $19 for 20,000 emails. Copycats should not build a general platform: serve dormant-list, low-frequency creators or one vertical, and remove switching fear with free migration of lists, custom domains and archives. The existing plainmail entry is an email service, not a newsletter platform, so the wedge differs.",
+      "workflow": [
+        "Phase 01: Pick dormant-list, low-frequency creators or one vertical; interview 10 and collect subscriber counts, monthly sends and current bills to quantify savings.",
+        "Phase 02: Build the MVP on Amazon SES: custom-domain SPF/DKIM/DMARC, unsubscribe and complaint handling, minimal editor, scheduling and open/click analytics, with quota and complaint-rate monitoring from day one.",
+        "Phase 03: Price per send from $19/month including 20,000 emails with annual billing 2 months free; package free migration (list import, domain setup, archive move, first-send support) as the offer.",
+        "Phase 04: Find creators publicly complaining about subscriber-based bills and offer individual free migration with a first-month bill comparison; turn each move into a public savings case."
+      ],
+      "risk_and_pitfalls": "Deliverability is existential: spam complaints, bounces and SES quota or complaint-rate breaches trigger throttling or suspension, so require double opt-in, automate unsubscribe/complaint handling, warm dormant lists in batches, and never send to purchased lists. Incumbent newsletter platforms win on features and brand; a general clone dies, so take the dormant-list or single-vertical wedge. Founder Marc Lou has roughly 430k X followers with self-reported build cost around $4,000 and running cost around $100/month; that cold start is not replicable, and MRR/all-time figures are revenue, not profit.",
+      "tools": [
+        "Amazon SES",
+        "Custom-domain SPF/DKIM/DMARC",
+        "Editor and scheduling",
+        "Open/click analytics",
+        "List migration tooling"
+      ]
+    }
+  },
+  {
+    "id": "ml-20261223-138",
+    "slug": "studizy-course-to-quiz-app",
+    "score": 63,
+    "rating_tier": "C",
+    "score_breakdown": {
+      "feasibility": 7,
+      "velocity": 7,
+      "ceiling": 6,
+      "reliability": 5
+    },
+    "source_url": "https://theaireceipts.com/case-studies/studizy/",
+    "created_at": "2026-12-23",
+    "title": "Studizy Course-to-Quiz Study App: Your Slides into Quizzes and Audio",
+    "category": "Micro-SaaS & Automation",
+    "tags": [
+      "AI study tool",
+      "Course-to-quiz",
+      "Active recall",
+      "Student subscription app",
+      "TikTok acquisition"
+    ],
+    "summary": "Turns a student's own PDF slides, notes and photos into study pages, quizzes and audio at $9.99/month or $34.99/year, metered by credits. Verified via TrustMRR/RevenueCat (2026-12-17, gross before store commission, not profit): about $11,200 MRR, about 2,100 subscriptions, about $18,200 in 30 days, about $197,000 lifetime. Pick one level, subject or language; target $500-$2,000/month in peak season.",
+    "verdict": "Tier C: bring-your-own-courseware active recall is a real paid need with verified revenue and a solo-buildable scope, but school-year seasonality, student churn, crowded competition and TikTok dependence are material. Niche down by level, subject or language.",
+    "metrics": {
+      "difficulty_stars": 3,
+      "tech_barrier": "★★★☆☆ (3/5)",
+      "cycle_time": "3-6 weeks to single-platform MVP",
+      "initial_cost": "$200-$600",
+      "startup_cost": "$200-$600",
+      "est_monthly_profit": "$500-$2,000 / mo (peak season; off-season much lower)",
+      "revenue_model": "Subscription $9.99/mo or $34.99/yr, credit-metered",
+      "clean_model": "App subscription"
+    },
+    "monetization_model": "Subscription $9.99/mo or $34.99/yr, credit-metered",
+    "deep_dive": {
+      "opportunity": "Before exams students do not need another reread; they need their own slides turned into self-tests, and hand-making flashcards takes hours. Unlike a single-exam question bank, this sells conversion of the student's own courseware into active recall. Credits pass model cost through as a visible allowance, and a copycat wins by going deep on one level, subject or language instead of building a generic tool.",
+      "workflow": [
+        "Phase 01: Pick one level, subject or language with stable slide formats and dense exams; interview ten students and collect real courseware samples.",
+        "Phase 02: Ship upload, text chunking, definition extraction into cloze and multiple-choice questions, and spaced-review scheduling; cite source pages on every question.",
+        "Phase 03: Price $9.99/month and $34.99/year with credits per generated page or question; free tier covers one short deck only.",
+        "Phase 04: Post pre-exam conversion demos on TikTok; concentrate spend at term start and exam season, cut costs off-season."
+      ],
+      "risk_and_pitfalls": "Seasonality is severe (benchmark: $4,677 in August 2026 versus $20,086 in November); budget on off-season cash flow. Students churn after exams, competition is crowded, and single-channel TikTok acquisition can break. AI questions can be wrong: cite sources, allow one-tap correction, never promise exam outcomes. Headline revenue is gross before 15-30% store commission and model costs, not profit. The benchmark is listed for sale; verify churn and seasonality before any acquisition.",
+      "tools": [
+        "PDF/OCR extraction",
+        "LLM question generation",
+        "RevenueCat",
+        "TikTok short video",
+        "Spaced-review scheduling"
+      ]
+    }
+  },
+  {
+    "id": "ml-20261223-136",
+    "slug": "whatsapp-voice-capture-vertical",
+    "score": 60,
+    "rating_tier": "C",
+    "score_breakdown": {
+      "feasibility": 6,
+      "velocity": 6,
+      "ceiling": 7,
+      "reliability": 5
+    },
+    "source_url": "https://theaireceipts.com/case-studies/notis-ai/",
+    "created_at": "2026-12-23",
+    "title": "WhatsApp Voice-to-Structured-Records for One Profession",
+    "category": "AI Wrappers & B2B Solutions",
+    "tags": [
+      "WhatsApp voice notes",
+      "vertical profession",
+      "voice to records",
+      "task extraction"
+    ],
+    "summary": "A vertical tool that turns WhatsApp voice notes into structured client records and follow-up tasks for one profession, sold as a monthly subscription.",
+    "verdict": "C-tier watch: notis.ai proves paid demand for voice capture with Stripe-verified revenue, but the general assistant lane is crowded and platform-dependent, so copiers must cut into a single profession.",
+    "metrics": {
+      "difficulty_stars": 3,
+      "tech_barrier": "★★★☆☆ (3/5)",
+      "cycle_time": "2-4 weeks",
+      "initial_cost": "$50-$300",
+      "startup_cost": "$50-$300",
+      "est_monthly_profit": "$600 - $2,500 / mo",
+      "revenue_model": "Vertical monthly subscription (benchmark: $13/$39/$99 per month billed annually, $20/$59/$149 monthly)",
+      "clean_model": "Monthly SaaS"
+    },
+    "monetization_model": "Single-profession monthly subscription plus metered usage (benchmark: equal usage included, overage billed at 2x provider cost)",
+    "core_thesis": {
+      "market_pain": "Real estate agents, lawyers, and repair contractors spend the day on the road leaving WhatsApp voice notes: client needs, quotes, viewing times, and job addresses are buried in dozens of clips, then retyped into a CRM at night, and one missed note can lose a deal. The benchmark notis.ai turns voice, messages, email, and screenshots across WhatsApp, iMessage, Telegram, Slack, and email into notes and tasks executed in connected tools, priced at $13/$39/$99 per month billed annually ($20/$59/$149 monthly) with equal usage included and overage at 2x provider cost. TrustMRR/Stripe verified about $12,800 MRR, 410 subscriptions, about $254,000 cumulative, and about 17,000 users as of 2026-12-17 (gross revenue, not profit; ad acquisition cost undisclosed), proving people pay monthly for voice capture.",
+      "opportunity_arbitrage": "Never clone the general AI assistant, which means integrating five or six channels and fighting platform giants. The copy angle is one profession only: for example, real estate agents whose voice notes become structured records with profession-specific fields (client, budget, area, viewing date, follow-ups). The field template and workflow depth are the moat, and acquisition only needs one professional community. Transcription and model calls use pay-as-you-go APIs passed through in usage bundles, so a solo builder can ship in 2-4 weeks; a realistic outcome is $600-$2,500 per month if the profession is chosen well and model costs stay controlled."
+    },
+    "workflow_steps": [
+      {
+        "phase": "Phase 01",
+        "stage_tag": "Pick one profession",
+        "title": "Interview 10 practitioners in one profession",
+        "detail": "Choose only one of real estate agents, lawyers, or repair contractors, interview 10 practitioners, list the 6-8 fields that recur in their voice notes and the cost of a missed note, and confirm willingness to pay monthly before building.",
+        "deliverable": "Single-profession field template and 10 interview notes"
+      },
+      {
+        "phase": "Phase 02",
+        "stage_tag": "Build fast",
+        "title": "Transcription plus structured extraction MVP",
+        "detail": "Receive voice notes through the official WhatsApp channel, transcribe with an off-the-shelf API, extract client, amount, date, and follow-ups with rules plus a model, write to a sheet or CRM, and add a human confirm step to prevent wrong records.",
+        "deliverable": "Working voice-to-structured-record pipeline"
+      },
+      {
+        "phase": "Phase 03",
+        "stage_tag": "Monetize",
+        "title": "Subscription plus usage bundle billing",
+        "detail": "Mirror the benchmark tiering: subscription includes equal usage, overage billed at a multiple of cost, collected via Stripe; publish privacy terms covering voice retention and deletion, and never sell client data.",
+        "deliverable": "Subscription billing and privacy compliance page live"
+      },
+      {
+        "phase": "Phase 04",
+        "stage_tag": "Cold start",
+        "title": "Win first paying users in profession communities",
+        "detail": "Demo honestly in that profession's local associations, chat groups, and training courses using the missed-note-loses-a-deal scenario; land 10-30 paying users before expanding fields.",
+        "deliverable": "First 10-30 paying subscribers"
+      }
+    ],
+    "deep_dive": {
+      "opportunity": "Never clone the general assistant; cut into one profession where voice notes become structured records with profession-specific fields, and let the template plus workflow depth defend against platform giants.",
+      "workflow": [
+        "Phase 01: Interview 10 practitioners in one profession and lock the field template.",
+        "Phase 02: Ship transcription plus structured extraction with a human confirm step.",
+        "Phase 03: Add subscription plus usage-bundle billing and privacy terms.",
+        "Phase 04: Cold-start in profession communities for the first 10-30 paying users."
+      ],
+      "risk_and_pitfalls": "WhatsApp platform dependence: use official channels only to avoid bans. Privacy: voice notes contain client personal data, so state retention limits, one-click deletion, and encrypted transport. Model cost: cap long clips and pass overage through. Giant assistants will absorb generic features, so defend with profession-specific fields. Benchmark revenue is gross, not profit, with ad costs undisclosed.",
+      "tools": [
+        "WhatsApp Business official channel",
+        "Speech-to-text API",
+        "Structured extraction script",
+        "Stripe"
+      ]
+    },
+    "pitfalls_to_avoid": "WhatsApp platform dependence, privacy compliance for client voice data, model cost overruns, and giant platform assistants absorbing generic features.",
+    "tools": [
+      "WhatsApp Business official channel",
+      "Speech-to-text API",
+      "Structured extraction script",
+      "Stripe"
+    ]
+  },
+  {
     "id": "ml-20261220-127",
     "slug": "verified-revenue-leaderboard-niche-marketplace",
     "score": 65,

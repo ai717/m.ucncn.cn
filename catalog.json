@@ -1,9 +1,13 @@
 {
   "name": "MoneyLab Verified Blueprints Catalog",
   "site_url": "https://m.ucncn.cn/",
-  "updated_at": "2026-12-22",
-  "total_count": 67,
+  "updated_at": "2026-12-24",
+  "total_count": 71,
   "existing_slugs": [
+    "whatsapp-voice-capture-vertical",
+    "studizy-course-to-quiz-app",
+    "per-send-newsletter-platform",
+    "kdpbook-spec-compliance-studio",
     "verified-revenue-leaderboard-niche-marketplace",
     "revenue-attribution-analytics-for-founders",
     "gamified-life-exam-template-store",
@@ -96,6 +100,85 @@
     "无代码模板资产"
   ],
   "projects": [
+    {
+      "id": "ml-20261223-136",
+      "slug": "whatsapp-voice-capture-vertical",
+      "title": "单职业 WhatsApp 语音转结构化记录与待办（对标 notis.ai 垂直切口）",
+      "category": "AI应用与服务",
+      "tags": [
+        "WhatsApp语音",
+        "垂直职业",
+        "语音转记录",
+        "待办提取"
+      ],
+      "score": 60,
+      "rating_tier": "C",
+      "summary": "不克隆通用 AI 助手，只为一个职业（如房产经纪、律师或维修商）把 WhatsApp 语音转写成结构化客户记录与待办，按月订阅收费。",
+      "monetization_model": "垂直版月订阅（参考对标年付折合 $13/$39/$99 每月、月付 $20/$59/$149）",
+      "est_monthly_profit": "$600 ~ $2,500 / 月",
+      "landing_url_zh": "https://m.ucncn.cn/p/whatsapp-voice-capture-vertical/",
+      "landing_url_en": "https://m.ucncn.cn/en/p/whatsapp-voice-capture-vertical/"
+    },
+    {
+      "id": "ml-20261223-138",
+      "slug": "studizy-course-to-quiz-app",
+      "title": "Studizy 课件转测验学习 App：PDF/笔记/照片转学习页、测验与音频，9.99 美元/月",
+      "category": "出海/独立开发",
+      "tags": [
+        "AI学习工具",
+        "课件转测验",
+        "主动回忆",
+        "学生订阅App",
+        "TikTok获客"
+      ],
+      "score": 63,
+      "rating_tier": "C",
+      "summary": "把学生自己的 PDF 课件、笔记和照片转成学习页、测验题和音频的学习 App，9.99 美元/月或 34.99 美元/年、按 credits 计量。对标 Studizy 经 TrustMRR/RevenueCat 核验（2026-12-17，商店抽成前流水口径、非利润）：MRR 约 11,200 美元、约 2,100 个订阅、近 30 天约 18,200 美元、累计约 197,000 美元；2026 年 8 月 4,677 美元、11 月 20,086 美元，学年季节波动大。复制者切一个学段/学科/语言，务实月入 500~2,000 美元（旺季口径）。",
+      "monetization_model": "订阅 9.99 美元/月或 34.99 美元/年，credits 计量",
+      "est_monthly_profit": "$500 ~ $2,000 / 月（复制者旺季口径，淡季明显更低）",
+      "landing_url_zh": "https://m.ucncn.cn/p/studizy-course-to-quiz-app/",
+      "landing_url_en": "https://m.ucncn.cn/en/p/studizy-course-to-quiz-app/"
+    },
+    {
+      "id": "ml-20261223-139",
+      "slug": "per-send-newsletter-platform",
+      "title": "按发送量收费的 Newsletter 平台：沉睡名单大、低频发送的创作者不再为不发信的订阅者买单",
+      "category": "出海/独立开发",
+      "tags": [
+        "Newsletter",
+        "按发送量收费",
+        "Amazon SES",
+        "创作者工具",
+        "迁移获客"
+      ],
+      "score": 60,
+      "rating_tier": "C",
+      "summary": "MailCheap 按实际发送量而非订阅者数收费：19 美元/月起含 20,000 封，档位 19/39/79/149/349/799 美元，年付免 2 个月，含编辑、排期、统计与自有域名发送，另有开源自托管版走 Amazon SES 约 0.10 美元/千封。TrustMRR/Stripe 核验（2026-12-12）：MRR 4,726 美元、144 个订阅、累计 8,268 美元（流水非利润）。复制者只服务沉睡名单大、低频发送的创作者或单一垂类，靠免费迁移获客，务实月入 500~2,500 美元。",
+      "monetization_model": "按发送量订阅 19/39/79/149/349/799 美元/月，年付免 2 个月",
+      "est_monthly_profit": "$500 ~ $2,500 / 月（复制者稳态，单垂类口径）",
+      "landing_url_zh": "https://m.ucncn.cn/p/per-send-newsletter-platform/",
+      "landing_url_en": "https://m.ucncn.cn/en/p/per-send-newsletter-platform/"
+    },
+    {
+      "id": "ml-20261223-132",
+      "slug": "kdpbook-spec-compliance-studio",
+      "title": "KDP 印刷规格合规工作室：只切一个书种，把 trim/bleed/封面脊宽/校验做成订阅工具（对标 kdpbook）",
+      "category": "AI应用与服务",
+      "tags": [
+        "Amazon KDP",
+        "印刷规格校验",
+        "AI写书配图",
+        "封面全包尺寸",
+        "垂直AI封装"
+      ],
+      "score": 60,
+      "rating_tier": "C",
+      "summary": "围绕 Amazon KDP 印刷规格做写书、配图、排版、校验与导出（内页/全包封面/EPUB）的订阅工具，对标 kdpbook.io：$25/49/99 月、年付 10 个月价、免费 2000 credits 带水印。TrustMRR/Stripe 核验（2026-12-21）：MRR $15,623、540 个订阅、近 30 天 $22,529、86 天累计 $31,773（流水非利润），70% 利润率系创始人自填未核验；2026-09-26 上线，已挂牌 $1M 出售。复制者只切一个书种做规格合规工作室，务实月入 $600~$2,500。",
+      "monetization_model": "订阅 $25/49/99 月（年付 10 个月价）+ 免费 credits 带水印转化",
+      "est_monthly_profit": "$600 ~ $2,500 / 月（复制者稳态，单书种口径）",
+      "landing_url_zh": "https://m.ucncn.cn/p/kdpbook-spec-compliance-studio/",
+      "landing_url_en": "https://m.ucncn.cn/en/p/kdpbook-spec-compliance-studio/"
+    },
     {
       "id": "ml-20261220-127",
       "slug": "verified-revenue-leaderboard-niche-marketplace",

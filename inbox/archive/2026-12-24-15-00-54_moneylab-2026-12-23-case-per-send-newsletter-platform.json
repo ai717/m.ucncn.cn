@@ -1,0 +1,123 @@
+[
+  {
+    "id": "ml-20261223-139",
+    "title": "按发送量收费的 Newsletter 平台：沉睡名单大、低频发送的创作者不再为不发信的订阅者买单",
+    "title_en": "Per-Send Newsletter Platform: Creators With Large Dormant Lists Pay for Emails Sent, Not Subscribers Stored",
+    "slug": "per-send-newsletter-platform",
+    "category": "出海/独立开发",
+    "tags": [
+      "Newsletter",
+      "按发送量收费",
+      "Amazon SES",
+      "创作者工具",
+      "迁移获客"
+    ],
+    "summary": "MailCheap 按实际发送量而非订阅者数收费：19 美元/月起含 20,000 封，档位 19/39/79/149/349/799 美元，年付免 2 个月，含编辑、排期、统计与自有域名发送，另有开源自托管版走 Amazon SES 约 0.10 美元/千封。TrustMRR/Stripe 核验（2026-12-12）：MRR 4,726 美元、144 个订阅、累计 8,268 美元（流水非利润）。复制者只服务沉睡名单大、低频发送的创作者或单一垂类，靠免费迁移获客，务实月入 500~2,500 美元。",
+    "summary_en": "MailCheap charges by emails sent, not subscribers stored: from $19/month including 20,000 emails, tiers at $19/$39/$79/$149/$349/$799, annual billing with 2 months free, with editor, scheduling, analytics and custom-domain sending, plus an open-source self-hosted version on Amazon SES at about $0.10 per 1,000 emails. TrustMRR/Stripe verified 2026-12-12: $4,726 MRR, 144 subscriptions, $8,268 all-time (revenue, not profit). Copycats should serve only creators with large dormant lists and low send frequency, or one vertical, winning customers with free migration; target $500-$2,500/month.",
+    "score": 60,
+    "rating_tier": "C",
+    "prototype": "C",
+    "verdict": "C 级值得观察：按发送量收费直击沉睡名单的计费痛点，收入经 TrustMRR/Stripe 核验；但创始人 Marc Lou 约 43 万 X 粉丝带来的冷启动不可复制，送达率与成熟平台竞争是硬仗，复制者只能切垂类加迁移服务。",
+    "score_breakdown": {
+      "feasibility": 6,
+      "velocity": 5,
+      "ceiling": 7,
+      "reliability": 6
+    },
+    "metrics": {
+      "difficulty_stars": 3,
+      "tech_barrier": "★★★☆☆ (3/5)",
+      "cycle_time": "4~8 周出可收费 MVP",
+      "initial_cost": "$100~$400（服务器、域名与 SES 测试）",
+      "startup_cost": "$100~$400",
+      "est_monthly_profit": "$500 ~ $2,500 / 月（复制者稳态，单垂类口径）",
+      "revenue_model": "按发送量订阅 19/39/79/149/349/799 美元/月，年付免 2 个月"
+    },
+    "monetization_model": "按发送量订阅：19 美元/月起含 20,000 封，档位 19/39/79/149/349/799 美元，年付免 2 个月；开源自托管版走 Amazon SES 约 0.10 美元/千封",
+    "core_thesis": {
+      "market_pain": "主流 Newsletter 平台按订阅者数收费：名单里大量沉睡、不打开的人也要月月付钱。名单大但每月只发几封的创作者，每月为不发信的人买单，账单随名单涨、收入却不涨；想搬走又怕丢订阅者、域名信誉和历史数据，只能忍着续费。",
+      "opportunity_arbitrage": "改按实际发送量收费，底层走 Amazon SES 约 0.10 美元/千封的低成本通道：19 美元含 20,000 封，发送成本约 2 美元，毛利空间足够覆盖服务器与支持。复制者不做通用平台，只服务沉睡名单大、低频发送的创作者或单一垂类，用免费迁移（导入名单、配自有域名、搬历史文章）把切换成本降到零，靠省下的账单差价成交。库内 plainmail 是邮箱服务、不是 Newsletter 平台，本案切口不同。"
+    },
+    "workflow_steps": [
+      {
+        "phase": "阶段 01",
+        "stage_tag": "逆向洞察",
+        "title": "锁定沉睡名单人群并算账单差",
+        "detail": "只选一类人：名单大、每月发信少的创作者，或单一垂类（如独立播客、付费专栏作者）。访谈 10 人，拿到他们现在的订阅者数、每月发送封数与现平台账单，用测算器算出按发送量收费能省多少。",
+        "deliverable": "目标人群清单与账单差测算表"
+      },
+      {
+        "phase": "阶段 02",
+        "stage_tag": "极速构建",
+        "title": "SES 发送加编辑排期 MVP",
+        "detail": "先打通 Amazon SES 发送、自有域名验证（SPF/DKIM/DMARC）、退订与投诉处理，再做最小编辑、排期与打开/点击统计；发送配额与投诉率监控从第一天就上。",
+        "deliverable": "可真实发信的 Newsletter MVP"
+      },
+      {
+        "phase": "阶段 03",
+        "stage_tag": "商业闭环",
+        "title": "按发送量定价与迁移服务",
+        "detail": "19 美元/月起含 20,000 封的档位结构照抄验证过的价格带，年付免 2 个月；把免费迁移做成标准服务：导入名单、配域名、搬文章、陪发第一封。",
+        "deliverable": "定价页与免费迁移服务流程"
+      },
+      {
+        "phase": "阶段 04",
+        "stage_tag": "渠道冷启",
+        "title": "逐个帮人搬家获客",
+        "detail": "在目标垂类社区找公开抱怨账单贵的人，逐个私信提供免费迁移加首月账单对比，不群发、不买名单；每搬一家要一个可公开的省钱案例。",
+        "deliverable": "首批 10 个迁移客户与省钱案例"
+      }
+    ],
+    "pitfalls_to_avoid": "送达率是命门：垃圾邮件投诉、退信与 SES 配额/投诉率超标会直接被限流甚至封号，必须做双重确认订阅、退订与投诉自动处理、沉睡名单分批预热，绝不帮客户发买来的名单。成熟 Newsletter 平台功能与品牌碾压，正面做通用平台必死，只能切沉睡名单/低频或单一垂类。创始人 Marc Lou 约 43 万 X 粉丝、建造成本自述约 4,000 美元、运行约 100 美元/月，其冷启动不可复制；MRR 与累计为流水非利润，不要当利润宣传。",
+    "tools": [
+      "Amazon SES",
+      "自有域名 SPF/DKIM/DMARC",
+      "编辑与排期",
+      "打开/点击统计",
+      "名单迁移工具"
+    ],
+    "source_url": "https://webhunter.io/en/stories/mailcheap",
+    "created_at": "2026-12-23",
+    "en": {
+      "title": "Per-Send Newsletter Platform for Dormant Lists",
+      "category": "Micro-SaaS & Automation",
+      "tags": [
+        "Newsletter",
+        "Per-send pricing",
+        "Amazon SES",
+        "Creator tools",
+        "Migration-led growth"
+      ],
+      "summary": "Charge by emails sent, not subscribers stored: from $19/month including 20,000 emails, tiers $19/$39/$79/$149/$349/$799, annual billing with 2 months free, plus an open-source self-hosted version on Amazon SES at about $0.10 per 1,000 emails. Benchmark MailCheap is TrustMRR/Stripe verified (2026-12-12): $4,726 MRR, 144 subscriptions, $8,268 all-time (revenue, not profit). Serve dormant-list, low-frequency creators or one vertical, and win with free migration; target $500-$2,500/month.",
+      "verdict": "Tier C: per-send pricing attacks a real billing pain and revenue is verified, but the founder's roughly 430k X followers make the cold start non-replicable; deliverability and incumbent competition mean copycats need a vertical wedge plus migration service.",
+      "metrics": {
+        "difficulty_stars": 3,
+        "tech_barrier": "★★★☆☆ (3/5)",
+        "cycle_time": "4-8 weeks to a chargeable MVP",
+        "initial_cost": "$100-$400",
+        "startup_cost": "$100-$400",
+        "est_monthly_profit": "$500-$2,500 / mo",
+        "revenue_model": "Per-send tiers $19/$39/$79/$149/$349/$799 per month, annual billing 2 months free",
+        "clean_model": "Per-send SaaS subscription"
+      },
+      "monetization_model": "Per-send subscription from $19/month including 20,000 emails; tiers $19/$39/$79/$149/$349/$799; annual billing with 2 months free; open-source self-hosted option on Amazon SES at about $0.10 per 1,000 emails",
+      "deep_dive": {
+        "opportunity": "Mainstream newsletter platforms bill by subscriber count, so creators with large dormant lists pay every month for people they never email. Charging by actual sends on Amazon SES (about $0.10 per 1,000 emails) leaves wide margin at $19 for 20,000 emails. Copycats should not build a general platform: serve dormant-list, low-frequency creators or one vertical, and remove switching fear with free migration of lists, custom domains and archives. The existing plainmail entry is an email service, not a newsletter platform, so the wedge differs.",
+        "workflow": [
+          "Phase 01: Pick dormant-list, low-frequency creators or one vertical; interview 10 and collect subscriber counts, monthly sends and current bills to quantify savings.",
+          "Phase 02: Build the MVP on Amazon SES: custom-domain SPF/DKIM/DMARC, unsubscribe and complaint handling, minimal editor, scheduling and open/click analytics, with quota and complaint-rate monitoring from day one.",
+          "Phase 03: Price per send from $19/month including 20,000 emails with annual billing 2 months free; package free migration (list import, domain setup, archive move, first-send support) as the offer.",
+          "Phase 04: Find creators publicly complaining about subscriber-based bills and offer individual free migration with a first-month bill comparison; turn each move into a public savings case."
+        ],
+        "risk_and_pitfalls": "Deliverability is existential: spam complaints, bounces and SES quota or complaint-rate breaches trigger throttling or suspension, so require double opt-in, automate unsubscribe/complaint handling, warm dormant lists in batches, and never send to purchased lists. Incumbent newsletter platforms win on features and brand; a general clone dies, so take the dormant-list or single-vertical wedge. Founder Marc Lou has roughly 430k X followers with self-reported build cost around $4,000 and running cost around $100/month; that cold start is not replicable, and MRR/all-time figures are revenue, not profit.",
+        "tools": [
+          "Amazon SES",
+          "Custom-domain SPF/DKIM/DMARC",
+          "Editor and scheduling",
+          "Open/click analytics",
+          "List migration tooling"
+        ]
+      }
+    }
+  }
+]

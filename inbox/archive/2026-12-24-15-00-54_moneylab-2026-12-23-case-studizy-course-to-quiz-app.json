@@ -1,0 +1,123 @@
+[
+  {
+    "id": "ml-20261223-138",
+    "title": "Studizy 课件转测验学习 App：PDF/笔记/照片转学习页、测验与音频，9.99 美元/月",
+    "title_en": "Studizy Course-to-Quiz Study App: PDFs, Notes and Photos into Study Pages, Quizzes and Audio at $9.99/mo",
+    "slug": "studizy-course-to-quiz-app",
+    "category": "出海/独立开发",
+    "tags": [
+      "AI学习工具",
+      "课件转测验",
+      "主动回忆",
+      "学生订阅App",
+      "TikTok获客"
+    ],
+    "summary": "把学生自己的 PDF 课件、笔记和照片转成学习页、测验题和音频的学习 App，9.99 美元/月或 34.99 美元/年、按 credits 计量。对标 Studizy 经 TrustMRR/RevenueCat 核验（2026-12-17，商店抽成前流水口径、非利润）：MRR 约 11,200 美元、约 2,100 个订阅、近 30 天约 18,200 美元、累计约 197,000 美元；2026 年 8 月 4,677 美元、11 月 20,086 美元，学年季节波动大。复制者切一个学段/学科/语言，务实月入 500~2,000 美元（旺季口径）。",
+    "summary_en": "A study app that turns a student's own PDF slides, notes and photos into study pages, quizzes and audio, at $9.99/month or $34.99/year metered by credits. Benchmark Studizy is TrustMRR/RevenueCat-verified (2026-12-17, gross before store commission, not profit): about $11,200 MRR, about 2,100 subscriptions, about $18,200 in the last 30 days and about $197,000 lifetime; $4,677 in August 2026 versus $20,086 in November shows strong school-year seasonality. Copycats should pick one level, subject or language, targeting $500-$2,000/month in peak season.",
+    "score": 63,
+    "rating_tier": "C",
+    "prototype": "C",
+    "verdict": "C 级值得观察：自带课件转主动回忆的付费点真实、收入经核验、单人可做；但学年季节性、学生流失、竞品多与 TikTok 获客依赖明显，切一个学段/学科/语言再做，别做通用大而全。",
+    "score_breakdown": {
+      "feasibility": 7,
+      "velocity": 7,
+      "ceiling": 6,
+      "reliability": 5
+    },
+    "metrics": {
+      "difficulty_stars": 3,
+      "tech_barrier": "★★★☆☆ (3/5)",
+      "cycle_time": "3~6 周出单平台 MVP",
+      "initial_cost": "$200~$600（开发者账号与模型调用）",
+      "startup_cost": "$200~$600",
+      "est_monthly_profit": "$500 ~ $2,000 / 月（复制者旺季口径，淡季明显更低）",
+      "revenue_model": "订阅 9.99 美元/月或 34.99 美元/年，credits 计量"
+    },
+    "monetization_model": "订阅 9.99 美元/月或 34.99 美元/年，credits 计量",
+    "core_thesis": {
+      "market_pain": "学生考前面对几百页课件和手写笔记，真正缺的不是再看一遍，而是把材料变成能自测的题：手动做闪卡和测验耗时数小时，通用 AI 聊天又不贴合自己老师的课件范围与考点，临考时来不及。与库内 NCLEX 单考试题库不同，本案不卖预制题库，卖的是把学生自带课件转成主动回忆练习。",
+      "opportunity_arbitrage": "上传 PDF/笔记/照片，一键生成学习页、测验题与音频，用 credits 把模型成本转成可感知额度，9.99/34.99 两档贴合学生钱包。复制者不与通用产品正面拼功能，切一个学段、学科或语言（如某国高中生物、某语言区医学生），用该人群的课件格式、术语与考试节奏做深，TikTok/短视频演示考前自测场景获客。"
+    },
+    "workflow_steps": [
+      {
+        "phase": "阶段 01",
+        "stage_tag": "逆向洞察",
+        "title": "切一个学段/学科/语言",
+        "detail": "选一个课件格式稳定、考试密集的人群，访谈 10 名学生，收集真实课件样本与考前一周的学习动作；确认他们现在手动做题耗时。",
+        "deliverable": "目标人群与课件样本集"
+      },
+      {
+        "phase": "阶段 02",
+        "stage_tag": "极速构建",
+        "title": "课件转测验 MVP",
+        "detail": "先做 PDF/照片上传、文本切分、定义句抽取生成填空与选择题、间隔复习排期；音频与学习页后置，题目必须标注出处页码方便核对。",
+        "deliverable": "可上架的转测验 MVP"
+      },
+      {
+        "phase": "阶段 03",
+        "stage_tag": "商业闭环",
+        "title": "credits 计量与两档订阅",
+        "detail": "9.99 美元/月与 34.99 美元/年两档，credits 按生成页数/题数扣减，免费额度只够转一份短课件；年付锚点对冲学年流失。",
+        "deliverable": "订阅、credits 与免费额度闭环"
+      },
+      {
+        "phase": "阶段 04",
+        "stage_tag": "渠道冷启",
+        "title": "考前短视频获客",
+        "detail": "在 TikTok 等短视频发真实课件转测验的考前演示，盯激活率与首周留存再加量；按校历在开学与考试季集中投放，淡季降本。",
+        "deliverable": "首批付费学生与季节获客基线"
+      }
+    ],
+    "pitfalls_to_avoid": "季节性：学年节奏导致收入大幅波动（对标 2026 年 8 月 4,677 美元、11 月 20,086 美元），现金流按淡季做预算。学生流失：考完即退订是常态，年付与跨学期价值要设计好。竞品多：通用 AI 学习工具扎堆，必须切细分人群。TikTok 依赖：单一渠道算法或账号风险会断流，尽早补搜索与校园口碑。AI 答错：题目须标出处、允许一键纠错，绝不承诺考试结果。收入口径：核验数字为商店抽成前流水、非利润，定价预留 15%~30% 抽成与模型成本。对标产品已挂牌出售，收购前须核流失与季节数据。",
+    "tools": [
+      "PDF/OCR 文本提取",
+      "LLM 出题与讲解",
+      "RevenueCat 订阅",
+      "TikTok 短视频",
+      "间隔复习排期"
+    ],
+    "source_url": "https://theaireceipts.com/case-studies/studizy/",
+    "created_at": "2026-12-23",
+    "en": {
+      "title": "Studizy Course-to-Quiz Study App: Your Slides into Quizzes and Audio",
+      "category": "Micro-SaaS & Automation",
+      "tags": [
+        "AI study tool",
+        "Course-to-quiz",
+        "Active recall",
+        "Student subscription app",
+        "TikTok acquisition"
+      ],
+      "summary": "Turns a student's own PDF slides, notes and photos into study pages, quizzes and audio at $9.99/month or $34.99/year, metered by credits. Verified via TrustMRR/RevenueCat (2026-12-17, gross before store commission, not profit): about $11,200 MRR, about 2,100 subscriptions, about $18,200 in 30 days, about $197,000 lifetime. Pick one level, subject or language; target $500-$2,000/month in peak season.",
+      "verdict": "Tier C: bring-your-own-courseware active recall is a real paid need with verified revenue and a solo-buildable scope, but school-year seasonality, student churn, crowded competition and TikTok dependence are material. Niche down by level, subject or language.",
+      "metrics": {
+        "difficulty_stars": 3,
+        "tech_barrier": "★★★☆☆ (3/5)",
+        "cycle_time": "3-6 weeks to single-platform MVP",
+        "initial_cost": "$200-$600",
+        "startup_cost": "$200-$600",
+        "est_monthly_profit": "$500-$2,000 / mo (peak season; off-season much lower)",
+        "revenue_model": "Subscription $9.99/mo or $34.99/yr, credit-metered",
+        "clean_model": "App subscription"
+      },
+      "monetization_model": "Subscription $9.99/mo or $34.99/yr, credit-metered",
+      "deep_dive": {
+        "opportunity": "Before exams students do not need another reread; they need their own slides turned into self-tests, and hand-making flashcards takes hours. Unlike a single-exam question bank, this sells conversion of the student's own courseware into active recall. Credits pass model cost through as a visible allowance, and a copycat wins by going deep on one level, subject or language instead of building a generic tool.",
+        "workflow": [
+          "Phase 01: Pick one level, subject or language with stable slide formats and dense exams; interview ten students and collect real courseware samples.",
+          "Phase 02: Ship upload, text chunking, definition extraction into cloze and multiple-choice questions, and spaced-review scheduling; cite source pages on every question.",
+          "Phase 03: Price $9.99/month and $34.99/year with credits per generated page or question; free tier covers one short deck only.",
+          "Phase 04: Post pre-exam conversion demos on TikTok; concentrate spend at term start and exam season, cut costs off-season."
+        ],
+        "risk_and_pitfalls": "Seasonality is severe (benchmark: $4,677 in August 2026 versus $20,086 in November); budget on off-season cash flow. Students churn after exams, competition is crowded, and single-channel TikTok acquisition can break. AI questions can be wrong: cite sources, allow one-tap correction, never promise exam outcomes. Headline revenue is gross before 15-30% store commission and model costs, not profit. The benchmark is listed for sale; verify churn and seasonality before any acquisition.",
+        "tools": [
+          "PDF/OCR extraction",
+          "LLM question generation",
+          "RevenueCat",
+          "TikTok short video",
+          "Spaced-review scheduling"
+        ]
+      }
+    }
+  }
+]
