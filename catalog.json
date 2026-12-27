@@ -1,9 +1,15 @@
 {
   "name": "MoneyLab Verified Blueprints Catalog",
   "site_url": "https://m.ucncn.cn/",
-  "updated_at": "2026-12-24",
-  "total_count": 71,
+  "updated_at": "2026-12-27",
+  "total_count": 77,
   "existing_slugs": [
+    "ui-arc-agent-ui-library",
+    "transcript-exporter-fathom",
+    "orion-edits-agent-video-mcp",
+    "mirr-ai-content-agent",
+    "superx-viral-post-growth-tool",
+    "northbound-threads-dual-store-digital-products",
     "whatsapp-voice-capture-vertical",
     "studizy-course-to-quiz-app",
     "per-send-newsletter-platform",
@@ -100,6 +106,118 @@
     "无代码模板资产"
   ],
   "projects": [
+    {
+      "id": "ml-20261227-146",
+      "slug": "ui-arc-agent-ui-library",
+      "title": "UI Arc 式 Agent 可调用 UI 组件库：免费开源引流 + Pro 终身授权 249 美元",
+      "category": "出海/独立开发",
+      "tags": [
+        "MoneyLab",
+        "ML-0146",
+        "C级观察"
+      ],
+      "score": 60,
+      "rating_tier": "C",
+      "summary": "面向AI编程Agent的React组件库，免费124个组件与15个区块、MIT许可，Pro约100个组件与110个区块，149美元/年或249美元终身，团队版449美元/年或799美元一次付清。创始人自述首1.5月毛收约95,000美元、80-90%选终身，未经支付平台核验；官网称300+开发者购买。复制者务实月入500~2,500美元，前提是已有高质量组件积累与持续演示获客。",
+      "monetization_model": "Pro 149美元/年或249美元终身，团队449美元/年或799美元一次付清",
+      "est_monthly_profit": "$500 ~ $2,500 / 月（复制者口径）",
+      "landing_url_zh": "https://m.ucncn.cn/p/ui-arc-agent-ui-library/",
+      "landing_url_en": "https://m.ucncn.cn/en/p/ui-arc-agent-ui-library/"
+    },
+    {
+      "id": "ml-20261227-149",
+      "slug": "transcript-exporter-fathom",
+      "title": "TranscriptExporter 式会议记录批量导出扩展：补大 SaaS 缺失按钮，买断 29 美元 + Pro 6.99 美元/月",
+      "category": "出海/独立开发",
+      "tags": [
+        "MoneyLab",
+        "ML-0149",
+        "C级观察"
+      ],
+      "score": 60,
+      "rating_tier": "C",
+      "summary": "补Fathom缺失的会议记录批量导出功能的Chrome扩展，29美元终身买断，Pro 6.99美元/月自动同步，另有Pro+Video 9.99美元/月。开发者自述5个月约20,000美元、822份买断、39名Pro，未经支付核验且分项算术对不齐；产品现列Fathom官方集成页、走官方OAuth/API，CWS约千级用户。复制者务实月入300~1,500美元，须换一个SaaS找缺失的导出按钮。",
+      "monetization_model": "29美元终身买断，Pro 6.99美元/月，Pro+Video 9.99美元/月",
+      "est_monthly_profit": "$300 ~ $1,500 / 月（复制者口径）",
+      "landing_url_zh": "https://m.ucncn.cn/p/transcript-exporter-fathom/",
+      "landing_url_en": "https://m.ucncn.cn/en/p/transcript-exporter-fathom/"
+    },
+    {
+      "id": "ml-20261227-148",
+      "slug": "orion-edits-agent-video-mcp",
+      "title": "OrionEdits 式本地视频剪辑 MCP：Agent 下指令、本地 FFmpeg 执行，终身授权 99 美元",
+      "category": "出海/独立开发",
+      "tags": [
+        "MoneyLab",
+        "ML-0148",
+        "C级观察"
+      ],
+      "score": 63,
+      "rating_tier": "C",
+      "summary": "连接Claude Code/Codex等AI Agent的本地视频剪辑插件，素材不上传，终身99美元（区域价29美元）、29美元/月或99美元/年。TrustMRR经Dodo/Razorpay核验：2026-12-13累计30,116美元、MRR仅174美元/11订阅；12-23累计50,615美元、MRR 551美元/19订阅，收入绝大部分是一次性终身授权且周增速已回落。复制者务实月入500~2,500美元，须持续获新客。",
+      "monetization_model": "终身99美元（区域价29美元），29美元/月或99美元/年",
+      "est_monthly_profit": "$500 ~ $2,500 / 月（复制者口径）",
+      "landing_url_zh": "https://m.ucncn.cn/p/orion-edits-agent-video-mcp/",
+      "landing_url_en": "https://m.ucncn.cn/en/p/orion-edits-agent-video-mcp/"
+    },
+    {
+      "id": "ml-20261227-145",
+      "slug": "mirr-ai-content-agent",
+      "title": "Mirr 式 AI 内容营销闭环：业务描述自动选题、多形态生成与排期发布，19 美元/月起",
+      "category": "AI应用与服务",
+      "tags": [
+        "MoneyLab",
+        "ML-0145",
+        "C级观察"
+      ],
+      "score": 63,
+      "rating_tier": "C",
+      "summary": "输入业务描述，AI建议选题并生成短视频、图文轮播、博客与社媒帖，排期发布、汇总评论与数据，19/49/99/199美元/月（年付约八折）。2026年11月Stripe+Polar合计收款约59,400美元是当月收款不是MRR、非利润，年付放大当月；唯一公开MRR为Polar口径1,550美元/61订阅（2026-12-14），Stripe MRR未公开。现为两人团队。复制者务实月入800~3,000美元，先切一个垂类做选题到复盘闭环，发布须人工确认。",
+      "monetization_model": "订阅19/49/99/199美元/月，年付约八折",
+      "est_monthly_profit": "$800 ~ $3,000 / 月（复制者口径）",
+      "landing_url_zh": "https://m.ucncn.cn/p/mirr-ai-content-agent/",
+      "landing_url_en": "https://m.ucncn.cn/en/p/mirr-ai-content-agent/"
+    },
+    {
+      "id": "ml-20261225-142",
+      "slug": "superx-viral-post-growth-tool",
+      "title": "SuperX 式 X 爆款帖拆解增长工具：同赛道爆款库 + 本人语气改写 + 排期，49 美元/月起（合规版不做未授权自动私信）",
+      "category": "出海/独立开发",
+      "tags": [
+        "X增长工具",
+        "爆款帖拆解",
+        "AI改写",
+        "排期发布",
+        "创作者订阅"
+      ],
+      "score": 60,
+      "rating_tier": "C",
+      "summary": "帮 X 创作者找同赛道爆款帖、拆解结构、按本人语气生成自己的版本并排期发布，订阅制。对标 SuperX 创始人自述 2025-07 上线首日 MRR 1,000 美元、访谈时约 23,000 美元/约 650 客户；但 TrustMRR/Stripe 核验读数（2026-11-26，经 Solo100K 转引）为 MRR 16,948 美元、402 个活跃订阅、近 30 天 14,709 美元且环比降 25%、累计 275,053 美元，收入以核验口径为准。现价 Pro/Advanced 49 美元/月（Advanced 标价 99 美元）、Ultra 199 美元/月，X API 成本自述 2,000~3,000 美元/月为最大成本。复制者务实月入 1,000~4,000 美元，且必须砍掉未授权自动私信/自动回复。",
+      "monetization_model": "订阅 49 美元/月起，Ultra 199 美元/月，7 天试用",
+      "est_monthly_profit": "$1,000 ~ $4,000 / 月（复制者口径，扣 API 与模型成本前）",
+      "landing_url_zh": "https://m.ucncn.cn/p/superx-viral-post-growth-tool/",
+      "landing_url_en": "https://m.ucncn.cn/en/p/superx-viral-post-growth-tool/"
+    },
+    {
+      "id": "ml-20261225-140",
+      "slug": "northbound-threads-dual-store-digital-products",
+      "title": "Northbound 式 Threads 双账号引流双店数字产品：Gumroad 卖 47 美元单品、Stan 卖 147 美元捆绑包，邮件名单兜底",
+      "category": "国内虚拟电商",
+      "tags": [
+        "Threads引流",
+        "数字产品",
+        "Gumroad",
+        "Stan捆绑包",
+        "邮件名单"
+      ],
+      "score": 60,
+      "rating_tier": "C",
+      "summary": "两个无脸 Threads 账号每天各发 4 条帖引流，Gumroad 卖 19~47 美元单品（模板/提示词包/Claude 工作流包），Stan 卖约 147 美元高价捆绑包，免费案例研究换邮件名单兜底，不投广告。对标 Northbound Publishing 全部为作者自述、无第三方支付核验：2026-11 Gumroad 12,596 美元（275 单）+ Stan 22,460 美元，成本约 3,100 美元税前；但 2026-10 Stan 曾达 73,496 美元、Gumroad 24,158 美元，单月腰斩，波动极大；前期约 15 个月零收入、2024 年约 50 小时/周。复制者务实月入 800~3,000 美元，且须先熬数月日更。",
+      "monetization_model": "Gumroad 单品 19~47 美元 + Stan 捆绑包约 147 美元 + 19 美元加购",
+      "est_monthly_profit": "$800 ~ $3,000 / 月（复制者口径，对标自述高点不可照搬）",
+      "landing_url_zh": "https://m.ucncn.cn/p/northbound-threads-dual-store-digital-products/",
+      "landing_url_en": "https://m.ucncn.cn/en/p/northbound-threads-dual-store-digital-products/"
+    },
     {
       "id": "ml-20261223-136",
       "slug": "whatsapp-voice-capture-vertical",

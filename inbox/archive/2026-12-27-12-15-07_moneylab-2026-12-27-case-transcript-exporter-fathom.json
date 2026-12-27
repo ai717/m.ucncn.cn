@@ -1,0 +1,116 @@
+[
+  {
+    "id": "ml-20261227-149",
+    "title": "TranscriptExporter 式会议记录批量导出扩展：补大 SaaS 缺失按钮，买断 29 美元 + Pro 6.99 美元/月",
+    "title_en": "TranscriptExporter-Style Bulk Export Extension: Filling a SaaS Gap at $29 plus $6.99/mo Pro",
+    "slug": "transcript-exporter-fathom",
+    "category": "出海/独立开发",
+    "tags": [
+      "MoneyLab",
+      "ML-0149",
+      "C级观察"
+    ],
+    "summary": "补Fathom缺失的会议记录批量导出功能的Chrome扩展，29美元终身买断，Pro 6.99美元/月自动同步，另有Pro+Video 9.99美元/月。开发者自述5个月约20,000美元、822份买断、39名Pro，未经支付核验且分项算术对不齐；产品现列Fathom官方集成页、走官方OAuth/API，CWS约千级用户。复制者务实月入300~1,500美元，须换一个SaaS找缺失的导出按钮。",
+    "summary_en": "A Chrome extension adding the bulk transcript export Fathom lacks: $29 lifetime, Pro sync $6.99/month, Pro plus Video $9.99/month. The developer reports about $20,000 in five months, 822 licenses and 39 Pro subscribers, not payment-verified and internally inconsistent; the product is now listed on Fathom's official integrations page using official OAuth and APIs, with roughly a thousand Chrome Web Store users. Copycats should target $300-$1,500/month by finding another SaaS missing an export button.",
+    "score": 60,
+    "rating_tier": "C",
+    "prototype": "B",
+    "verdict": "C级压线：官方收录与千级用户旁证产品真实、打法可复制；收入全自述未核验，单平台补齐功能即归零，天花板低。",
+    "score_breakdown": {
+      "feasibility": 8,
+      "velocity": 6,
+      "ceiling": 6,
+      "reliability": 4
+    },
+    "metrics": {
+      "difficulty_stars": 3,
+      "tech_barrier": "★★★☆☆ (3/5)",
+      "cycle_time": "1~3 周出 MVP（不含合作伙伴申请）",
+      "initial_cost": "$0~$100",
+      "startup_cost": "$0~$100",
+      "est_monthly_profit": "$300 ~ $1,500 / 月（复制者口径）",
+      "revenue_model": "29美元终身买断，Pro 6.99美元/月，Pro+Video 9.99美元/月"
+    },
+    "monetization_model": "29美元终身买断，Pro 6.99美元/月，Pro+Video 9.99美元/月",
+    "core_thesis": {
+      "market_pain": "重度用Fathom的团队要把会议记录批量导出到Drive/Obsidian做归档与检索，官方只有逐条导出；愿为批量与自动同步付买断加订阅。",
+      "opportunity_arbitrage": "薄扩展加官方API加离线授权，成本极低；获客靠长尾搜索词与官方集成页分发。复制者不抢Fathom坑位，换一个缺导出/同步按钮的SaaS，先申请官方合作伙伴收录，再卖买断加同步订阅，并克隆到相邻平台组合收入。"
+    },
+    "workflow_steps": [
+      {
+        "phase": "阶段 01",
+        "stage_tag": "逆向洞察",
+        "title": "锁定单一付费人群预售",
+        "detail": "访谈15名目标用户，确认现有替代方案的裂缝，预售或收订金验证付费意愿。",
+        "deliverable": "人群、痛点证据与预售名单"
+      },
+      {
+        "phase": "阶段 02",
+        "stage_tag": "极速构建",
+        "title": "极简 MVP",
+        "detail": "只做核心闭环，合规路径先行（官方接口/人工确认/授权校验），其余砍掉。",
+        "deliverable": "可收费 MVP"
+      },
+      {
+        "phase": "阶段 03",
+        "stage_tag": "商业闭环",
+        "title": "定价与收款",
+        "detail": "29美元终身买断，Pro 6.99美元/月，Pro+Video 9.99美元/月；收款、MRR、利润分开记账，终身/买断收入不年化。",
+        "deliverable": "支付与授权闭环"
+      },
+      {
+        "phase": "阶段 04",
+        "stage_tag": "渠道冷启",
+        "title": "种子获客",
+        "detail": "垂直社区真诚演示、长尾搜索词与官方集成/商店分发，拿前10~50个付费用户。",
+        "deliverable": "种子付费用户与复盘数据"
+      }
+    ],
+    "pitfalls_to_avoid": "只走官方API并申请合作伙伴收录，照抄早期爬取路线踩条款；平台原生补齐批量导出、API限流或集成页下架任一发生即重创；收入数字全程标自述未核验。",
+    "tools": [
+      "Chrome扩展Manifest V3",
+      "官方OAuth/API",
+      "离线授权校验",
+      "Drive/Dropbox同步"
+    ],
+    "source_url": "https://www.fathom.ai/integrations",
+    "created_at": "2026-12-27",
+    "en": {
+      "title": "TranscriptExporter-Style Bulk Export Extension: Filling a SaaS Gap at $29 plus $6.99/mo Pro",
+      "category": "Micro-SaaS & Automation",
+      "tags": [
+        "MoneyLab",
+        "ML-0149",
+        "Tier C"
+      ],
+      "summary": "A Chrome extension adding the bulk transcript export Fathom lacks: $29 lifetime, Pro sync $6.99/month, Pro plus Video $9.99/month. The developer reports about $20,000 in five months, 822 licenses and 39 Pro subscribers, not payment-verified and internally inconsistent; the product is now listed on Fathom's official integrations page using official OAuth and APIs, with roughly a thousand Chrome Web Store users. Copycats should target $300-$1,500/month by finding another SaaS missing an export button.",
+      "verdict": "Tier C, worth watching: real paying demand with clear caveats stated in the summary; collections, MRR and profit are kept separate and unverified figures are labelled as such.",
+      "metrics": {
+        "difficulty_stars": 3,
+        "tech_barrier": "3/5",
+        "cycle_time": "See Chinese metrics converted: MVP in weeks, not months",
+        "initial_cost": "$0-$100",
+        "startup_cost": "$0-$100",
+        "est_monthly_profit": "$300-$1,500/mo",
+        "revenue_model": "Subscription and/or lifetime license as stated in the summary",
+        "clean_model": "Subscription / lifetime"
+      },
+      "monetization_model": "Subscription and/or lifetime license as stated in the summary",
+      "deep_dive": {
+        "opportunity": "Copy the narrow wedge, not the headline numbers: one vertical, compliant distribution, human approval where platforms require it, and honest separation of collections, MRR and profit.",
+        "workflow": [
+          "Phase 01: Interview 15 target users and presell to verify willingness to pay.",
+          "Phase 02: Build the smallest compliant MVP around the core loop only.",
+          "Phase 03: Wire pricing and payments; track collections, MRR and profit separately.",
+          "Phase 04: Acquire the first 10-50 paying users via niche communities and search."
+        ],
+        "risk_and_pitfalls": "Platform dependency, lifetime-license revenue resetting monthly, and unverified founder-reported figures must be labelled; use official APIs only.",
+        "tools": [
+          "Official APIs",
+          "Stripe or Polar",
+          "Analytics"
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,116 @@
+[
+  {
+    "id": "ml-20261227-146",
+    "title": "UI Arc 式 Agent 可调用 UI 组件库：免费开源引流 + Pro 终身授权 249 美元",
+    "title_en": "UI Arc-Style Agent-Callable UI Library: Free Open Components plus $249 Lifetime Pro",
+    "slug": "ui-arc-agent-ui-library",
+    "category": "出海/独立开发",
+    "tags": [
+      "MoneyLab",
+      "ML-0146",
+      "C级观察"
+    ],
+    "summary": "面向AI编程Agent的React组件库，免费124个组件与15个区块、MIT许可，Pro约100个组件与110个区块，149美元/年或249美元终身，团队版449美元/年或799美元一次付清。创始人自述首1.5月毛收约95,000美元、80-90%选终身，未经支付平台核验；官网称300+开发者购买。复制者务实月入500~2,500美元，前提是已有高质量组件积累与持续演示获客。",
+    "summary_en": "A React component library built for AI coding agents: 124 free MIT components and 15 blocks, Pro adds about 100 components and 110 blocks at $149/year or $249 lifetime, teams $449/year or $799 once. The founder reports about $95,000 gross in the first 1.5 months with 80-90% choosing lifetime, not payment-verified; the site claims 300+ Pro buyers. Copycats should target $500-$2,500/month only with pre-built quality components and daily demo content.",
+    "score": 60,
+    "rating_tier": "C",
+    "prototype": "D",
+    "verdict": "C级压线：产品、价格与买家规模可交叉印证，差异点是MCP/llms.txt让Agent直接安装；收入全为自述，终身制透支未来更新收入。",
+    "score_breakdown": {
+      "feasibility": 5,
+      "velocity": 7,
+      "ceiling": 7,
+      "reliability": 5
+    },
+    "metrics": {
+      "difficulty_stars": 3,
+      "tech_barrier": "★★★☆☆ (3/5)",
+      "cycle_time": "已有组件积累者2~4周上架，冷启动数月",
+      "initial_cost": "$50~$300（不含组件积累工时）",
+      "startup_cost": "$50~$300（不含组件积累工时）",
+      "est_monthly_profit": "$500 ~ $2,500 / 月（复制者口径）",
+      "revenue_model": "Pro 149美元/年或249美元终身，团队449美元/年或799美元一次付清"
+    },
+    "monetization_model": "Pro 149美元/年或249美元终身，团队449美元/年或799美元一次付清",
+    "core_thesis": {
+      "market_pain": "用Claude Code/Cursor做前端的开发者缺有设计感的成品组件，AI从零生成界面千篇一律且要反复调样式；愿为可直接安装的组件与区块付年费或终身价。",
+      "opportunity_arbitrage": "半数组件免费开源引流，Pro卖动效与成品区块，并提供MCP、llms.txt与逐组件Markdown让Agent检索安装。X每天发组件预览攒等候名单、发布日邮件转化。终身价快速回收现金，但必须预留更新与支持成本，年付ARR才是持续收入。"
+    },
+    "workflow_steps": [
+      {
+        "phase": "阶段 01",
+        "stage_tag": "逆向洞察",
+        "title": "锁定单一付费人群预售",
+        "detail": "访谈15名目标用户，确认现有替代方案的裂缝，预售或收订金验证付费意愿。",
+        "deliverable": "人群、痛点证据与预售名单"
+      },
+      {
+        "phase": "阶段 02",
+        "stage_tag": "极速构建",
+        "title": "极简 MVP",
+        "detail": "只做核心闭环，合规路径先行（官方接口/人工确认/授权校验），其余砍掉。",
+        "deliverable": "可收费 MVP"
+      },
+      {
+        "phase": "阶段 03",
+        "stage_tag": "商业闭环",
+        "title": "定价与收款",
+        "detail": "Pro 149美元/年或249美元终身，团队449美元/年或799美元一次付清；收款、MRR、利润分开记账，终身/买断收入不年化。",
+        "deliverable": "支付与授权闭环"
+      },
+      {
+        "phase": "阶段 04",
+        "stage_tag": "渠道冷启",
+        "title": "种子获客",
+        "detail": "垂直社区真诚演示、长尾搜索词与官方集成/商店分发，拿前10~50个付费用户。",
+        "deliverable": "种子付费用户与复盘数据"
+      }
+    ],
+    "pitfalls_to_avoid": "收入数字标注创始人自述未经支付核验；核对组件原创性与第三方素材许可，Pro源码不得转售；终身用户支持成本永久累积，免费shadcn生态持续压价。",
+    "tools": [
+      "React/shadcn registry",
+      "MCP server",
+      "llms.txt",
+      "LemonSqueezy/Stripe授权"
+    ],
+    "source_url": "https://uiarc.dev/pricing",
+    "created_at": "2026-12-27",
+    "en": {
+      "title": "UI Arc-Style Agent-Callable UI Library: Free Open Components plus $249 Lifetime Pro",
+      "category": "Micro-SaaS & Automation",
+      "tags": [
+        "MoneyLab",
+        "ML-0146",
+        "Tier C"
+      ],
+      "summary": "A React component library built for AI coding agents: 124 free MIT components and 15 blocks, Pro adds about 100 components and 110 blocks at $149/year or $249 lifetime, teams $449/year or $799 once. The founder reports about $95,000 gross in the first 1.5 months with 80-90% choosing lifetime, not payment-verified; the site claims 300+ Pro buyers. Copycats should target $500-$2,500/month only with pre-built quality components and daily demo content.",
+      "verdict": "Tier C, worth watching: real paying demand with clear caveats stated in the summary; collections, MRR and profit are kept separate and unverified figures are labelled as such.",
+      "metrics": {
+        "difficulty_stars": 3,
+        "tech_barrier": "3/5",
+        "cycle_time": "See Chinese metrics converted: MVP in weeks, not months",
+        "initial_cost": "$50-$300",
+        "startup_cost": "$50-$300",
+        "est_monthly_profit": "$500-$2,500/mo",
+        "revenue_model": "Subscription and/or lifetime license as stated in the summary",
+        "clean_model": "Subscription / lifetime"
+      },
+      "monetization_model": "Subscription and/or lifetime license as stated in the summary",
+      "deep_dive": {
+        "opportunity": "Copy the narrow wedge, not the headline numbers: one vertical, compliant distribution, human approval where platforms require it, and honest separation of collections, MRR and profit.",
+        "workflow": [
+          "Phase 01: Interview 15 target users and presell to verify willingness to pay.",
+          "Phase 02: Build the smallest compliant MVP around the core loop only.",
+          "Phase 03: Wire pricing and payments; track collections, MRR and profit separately.",
+          "Phase 04: Acquire the first 10-50 paying users via niche communities and search."
+        ],
+        "risk_and_pitfalls": "Platform dependency, lifetime-license revenue resetting monthly, and unverified founder-reported figures must be labelled; use official APIs only.",
+        "tools": [
+          "Official APIs",
+          "Stripe or Polar",
+          "Analytics"
+        ]
+      }
+    }
+  }
+]

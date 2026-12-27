@@ -1,0 +1,116 @@
+[
+  {
+    "id": "ml-20261227-148",
+    "title": "OrionEdits 式本地视频剪辑 MCP：Agent 下指令、本地 FFmpeg 执行，终身授权 99 美元",
+    "title_en": "OrionEdits-Style Local Video MCP: Agent Commands, Local FFmpeg Rendering, $99 Lifetime",
+    "slug": "orion-edits-agent-video-mcp",
+    "category": "出海/独立开发",
+    "tags": [
+      "MoneyLab",
+      "ML-0148",
+      "C级观察"
+    ],
+    "summary": "连接Claude Code/Codex等AI Agent的本地视频剪辑插件，素材不上传，终身99美元（区域价29美元）、29美元/月或99美元/年。TrustMRR经Dodo/Razorpay核验：2026-12-13累计30,116美元、MRR仅174美元/11订阅；12-23累计50,615美元、MRR 551美元/19订阅，收入绝大部分是一次性终身授权且周增速已回落。复制者务实月入500~2,500美元，须持续获新客。",
+    "summary_en": "A local video-editing MCP for Claude Code, Codex and other agents; footage never uploads. Lifetime $99 (regional $29), or $29/month and $99/year. TrustMRR via Dodo and Razorpay verified $30,116 cumulative with only $174 MRR across 11 subscriptions on 2026-12-13, rising to $50,615 cumulative and $551 MRR across 19 subscriptions by 2026-12-23; most revenue is one-off lifetime sales and weekly growth is cooling. Copycats should target $500-$2,500/month and must keep acquiring new buyers.",
+    "score": 63,
+    "rating_tier": "C",
+    "prototype": "B",
+    "verdict": "C级值得观察：支付核验的真金白银、本地运行无服务器成本、多宿主分散；但终身制每月归零、FFmpeg方案易仿、平台原生补齐风险高。",
+    "score_breakdown": {
+      "feasibility": 6,
+      "velocity": 7,
+      "ceiling": 7,
+      "reliability": 5
+    },
+    "metrics": {
+      "difficulty_stars": 3,
+      "tech_barrier": "★★★☆☆ (3/5)",
+      "cycle_time": "3~6 周出可用 MVP",
+      "initial_cost": "$100~$500",
+      "startup_cost": "$100~$500",
+      "est_monthly_profit": "$500 ~ $2,500 / 月（复制者口径）",
+      "revenue_model": "终身99美元（区域价29美元），29美元/月或99美元/年"
+    },
+    "monetization_model": "终身99美元（区域价29美元），29美元/月或99美元/年",
+    "core_thesis": {
+      "market_pain": "短视频创作者想让AI Agent剪片，又不愿把素材上传云端、按分钟付渲染费；现有云剪辑贵且慢，手动剪辑耗时。愿为本地便利付一次性授权。",
+      "opportunity_arbitrage": "MCP把Agent指令翻译成本地FFmpeg管线与可编辑时间线，阶梯早鸟价加前后对比演示冷启动，同时挂多个Agent宿主不押单一平台。无服务器成本毛利高，但终身收入每月归零，靠持续演示与新技能包获客。"
+    },
+    "workflow_steps": [
+      {
+        "phase": "阶段 01",
+        "stage_tag": "逆向洞察",
+        "title": "锁定单一付费人群预售",
+        "detail": "访谈15名目标用户，确认现有替代方案的裂缝，预售或收订金验证付费意愿。",
+        "deliverable": "人群、痛点证据与预售名单"
+      },
+      {
+        "phase": "阶段 02",
+        "stage_tag": "极速构建",
+        "title": "极简 MVP",
+        "detail": "只做核心闭环，合规路径先行（官方接口/人工确认/授权校验），其余砍掉。",
+        "deliverable": "可收费 MVP"
+      },
+      {
+        "phase": "阶段 03",
+        "stage_tag": "商业闭环",
+        "title": "定价与收款",
+        "detail": "终身99美元（区域价29美元），29美元/月或99美元/年；收款、MRR、利润分开记账，终身/买断收入不年化。",
+        "deliverable": "支付与授权闭环"
+      },
+      {
+        "phase": "阶段 04",
+        "stage_tag": "渠道冷启",
+        "title": "种子获客",
+        "detail": "垂直社区真诚演示、长尾搜索词与官方集成/商店分发，拿前10~50个付费用户。",
+        "deliverable": "种子付费用户与复盘数据"
+      }
+    ],
+    "pitfalls_to_avoid": "终身授权每月归零、支持成本累积；依赖各Agent的MCP规则，原生视频功能可能吞掉价值；Windows签名、跨平台兼容与退款政策须提前处理。",
+    "tools": [
+      "MCP协议",
+      "FFmpeg",
+      "桌面编辑器",
+      "Dodo/Razorpay收款"
+    ],
+    "source_url": "https://orionedits.com/",
+    "created_at": "2026-12-27",
+    "en": {
+      "title": "OrionEdits-Style Local Video MCP: Agent Commands, Local FFmpeg Rendering, $99 Lifetime",
+      "category": "Micro-SaaS & Automation",
+      "tags": [
+        "MoneyLab",
+        "ML-0148",
+        "Tier C"
+      ],
+      "summary": "A local video-editing MCP for Claude Code, Codex and other agents; footage never uploads. Lifetime $99 (regional $29), or $29/month and $99/year. TrustMRR via Dodo and Razorpay verified $30,116 cumulative with only $174 MRR across 11 subscriptions on 2026-12-13, rising to $50,615 cumulative and $551 MRR across 19 subscriptions by 2026-12-23; most revenue is one-off lifetime sales and weekly growth is cooling. Copycats should target $500-$2,500/month and must keep acquiring new buyers.",
+      "verdict": "Tier C, worth watching: real paying demand with clear caveats stated in the summary; collections, MRR and profit are kept separate and unverified figures are labelled as such.",
+      "metrics": {
+        "difficulty_stars": 3,
+        "tech_barrier": "3/5",
+        "cycle_time": "See Chinese metrics converted: MVP in weeks, not months",
+        "initial_cost": "$100-$500",
+        "startup_cost": "$100-$500",
+        "est_monthly_profit": "$500-$2,500/mo",
+        "revenue_model": "Subscription and/or lifetime license as stated in the summary",
+        "clean_model": "Subscription / lifetime"
+      },
+      "monetization_model": "Subscription and/or lifetime license as stated in the summary",
+      "deep_dive": {
+        "opportunity": "Copy the narrow wedge, not the headline numbers: one vertical, compliant distribution, human approval where platforms require it, and honest separation of collections, MRR and profit.",
+        "workflow": [
+          "Phase 01: Interview 15 target users and presell to verify willingness to pay.",
+          "Phase 02: Build the smallest compliant MVP around the core loop only.",
+          "Phase 03: Wire pricing and payments; track collections, MRR and profit separately.",
+          "Phase 04: Acquire the first 10-50 paying users via niche communities and search."
+        ],
+        "risk_and_pitfalls": "Platform dependency, lifetime-license revenue resetting monthly, and unverified founder-reported figures must be labelled; use official APIs only.",
+        "tools": [
+          "Official APIs",
+          "Stripe or Polar",
+          "Analytics"
+        ]
+      }
+    }
+  }
+]

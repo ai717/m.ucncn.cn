@@ -1,0 +1,125 @@
+[
+  {
+    "id": "ml-20261225-140",
+    "title": "Northbound 式 Threads 双账号引流双店数字产品：Gumroad 卖 47 美元单品、Stan 卖 147 美元捆绑包，邮件名单兜底",
+    "title_en": "Northbound-Style Threads Dual-Account, Dual-Store Digital Products: $47 Singles on Gumroad, $147 Bundles on Stan, Email List as Backstop",
+    "slug": "northbound-threads-dual-store-digital-products",
+    "category": "国内虚拟电商",
+    "tags": [
+      "Threads引流",
+      "数字产品",
+      "Gumroad",
+      "Stan捆绑包",
+      "邮件名单"
+    ],
+    "summary": "两个无脸 Threads 账号每天各发 4 条帖引流，Gumroad 卖 19~47 美元单品（模板/提示词包/Claude 工作流包），Stan 卖约 147 美元高价捆绑包，免费案例研究换邮件名单兜底，不投广告。对标 Northbound Publishing 全部为作者自述、无第三方支付核验：2026-11 Gumroad 12,596 美元（275 单）+ Stan 22,460 美元，成本约 3,100 美元税前；但 2026-10 Stan 曾达 73,496 美元、Gumroad 24,158 美元，单月腰斩，波动极大；前期约 15 个月零收入、2024 年约 50 小时/周。复制者务实月入 800~3,000 美元，且须先熬数月日更。",
+    "summary_en": "Two faceless Threads accounts post four times a day each; Gumroad sells $19-$47 singles (templates, prompt packs, Claude workflow kits), Stan sells roughly $147 bundles, and a free case study builds an email list as backstop, with no ads. Benchmark Northbound Publishing is entirely author-reported with no third-party payment verification: November 2026 Gumroad $12,596 (275 sales) plus Stan $22,460, about $3,100 pre-tax costs; but October 2026 Stan hit $73,496 and Gumroad $24,158, so revenue halved in a month. It also took about 15 months of zero income and roughly 50 hours a week in 2024. Copycats should target $800-$3,000/month after months of daily posting.",
+    "score": 60,
+    "rating_tier": "C",
+    "prototype": "D",
+    "verdict": "C 级值得观察（压线）：双店客单结构与邮件名单兜底是真差异，不是又一个模板店；但收入全自述无支付核验、Threads 单渠道波动单月腰斩、见效以月计且日更强度高。只适合能坚持日更数月的人，先做一个垂类单品验证再上捆绑包，绝不许诺收入。",
+    "score_breakdown": {
+      "feasibility": 7,
+      "velocity": 5,
+      "ceiling": 7,
+      "reliability": 5
+    },
+    "metrics": {
+      "difficulty_stars": 2,
+      "tech_barrier": "★★☆☆☆ (2/5)",
+      "cycle_time": "2~6 周出首个单品，数月见稳定收入",
+      "initial_cost": "$100~$300（Stan/Gumroad/排期与模型工具）",
+      "startup_cost": "$100~$300",
+      "est_monthly_profit": "$800 ~ $3,000 / 月（复制者口径，对标自述高点不可照搬）",
+      "revenue_model": "Gumroad 单品 19~47 美元 + Stan 捆绑包约 147 美元 + 19 美元加购"
+    },
+    "monetization_model": "Gumroad 单品 19~47 美元 + Stan 捆绑包约 147 美元 + 19 美元加购",
+    "core_thesis": {
+      "market_pain": "自由职业者与独立创作者缺的不是又一份通用模板，而是能直接套用的具体工作流：追逾期发票、写报价、拒绝加活、把混乱通话整理成需求文档。对标 47 美元自由职业提示词包（140 条提示词）约 7 个月卖 256 份、11,891 美元（作者自述），证明具体场景的提示词/工作流有人付费。与库内 gumroad-micro-pdf（3~19 美元小 PDF）和 etsy-notion-template（Etsy 搜索流量）不同，本案核心不是产品本身，而是 Threads 双账号日更引流 + 双店客单分层 + 邮件名单兜底的获客与变现结构。",
+      "opportunity_arbitrage": "单品店负责低门槛成交与口碑（47 美元、半价码换回复互动），捆绑店负责高客单（约 147 美元、每访客约 17 美元自述），免费案例研究卡在商店第二位换邮箱，帖子停更时名单仍能出单（作者自述黑五停更日 Stan 仍卖 4,284 美元）。复制者只切一个垂类（如自由职业者、房产经纪、健身教练），先用两周帖子验证问题再做单品，卖出后再组捆绑包；收入数字全自述，必须按波动腰斩做预算。"
+    },
+    "workflow_steps": [
+      {
+        "phase": "阶段 01",
+        "stage_tag": "逆向洞察",
+        "title": "切一个垂类并先发两周问题帖",
+        "detail": "选一个有具体付费痛点的垂类，在 Threads 每天发该人群的真实问题与小解法，记录回复与收藏；没有真实回复就不做产品。",
+        "deliverable": "垂类、问题清单与两周帖子数据"
+      },
+      {
+        "phase": "阶段 02",
+        "stage_tag": "极速构建",
+        "title": "47 美元单品先行",
+        "detail": "把最痛的一个工作流做成 Notion/文档单品（模板+提示词+示例），先免费给 5 名回复过帖子的人试用改版，再上 Gumroad 定价 19~47 美元。",
+        "deliverable": "可售单品与首批试用反馈"
+      },
+      {
+        "phase": "阶段 03",
+        "stage_tag": "商业闭环",
+        "title": "双店分层与邮件名单",
+        "detail": "单品卖出 30 份后再组 Stan 捆绑包（约单品 3 倍价、含示例集加购 19 美元），商店第二卡放免费案例研究换邮箱，设 5 封 10 天的欢迎邮件序列。",
+        "deliverable": "Gumroad 单品店、Stan 捆绑店与邮件序列"
+      },
+      {
+        "phase": "阶段 04",
+        "stage_tag": "渠道冷启",
+        "title": "双账号日更与波动预算",
+        "detail": "两个账号各有角色圣经与事实文件防 AI 编数，排期工具发布但每周人工核连接状态；按最差月收入做现金预算，名单占比逐月提升。",
+        "deliverable": "日更系统、名单增长与波动预算表"
+      }
+    ],
+    "pitfalls_to_avoid": "收入全自述：对标无 TrustMRR 或支付核验，12,596+22,460 美元只能当作者口径，绝不对外许诺复制收入。波动：2026-10 到 11 月 Stan 73,496→22,460 美元、Gumroad 24,158→12,596 美元，单月腰斩是常态预算前提。见效慢：前期约 15 个月零收入、2024 年约 50 小时/周、现在双账号各 4 条/天，撑不住日更就别开始。平台单点：几乎全部流量来自 Threads，算法、账号或排期连接断裂即断流（作者自述 Buffer 连接过期致黑五停更），邮件名单必须从第一天建。割韭菜边界：卖具体工作流工具可以，卖教人靠卖课赚钱的捆绑包会触发合规与口碑风险，案例研究只写真实数字与失败。提示词同质化：通用提示词包已被 AI 原生功能覆盖，只做垂类具体场景并持续更新示例。",
+    "tools": [
+      "Threads 双账号",
+      "Gumroad 单品店",
+      "Stan 捆绑店",
+      "Buffer 排期",
+      "Claude 工作流",
+      "邮件名单序列"
+    ],
+    "source_url": "https://medium.com/@northboundpublishing/how-much-do-digital-products-really-make-i-went-from-376-to-12-596-a-month-fce19abe1d9c",
+    "created_at": "2026-12-25",
+    "en": {
+      "title": "Northbound-Style Threads Dual-Store Digital Products: $47 Singles, $147 Bundles, Email Backstop",
+      "category": "Pure Digital Assets",
+      "tags": [
+        "Threads traffic",
+        "Digital products",
+        "Gumroad",
+        "Stan bundles",
+        "Email list"
+      ],
+      "summary": "Two faceless Threads accounts post four times a day each; Gumroad sells $19-$47 singles, Stan sells roughly $147 bundles, and a free case study builds an email list, with no ads. The benchmark is author-reported only, with no payment verification: November 2026 Gumroad $12,596 (275 sales) plus Stan $22,460, after October highs of $24,158 and $73,496, so monthly revenue can halve. Target $800-$3,000/month as a copycat after months of daily posting.",
+      "verdict": "Tier C, borderline: the dual-store price ladder plus email backstop is a real difference from another template shop, but revenue is unverified, Threads is a single volatile channel, and results take months of heavy daily posting. Validate one niche single first; never promise income.",
+      "metrics": {
+        "difficulty_stars": 2,
+        "tech_barrier": "★★☆☆☆ (2/5)",
+        "cycle_time": "2-6 weeks to first single, months to stable revenue",
+        "initial_cost": "$100-$300",
+        "startup_cost": "$100-$300",
+        "est_monthly_profit": "$800-$3,000 / mo (copycat range)",
+        "revenue_model": "Gumroad singles $19-$47 + Stan bundles about $147 + $19 add-on",
+        "clean_model": "Digital product dual store"
+      },
+      "monetization_model": "Gumroad singles $19-$47 + Stan bundles about $147 + $19 add-on",
+      "deep_dive": {
+        "opportunity": "Freelancers pay for concrete workflows, not generic templates: the benchmark $47 freelancer prompt pack reportedly sold 256 copies for $11,891 over about seven months. The transferable asset is the structure, not the product: daily Threads posts feed a low-ticket Gumroad store for volume and a Stan bundle store for high ticket, while a free case study converts browsers into an email list that still sells when posting stops. Pick one niche, validate with two weeks of problem posts, ship one single, and only then build the bundle. Budget for revenue halving month to month.",
+        "workflow": [
+          "Phase 01: Pick one niche with a concrete paid pain; post its real problems on Threads daily for two weeks and log replies and saves before building anything.",
+          "Phase 02: Turn the sharpest workflow into a $19-$47 Notion or document single; give it free to five people who replied, revise, then list on Gumroad.",
+          "Phase 03: After 30 single sales, build a Stan bundle at roughly 3x the single price with a $19 example-set add-on; put a free case study second on the store page and run a five-email, ten-day welcome sequence.",
+          "Phase 04: Run two accounts with separate voice bibles and fact files so AI drafting cannot invent numbers; check scheduler connections weekly and budget cash on the worst month."
+        ],
+        "risk_and_pitfalls": "All benchmark revenue is author-reported with no TrustMRR or payment verification; never promise copycat income. Volatility is severe: Stan fell from $73,496 in October 2026 to $22,460 in November and Gumroad from $24,158 to $12,596. It took about 15 months of zero income and roughly 50 hours a week in 2024, and now four posts a day per account. Nearly all traffic is Threads, so algorithm, account or scheduler failures cut revenue; build the email list from day one. Sell concrete workflow tools, not teach-others-to-sell-courses bundles. Generic prompt packs are being absorbed by native AI features; stay niche and keep examples current.",
+        "tools": [
+          "Two Threads accounts",
+          "Gumroad store",
+          "Stan store",
+          "Buffer scheduling",
+          "Claude workflows",
+          "Email sequence"
+        ]
+      }
+    }
+  }
+]

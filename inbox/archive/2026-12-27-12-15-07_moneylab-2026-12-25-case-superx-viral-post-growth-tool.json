@@ -1,0 +1,125 @@
+[
+  {
+    "id": "ml-20261225-142",
+    "title": "SuperX 式 X 爆款帖拆解增长工具：同赛道爆款库 + 本人语气改写 + 排期，49 美元/月起（合规版不做未授权自动私信）",
+    "title_en": "SuperX-Style X Viral-Post Growth Tool: Niche Viral Library, Voice-Matched Drafting and Scheduling from $49/mo, Without Unsolicited Auto-DMs",
+    "slug": "superx-viral-post-growth-tool",
+    "category": "出海/独立开发",
+    "tags": [
+      "X增长工具",
+      "爆款帖拆解",
+      "AI改写",
+      "排期发布",
+      "创作者订阅"
+    ],
+    "summary": "帮 X 创作者找同赛道爆款帖、拆解结构、按本人语气生成自己的版本并排期发布，订阅制。对标 SuperX 创始人自述 2025-07 上线首日 MRR 1,000 美元、访谈时约 23,000 美元/约 650 客户；但 TrustMRR/Stripe 核验读数（2026-11-26，经 Solo100K 转引）为 MRR 16,948 美元、402 个活跃订阅、近 30 天 14,709 美元且环比降 25%、累计 275,053 美元，收入以核验口径为准。现价 Pro/Advanced 49 美元/月（Advanced 标价 99 美元）、Ultra 199 美元/月，X API 成本自述 2,000~3,000 美元/月为最大成本。复制者务实月入 1,000~4,000 美元，且必须砍掉未授权自动私信/自动回复。",
+    "summary_en": "Helps X creators find viral posts in their niche, break down why they worked, draft their own version in their voice, and schedule it, on subscription. Founder claims say $1,000 MRR on launch day in July 2025 and about $23,000 MRR with about 650 customers at interview; TrustMRR/Stripe-verified figures (2026-11-26 via Solo100K) are lower: $16,948 MRR, 402 active subscriptions, $14,709 in 30 days down 25%, $275,053 lifetime, and verified figures govern. Current pricing is $49/month Pro/Advanced (Advanced list $99) and $199 Ultra, with X API cost self-reported at $2,000-$3,000/month. Copycats should target $1,000-$4,000/month and must drop unsolicited auto-DMs and auto-replies.",
+    "score": 60,
+    "rating_tier": "C",
+    "prototype": "C",
+    "verdict": "C 级值得观察（压线）：付费需求与核验收入真实、同赛道爆款库是差异点；但 X API 成本与政策单点依赖重、创始人自有受众冷启动不可复制、自动私信类功能踩 X 自动化规则。只做合规版：爆款拆解+本人语气草稿+人工确认排期，先预售验证再买 API 额度。",
+    "score_breakdown": {
+      "feasibility": 5,
+      "velocity": 6,
+      "ceiling": 8,
+      "reliability": 5
+    },
+    "metrics": {
+      "difficulty_stars": 4,
+      "tech_barrier": "★★★★☆ (4/5)",
+      "cycle_time": "4~8 周出合规 MVP（不含 API 审批等待）",
+      "initial_cost": "$500~$3,000（X API 额度为大头，先预售再投入）",
+      "startup_cost": "$500~$3,000",
+      "est_monthly_profit": "$1,000 ~ $4,000 / 月（复制者口径，扣 API 与模型成本前）",
+      "revenue_model": "订阅 49 美元/月起，Ultra 199 美元/月，7 天试用"
+    },
+    "monetization_model": "订阅 49 美元/月起，Ultra 199 美元/月，7 天试用",
+    "core_thesis": {
+      "market_pain": "靠 X 获客的独立开发者与创作者每天要发帖，却不知道同赛道什么结构能爆、自己该怎么写：手动刷信息流找爆款耗时，通用 AI 写出来千篇一律，排期工具又不解决选题。与库内 marky-author-social-posts（作者模板帖）和 post-bridge（多平台发布）不同，本案卖的是同赛道爆款证据库 + 结构拆解 + 本人语气改写，客群是把 X 当获客渠道且已在赚钱的人，49 美元/月相对其获客价值可接受。",
+      "opportunity_arbitrage": "把公开爆款帖做成语义可检索的库（对标宣称 1,000 万+帖、向量检索找相似爆款），用户选一条爆款，工具拆钩子/结构/证据，再用其历史帖语气生成草稿并排期到粉丝活跃时段。复制者不拼全量库，切一个赛道（如独立开发、跨境电商、健身教练）做深库与拆解，先用人工精选库预售 20 个名额验证，再投入 X API 额度；自动私信、自动回复、批量私信一律不做，只保留用户明确授权且可退订的互动提醒。"
+    },
+    "workflow_steps": [
+      {
+        "phase": "阶段 01",
+        "stage_tag": "逆向洞察",
+        "title": "切一个赛道预售验证",
+        "detail": "选一个靠 X 获客且有付费能力的赛道，访谈 15 名创作者，人工精选 200 条同赛道爆款做拆解样例，预售 20 个创始名额收订金。",
+        "deliverable": "赛道、爆款样例库与预售订金"
+      },
+      {
+        "phase": "阶段 02",
+        "stage_tag": "极速构建",
+        "title": "合规 MVP：拆解+草稿+排期",
+        "detail": "官方 X API 拉取公开帖与指标，向量检索相似爆款，结构拆解与本人语气草稿生成，发布必须用户逐条确认；不接自动私信与自动回复。",
+        "deliverable": "可收费的合规 MVP"
+      },
+      {
+        "phase": "阶段 03",
+        "stage_tag": "商业闭环",
+        "title": "49 美元订阅与成本闸门",
+        "detail": "49 美元/月含额度上限（拆解次数、草稿数、排期数），API 与模型成本按用户计量，超额降级排队；7 天试用绑卡，试用转化与流失周度复盘。",
+        "deliverable": "订阅、额度与成本计量闭环"
+      },
+      {
+        "phase": "阶段 04",
+        "stage_tag": "渠道冷启",
+        "title": "用工具本身做内容获客",
+        "detail": "创始人每天用工具拆一条同赛道爆款公开发帖演示（注明数据来源、不搬运原文冒充原创），目标客户就是看帖的人；补联盟与创作者社群渠道降低单点依赖。",
+        "deliverable": "内容获客基线与首批付费创作者"
+      }
+    ],
+    "pitfalls_to_avoid": "平台单点：X API 定价、额度与自动化规则一变全盘受影响，API 成本自述 2,000~3,000 美元/月，预售不成立绝不先买大额度。合规红线：X 只允许给明确同意联系的人发自动私信/回复且须易退订，AI 回复机器人需 X 事先书面批准，未授权批量私信、关键词自动回复、刷互动一律不做，用户账号被封的责任在工具方口碑上。收入口径：创始人自述 23,000 美元 MRR/650 客户与 TrustMRR 核验 16,948 美元/402 订阅对不上，以核验为准且近 30 天环比降 25%，别按高点做预算。获客不可复制：对标靠两位创始人自有 X 受众冷启动，复制者无受众时见效慢得多。内容同质化：拆爆款生成版本若只是换词搬运，既伤账号权重也涉抄袭，草稿必须加入用户自己的数据、经历与观点并人工确认。竞品：Typefully 等排期工具 19 美元/月起，差异只能靠赛道爆款库深度，不能拼排期功能。",
+    "tools": [
+      "X 官方 API",
+      "向量检索",
+      "LLM 语气改写",
+      "Stripe 订阅",
+      "排期发布",
+      "Chrome 插件"
+    ],
+    "source_url": "https://www.indiehackers.com/post/hitting-23k-mrr-in-six-months-after-five-failures-4d64o9ev4AXXhX9ogHQQ",
+    "created_at": "2026-12-25",
+    "en": {
+      "title": "SuperX-Style X Viral-Post Growth Tool: Niche Library, Voice Drafting, Scheduling from $49/mo",
+      "category": "Micro-SaaS & Automation",
+      "tags": [
+        "X growth tool",
+        "Viral post breakdown",
+        "AI drafting",
+        "Scheduling",
+        "Creator subscription"
+      ],
+      "summary": "Finds viral posts in a creator's niche, breaks down their structure, drafts the user's own version in their voice, and schedules it. Founder claims of about $23,000 MRR and 650 customers exceed TrustMRR/Stripe-verified figures of $16,948 MRR, 402 active subscriptions, $14,709 in 30 days down 25%, and $275,053 lifetime (2026-11-26 via Solo100K); verified figures govern. Pricing is $49/month and up, X API cost is self-reported at $2,000-$3,000/month. Target $1,000-$4,000/month as a copycat, without unsolicited auto-DMs or auto-replies.",
+      "verdict": "Tier C, borderline: paid demand and verified revenue are real and the niche viral library differentiates, but X API cost and policy are a single point of failure, the founders' own audience cold start does not copy, and auto-DM features breach X automation rules. Build only the compliant version and pre-sell before buying API quota.",
+      "metrics": {
+        "difficulty_stars": 4,
+        "tech_barrier": "★★★★☆ (4/5)",
+        "cycle_time": "4-8 weeks to compliant MVP",
+        "initial_cost": "$500-$3,000, mostly X API quota",
+        "startup_cost": "$500-$3,000",
+        "est_monthly_profit": "$1,000-$4,000 / mo before API and model costs",
+        "revenue_model": "Subscription from $49/mo, Ultra $199/mo, 7-day trial",
+        "clean_model": "Creator SaaS subscription"
+      },
+      "monetization_model": "Subscription from $49/mo, Ultra $199/mo, 7-day trial",
+      "deep_dive": {
+        "opportunity": "Creators who acquire customers on X must post daily yet cannot see which structures work in their niche; manual feed scrolling is slow, generic AI sounds alike, and schedulers do not solve topic choice. The benchmark turns public viral posts into a semantically searchable library, breaks down hook and structure, and drafts in the user's own voice for peak-time scheduling. A copycat should not chase a ten-million-post library: go deep in one niche, pre-sell twenty founder seats with a hand-curated library, and only then spend on X API quota. Unsolicited auto-DMs, auto-replies and bulk messaging are excluded by design.",
+        "workflow": [
+          "Phase 01: Pick one niche that monetizes on X, interview fifteen creators, hand-curate 200 viral posts with breakdowns, and pre-sell twenty founder seats with deposits.",
+          "Phase 02: Ship the compliant MVP on the official X API: public post metrics, vector search for similar viral posts, structure breakdown, voice-matched drafts, and scheduling only after per-post user confirmation.",
+          "Phase 03: Price from $49/month with hard quotas on breakdowns, drafts and scheduled posts; meter API and model cost per user and review trial conversion and churn weekly.",
+          "Phase 04: Acquire by publicly breaking down one niche viral post a day with the tool itself, crediting sources and never passing off copied text as original; add affiliates and creator communities."
+        ],
+        "risk_and_pitfalls": "Single-platform risk dominates: X API pricing, quota and automation rules can change under you, and API cost is self-reported at $2,000-$3,000/month, so never buy large quota before pre-sales. X allows automated DMs and replies only to people who clearly opted in, with easy opt-out; AI reply bots need prior written approval. Unsolicited bulk DMs, keyword auto-replies and engagement manipulation are out. Founder-claimed $23,000 MRR and 650 customers exceed verified $16,948 MRR and 402 subscriptions, with 30-day revenue down 25%; budget on verified figures. The founders cold-started from their own X audience, which a copycat may not have. Drafts must add the user's own data and views, not reworded copies. Schedulers start near $19/month, so differentiation must come from niche library depth.",
+        "tools": [
+          "Official X API",
+          "Vector search",
+          "LLM voice drafting",
+          "Stripe subscriptions",
+          "Scheduled publishing",
+          "Chrome extension"
+        ]
+      }
+    }
+  }
+]

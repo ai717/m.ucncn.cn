@@ -1,5 +1,707 @@
 [
   {
+    "id": "ml-20261227-146",
+    "title": "UI Arc 式 Agent 可调用 UI 组件库：免费开源引流 + Pro 终身授权 249 美元",
+    "title_en": "UI Arc-Style Agent-Callable UI Library: Free Open Components plus $249 Lifetime Pro",
+    "slug": "ui-arc-agent-ui-library",
+    "category": "出海/独立开发",
+    "tags": [
+      "MoneyLab",
+      "ML-0146",
+      "C级观察"
+    ],
+    "summary": "面向AI编程Agent的React组件库，免费124个组件与15个区块、MIT许可，Pro约100个组件与110个区块，149美元/年或249美元终身，团队版449美元/年或799美元一次付清。创始人自述首1.5月毛收约95,000美元、80-90%选终身，未经支付平台核验；官网称300+开发者购买。复制者务实月入500~2,500美元，前提是已有高质量组件积累与持续演示获客。",
+    "summary_en": "A React component library built for AI coding agents: 124 free MIT components and 15 blocks, Pro adds about 100 components and 110 blocks at $149/year or $249 lifetime, teams $449/year or $799 once. The founder reports about $95,000 gross in the first 1.5 months with 80-90% choosing lifetime, not payment-verified; the site claims 300+ Pro buyers. Copycats should target $500-$2,500/month only with pre-built quality components and daily demo content.",
+    "score": 60,
+    "rating_tier": "C",
+    "prototype": "D",
+    "verdict": "C级压线：产品、价格与买家规模可交叉印证，差异点是MCP/llms.txt让Agent直接安装；收入全为自述，终身制透支未来更新收入。",
+    "score_breakdown": {
+      "feasibility": 5,
+      "velocity": 7,
+      "ceiling": 7,
+      "reliability": 5
+    },
+    "metrics": {
+      "difficulty_stars": 3,
+      "tech_barrier": "★★★☆☆ (3/5)",
+      "cycle_time": "已有组件积累者2~4周上架，冷启动数月",
+      "initial_cost": "$50~$300（不含组件积累工时）",
+      "startup_cost": "$50~$300（不含组件积累工时）",
+      "est_monthly_profit": "$500 ~ $2,500 / 月（复制者口径）",
+      "revenue_model": "Pro 149美元/年或249美元终身，团队449美元/年或799美元一次付清"
+    },
+    "monetization_model": "Pro 149美元/年或249美元终身，团队449美元/年或799美元一次付清",
+    "core_thesis": {
+      "market_pain": "用Claude Code/Cursor做前端的开发者缺有设计感的成品组件，AI从零生成界面千篇一律且要反复调样式；愿为可直接安装的组件与区块付年费或终身价。",
+      "opportunity_arbitrage": "半数组件免费开源引流，Pro卖动效与成品区块，并提供MCP、llms.txt与逐组件Markdown让Agent检索安装。X每天发组件预览攒等候名单、发布日邮件转化。终身价快速回收现金，但必须预留更新与支持成本，年付ARR才是持续收入。"
+    },
+    "workflow_steps": [
+      {
+        "phase": "阶段 01",
+        "stage_tag": "逆向洞察",
+        "title": "锁定单一付费人群预售",
+        "detail": "访谈15名目标用户，确认现有替代方案的裂缝，预售或收订金验证付费意愿。",
+        "deliverable": "人群、痛点证据与预售名单"
+      },
+      {
+        "phase": "阶段 02",
+        "stage_tag": "极速构建",
+        "title": "极简 MVP",
+        "detail": "只做核心闭环，合规路径先行（官方接口/人工确认/授权校验），其余砍掉。",
+        "deliverable": "可收费 MVP"
+      },
+      {
+        "phase": "阶段 03",
+        "stage_tag": "商业闭环",
+        "title": "定价与收款",
+        "detail": "Pro 149美元/年或249美元终身，团队449美元/年或799美元一次付清；收款、MRR、利润分开记账，终身/买断收入不年化。",
+        "deliverable": "支付与授权闭环"
+      },
+      {
+        "phase": "阶段 04",
+        "stage_tag": "渠道冷启",
+        "title": "种子获客",
+        "detail": "垂直社区真诚演示、长尾搜索词与官方集成/商店分发，拿前10~50个付费用户。",
+        "deliverable": "种子付费用户与复盘数据"
+      }
+    ],
+    "pitfalls_to_avoid": "收入数字标注创始人自述未经支付核验；核对组件原创性与第三方素材许可，Pro源码不得转售；终身用户支持成本永久累积，免费shadcn生态持续压价。",
+    "tools": [
+      "React/shadcn registry",
+      "MCP server",
+      "llms.txt",
+      "LemonSqueezy/Stripe授权"
+    ],
+    "source_url": "https://uiarc.dev/pricing",
+    "created_at": "2026-12-27",
+    "en": {
+      "title": "UI Arc-Style Agent-Callable UI Library: Free Open Components plus $249 Lifetime Pro",
+      "category": "Micro-SaaS & Automation",
+      "tags": [
+        "MoneyLab",
+        "ML-0146",
+        "Tier C"
+      ],
+      "summary": "A React component library built for AI coding agents: 124 free MIT components and 15 blocks, Pro adds about 100 components and 110 blocks at $149/year or $249 lifetime, teams $449/year or $799 once. The founder reports about $95,000 gross in the first 1.5 months with 80-90% choosing lifetime, not payment-verified; the site claims 300+ Pro buyers. Copycats should target $500-$2,500/month only with pre-built quality components and daily demo content.",
+      "verdict": "Tier C, worth watching: real paying demand with clear caveats stated in the summary; collections, MRR and profit are kept separate and unverified figures are labelled as such.",
+      "metrics": {
+        "difficulty_stars": 3,
+        "tech_barrier": "3/5",
+        "cycle_time": "See Chinese metrics converted: MVP in weeks, not months",
+        "initial_cost": "$50-$300",
+        "startup_cost": "$50-$300",
+        "est_monthly_profit": "$500-$2,500/mo",
+        "revenue_model": "Subscription and/or lifetime license as stated in the summary",
+        "clean_model": "Subscription / lifetime"
+      },
+      "monetization_model": "Subscription and/or lifetime license as stated in the summary",
+      "deep_dive": {
+        "opportunity": "Copy the narrow wedge, not the headline numbers: one vertical, compliant distribution, human approval where platforms require it, and honest separation of collections, MRR and profit.",
+        "workflow": [
+          "Phase 01: Interview 15 target users and presell to verify willingness to pay.",
+          "Phase 02: Build the smallest compliant MVP around the core loop only.",
+          "Phase 03: Wire pricing and payments; track collections, MRR and profit separately.",
+          "Phase 04: Acquire the first 10-50 paying users via niche communities and search."
+        ],
+        "risk_and_pitfalls": "Platform dependency, lifetime-license revenue resetting monthly, and unverified founder-reported figures must be labelled; use official APIs only.",
+        "tools": [
+          "Official APIs",
+          "Stripe or Polar",
+          "Analytics"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ml-20261227-149",
+    "title": "TranscriptExporter 式会议记录批量导出扩展：补大 SaaS 缺失按钮，买断 29 美元 + Pro 6.99 美元/月",
+    "title_en": "TranscriptExporter-Style Bulk Export Extension: Filling a SaaS Gap at $29 plus $6.99/mo Pro",
+    "slug": "transcript-exporter-fathom",
+    "category": "出海/独立开发",
+    "tags": [
+      "MoneyLab",
+      "ML-0149",
+      "C级观察"
+    ],
+    "summary": "补Fathom缺失的会议记录批量导出功能的Chrome扩展，29美元终身买断，Pro 6.99美元/月自动同步，另有Pro+Video 9.99美元/月。开发者自述5个月约20,000美元、822份买断、39名Pro，未经支付核验且分项算术对不齐；产品现列Fathom官方集成页、走官方OAuth/API，CWS约千级用户。复制者务实月入300~1,500美元，须换一个SaaS找缺失的导出按钮。",
+    "summary_en": "A Chrome extension adding the bulk transcript export Fathom lacks: $29 lifetime, Pro sync $6.99/month, Pro plus Video $9.99/month. The developer reports about $20,000 in five months, 822 licenses and 39 Pro subscribers, not payment-verified and internally inconsistent; the product is now listed on Fathom's official integrations page using official OAuth and APIs, with roughly a thousand Chrome Web Store users. Copycats should target $300-$1,500/month by finding another SaaS missing an export button.",
+    "score": 60,
+    "rating_tier": "C",
+    "prototype": "B",
+    "verdict": "C级压线：官方收录与千级用户旁证产品真实、打法可复制；收入全自述未核验，单平台补齐功能即归零，天花板低。",
+    "score_breakdown": {
+      "feasibility": 8,
+      "velocity": 6,
+      "ceiling": 6,
+      "reliability": 4
+    },
+    "metrics": {
+      "difficulty_stars": 3,
+      "tech_barrier": "★★★☆☆ (3/5)",
+      "cycle_time": "1~3 周出 MVP（不含合作伙伴申请）",
+      "initial_cost": "$0~$100",
+      "startup_cost": "$0~$100",
+      "est_monthly_profit": "$300 ~ $1,500 / 月（复制者口径）",
+      "revenue_model": "29美元终身买断，Pro 6.99美元/月，Pro+Video 9.99美元/月"
+    },
+    "monetization_model": "29美元终身买断，Pro 6.99美元/月，Pro+Video 9.99美元/月",
+    "core_thesis": {
+      "market_pain": "重度用Fathom的团队要把会议记录批量导出到Drive/Obsidian做归档与检索，官方只有逐条导出；愿为批量与自动同步付买断加订阅。",
+      "opportunity_arbitrage": "薄扩展加官方API加离线授权，成本极低；获客靠长尾搜索词与官方集成页分发。复制者不抢Fathom坑位，换一个缺导出/同步按钮的SaaS，先申请官方合作伙伴收录，再卖买断加同步订阅，并克隆到相邻平台组合收入。"
+    },
+    "workflow_steps": [
+      {
+        "phase": "阶段 01",
+        "stage_tag": "逆向洞察",
+        "title": "锁定单一付费人群预售",
+        "detail": "访谈15名目标用户，确认现有替代方案的裂缝，预售或收订金验证付费意愿。",
+        "deliverable": "人群、痛点证据与预售名单"
+      },
+      {
+        "phase": "阶段 02",
+        "stage_tag": "极速构建",
+        "title": "极简 MVP",
+        "detail": "只做核心闭环，合规路径先行（官方接口/人工确认/授权校验），其余砍掉。",
+        "deliverable": "可收费 MVP"
+      },
+      {
+        "phase": "阶段 03",
+        "stage_tag": "商业闭环",
+        "title": "定价与收款",
+        "detail": "29美元终身买断，Pro 6.99美元/月，Pro+Video 9.99美元/月；收款、MRR、利润分开记账，终身/买断收入不年化。",
+        "deliverable": "支付与授权闭环"
+      },
+      {
+        "phase": "阶段 04",
+        "stage_tag": "渠道冷启",
+        "title": "种子获客",
+        "detail": "垂直社区真诚演示、长尾搜索词与官方集成/商店分发，拿前10~50个付费用户。",
+        "deliverable": "种子付费用户与复盘数据"
+      }
+    ],
+    "pitfalls_to_avoid": "只走官方API并申请合作伙伴收录，照抄早期爬取路线踩条款；平台原生补齐批量导出、API限流或集成页下架任一发生即重创；收入数字全程标自述未核验。",
+    "tools": [
+      "Chrome扩展Manifest V3",
+      "官方OAuth/API",
+      "离线授权校验",
+      "Drive/Dropbox同步"
+    ],
+    "source_url": "https://www.fathom.ai/integrations",
+    "created_at": "2026-12-27",
+    "en": {
+      "title": "TranscriptExporter-Style Bulk Export Extension: Filling a SaaS Gap at $29 plus $6.99/mo Pro",
+      "category": "Micro-SaaS & Automation",
+      "tags": [
+        "MoneyLab",
+        "ML-0149",
+        "Tier C"
+      ],
+      "summary": "A Chrome extension adding the bulk transcript export Fathom lacks: $29 lifetime, Pro sync $6.99/month, Pro plus Video $9.99/month. The developer reports about $20,000 in five months, 822 licenses and 39 Pro subscribers, not payment-verified and internally inconsistent; the product is now listed on Fathom's official integrations page using official OAuth and APIs, with roughly a thousand Chrome Web Store users. Copycats should target $300-$1,500/month by finding another SaaS missing an export button.",
+      "verdict": "Tier C, worth watching: real paying demand with clear caveats stated in the summary; collections, MRR and profit are kept separate and unverified figures are labelled as such.",
+      "metrics": {
+        "difficulty_stars": 3,
+        "tech_barrier": "3/5",
+        "cycle_time": "See Chinese metrics converted: MVP in weeks, not months",
+        "initial_cost": "$0-$100",
+        "startup_cost": "$0-$100",
+        "est_monthly_profit": "$300-$1,500/mo",
+        "revenue_model": "Subscription and/or lifetime license as stated in the summary",
+        "clean_model": "Subscription / lifetime"
+      },
+      "monetization_model": "Subscription and/or lifetime license as stated in the summary",
+      "deep_dive": {
+        "opportunity": "Copy the narrow wedge, not the headline numbers: one vertical, compliant distribution, human approval where platforms require it, and honest separation of collections, MRR and profit.",
+        "workflow": [
+          "Phase 01: Interview 15 target users and presell to verify willingness to pay.",
+          "Phase 02: Build the smallest compliant MVP around the core loop only.",
+          "Phase 03: Wire pricing and payments; track collections, MRR and profit separately.",
+          "Phase 04: Acquire the first 10-50 paying users via niche communities and search."
+        ],
+        "risk_and_pitfalls": "Platform dependency, lifetime-license revenue resetting monthly, and unverified founder-reported figures must be labelled; use official APIs only.",
+        "tools": [
+          "Official APIs",
+          "Stripe or Polar",
+          "Analytics"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ml-20261227-148",
+    "title": "OrionEdits 式本地视频剪辑 MCP：Agent 下指令、本地 FFmpeg 执行，终身授权 99 美元",
+    "title_en": "OrionEdits-Style Local Video MCP: Agent Commands, Local FFmpeg Rendering, $99 Lifetime",
+    "slug": "orion-edits-agent-video-mcp",
+    "category": "出海/独立开发",
+    "tags": [
+      "MoneyLab",
+      "ML-0148",
+      "C级观察"
+    ],
+    "summary": "连接Claude Code/Codex等AI Agent的本地视频剪辑插件，素材不上传，终身99美元（区域价29美元）、29美元/月或99美元/年。TrustMRR经Dodo/Razorpay核验：2026-12-13累计30,116美元、MRR仅174美元/11订阅；12-23累计50,615美元、MRR 551美元/19订阅，收入绝大部分是一次性终身授权且周增速已回落。复制者务实月入500~2,500美元，须持续获新客。",
+    "summary_en": "A local video-editing MCP for Claude Code, Codex and other agents; footage never uploads. Lifetime $99 (regional $29), or $29/month and $99/year. TrustMRR via Dodo and Razorpay verified $30,116 cumulative with only $174 MRR across 11 subscriptions on 2026-12-13, rising to $50,615 cumulative and $551 MRR across 19 subscriptions by 2026-12-23; most revenue is one-off lifetime sales and weekly growth is cooling. Copycats should target $500-$2,500/month and must keep acquiring new buyers.",
+    "score": 63,
+    "rating_tier": "C",
+    "prototype": "B",
+    "verdict": "C级值得观察：支付核验的真金白银、本地运行无服务器成本、多宿主分散；但终身制每月归零、FFmpeg方案易仿、平台原生补齐风险高。",
+    "score_breakdown": {
+      "feasibility": 6,
+      "velocity": 7,
+      "ceiling": 7,
+      "reliability": 5
+    },
+    "metrics": {
+      "difficulty_stars": 3,
+      "tech_barrier": "★★★☆☆ (3/5)",
+      "cycle_time": "3~6 周出可用 MVP",
+      "initial_cost": "$100~$500",
+      "startup_cost": "$100~$500",
+      "est_monthly_profit": "$500 ~ $2,500 / 月（复制者口径）",
+      "revenue_model": "终身99美元（区域价29美元），29美元/月或99美元/年"
+    },
+    "monetization_model": "终身99美元（区域价29美元），29美元/月或99美元/年",
+    "core_thesis": {
+      "market_pain": "短视频创作者想让AI Agent剪片，又不愿把素材上传云端、按分钟付渲染费；现有云剪辑贵且慢，手动剪辑耗时。愿为本地便利付一次性授权。",
+      "opportunity_arbitrage": "MCP把Agent指令翻译成本地FFmpeg管线与可编辑时间线，阶梯早鸟价加前后对比演示冷启动，同时挂多个Agent宿主不押单一平台。无服务器成本毛利高，但终身收入每月归零，靠持续演示与新技能包获客。"
+    },
+    "workflow_steps": [
+      {
+        "phase": "阶段 01",
+        "stage_tag": "逆向洞察",
+        "title": "锁定单一付费人群预售",
+        "detail": "访谈15名目标用户，确认现有替代方案的裂缝，预售或收订金验证付费意愿。",
+        "deliverable": "人群、痛点证据与预售名单"
+      },
+      {
+        "phase": "阶段 02",
+        "stage_tag": "极速构建",
+        "title": "极简 MVP",
+        "detail": "只做核心闭环，合规路径先行（官方接口/人工确认/授权校验），其余砍掉。",
+        "deliverable": "可收费 MVP"
+      },
+      {
+        "phase": "阶段 03",
+        "stage_tag": "商业闭环",
+        "title": "定价与收款",
+        "detail": "终身99美元（区域价29美元），29美元/月或99美元/年；收款、MRR、利润分开记账，终身/买断收入不年化。",
+        "deliverable": "支付与授权闭环"
+      },
+      {
+        "phase": "阶段 04",
+        "stage_tag": "渠道冷启",
+        "title": "种子获客",
+        "detail": "垂直社区真诚演示、长尾搜索词与官方集成/商店分发，拿前10~50个付费用户。",
+        "deliverable": "种子付费用户与复盘数据"
+      }
+    ],
+    "pitfalls_to_avoid": "终身授权每月归零、支持成本累积；依赖各Agent的MCP规则，原生视频功能可能吞掉价值；Windows签名、跨平台兼容与退款政策须提前处理。",
+    "tools": [
+      "MCP协议",
+      "FFmpeg",
+      "桌面编辑器",
+      "Dodo/Razorpay收款"
+    ],
+    "source_url": "https://orionedits.com/",
+    "created_at": "2026-12-27",
+    "en": {
+      "title": "OrionEdits-Style Local Video MCP: Agent Commands, Local FFmpeg Rendering, $99 Lifetime",
+      "category": "Micro-SaaS & Automation",
+      "tags": [
+        "MoneyLab",
+        "ML-0148",
+        "Tier C"
+      ],
+      "summary": "A local video-editing MCP for Claude Code, Codex and other agents; footage never uploads. Lifetime $99 (regional $29), or $29/month and $99/year. TrustMRR via Dodo and Razorpay verified $30,116 cumulative with only $174 MRR across 11 subscriptions on 2026-12-13, rising to $50,615 cumulative and $551 MRR across 19 subscriptions by 2026-12-23; most revenue is one-off lifetime sales and weekly growth is cooling. Copycats should target $500-$2,500/month and must keep acquiring new buyers.",
+      "verdict": "Tier C, worth watching: real paying demand with clear caveats stated in the summary; collections, MRR and profit are kept separate and unverified figures are labelled as such.",
+      "metrics": {
+        "difficulty_stars": 3,
+        "tech_barrier": "3/5",
+        "cycle_time": "See Chinese metrics converted: MVP in weeks, not months",
+        "initial_cost": "$100-$500",
+        "startup_cost": "$100-$500",
+        "est_monthly_profit": "$500-$2,500/mo",
+        "revenue_model": "Subscription and/or lifetime license as stated in the summary",
+        "clean_model": "Subscription / lifetime"
+      },
+      "monetization_model": "Subscription and/or lifetime license as stated in the summary",
+      "deep_dive": {
+        "opportunity": "Copy the narrow wedge, not the headline numbers: one vertical, compliant distribution, human approval where platforms require it, and honest separation of collections, MRR and profit.",
+        "workflow": [
+          "Phase 01: Interview 15 target users and presell to verify willingness to pay.",
+          "Phase 02: Build the smallest compliant MVP around the core loop only.",
+          "Phase 03: Wire pricing and payments; track collections, MRR and profit separately.",
+          "Phase 04: Acquire the first 10-50 paying users via niche communities and search."
+        ],
+        "risk_and_pitfalls": "Platform dependency, lifetime-license revenue resetting monthly, and unverified founder-reported figures must be labelled; use official APIs only.",
+        "tools": [
+          "Official APIs",
+          "Stripe or Polar",
+          "Analytics"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ml-20261227-145",
+    "title": "Mirr 式 AI 内容营销闭环：业务描述自动选题、多形态生成与排期发布，19 美元/月起",
+    "title_en": "Mirr-Style AI Content Loop: Auto Topics, Multi-Format Generation and Scheduling from $19/mo",
+    "slug": "mirr-ai-content-agent",
+    "category": "AI应用与服务",
+    "tags": [
+      "MoneyLab",
+      "ML-0145",
+      "C级观察"
+    ],
+    "summary": "输入业务描述，AI建议选题并生成短视频、图文轮播、博客与社媒帖，排期发布、汇总评论与数据，19/49/99/199美元/月（年付约八折）。2026年11月Stripe+Polar合计收款约59,400美元是当月收款不是MRR、非利润，年付放大当月；唯一公开MRR为Polar口径1,550美元/61订阅（2026-12-14），Stripe MRR未公开。现为两人团队。复制者务实月入800~3,000美元，先切一个垂类做选题到复盘闭环，发布须人工确认。",
+    "summary_en": "Enter a business description and the AI suggests topics, generates short video, carousels, blog and social posts, schedules them, and rolls up comments and analytics, at $19/$49/$99/$199 per month with annual plans about 20% off. November 2026 Stripe plus Polar collections of about $59,400 are cash collected, not MRR and not profit, inflated by annual prepayments; the only public MRR is Polar at $1,550 across 61 subscriptions on 2026-12-14, Stripe MRR undisclosed. It is now a two-person team. Copycats should target $800-$3,000/month in one vertical with human-approved publishing.",
+    "score": 63,
+    "rating_tier": "C",
+    "prototype": "C",
+    "verdict": "C级值得观察：选题到复盘全链路是与post-bridge/marky/superx的差异点，付费真实；但收款口径易误读、平台自动发布合规与年付透支须写清。",
+    "score_breakdown": {
+      "feasibility": 5,
+      "velocity": 6,
+      "ceiling": 8,
+      "reliability": 6
+    },
+    "metrics": {
+      "difficulty_stars": 3,
+      "tech_barrier": "★★★☆☆ (3/5)",
+      "cycle_time": "3~6 周出垂类 MVP",
+      "initial_cost": "$200~$800",
+      "startup_cost": "$200~$800",
+      "est_monthly_profit": "$800 ~ $3,000 / 月（复制者口径）",
+      "revenue_model": "订阅19/49/99/199美元/月，年付约八折"
+    },
+    "monetization_model": "订阅19/49/99/199美元/月，年付约八折",
+    "core_thesis": {
+      "market_pain": "小商家与创作者知道要发内容，却卡在选题、多平台改写和排期复盘的重复劳动；通用排期工具不解决选题，通用AI不接发布与数据。愿为省人力付19~199美元/月。",
+      "opportunity_arbitrage": "把业务资料做成选题池，按平台生成不同形态，人工确认后经官方OAuth排期，评论与数据回流选题。复制者只切一个垂类（如本地服务、独立站），用产品给自己做营销演示，年付预收加快现金回收，但报表必须把收款、MRR、利润分开。"
+    },
+    "workflow_steps": [
+      {
+        "phase": "阶段 01",
+        "stage_tag": "逆向洞察",
+        "title": "锁定单一付费人群预售",
+        "detail": "访谈15名目标用户，确认现有替代方案的裂缝，预售或收订金验证付费意愿。",
+        "deliverable": "人群、痛点证据与预售名单"
+      },
+      {
+        "phase": "阶段 02",
+        "stage_tag": "极速构建",
+        "title": "极简 MVP",
+        "detail": "只做核心闭环，合规路径先行（官方接口/人工确认/授权校验），其余砍掉。",
+        "deliverable": "可收费 MVP"
+      },
+      {
+        "phase": "阶段 03",
+        "stage_tag": "商业闭环",
+        "title": "定价与收款",
+        "detail": "订阅19/49/99/199美元/月，年付约八折；收款、MRR、利润分开记账，终身/买断收入不年化。",
+        "deliverable": "支付与授权闭环"
+      },
+      {
+        "phase": "阶段 04",
+        "stage_tag": "渠道冷启",
+        "title": "种子获客",
+        "detail": "垂直社区真诚演示、长尾搜索词与官方集成/商店分发，拿前10~50个付费用户。",
+        "deliverable": "种子付费用户与复盘数据"
+      }
+    ],
+    "pitfalls_to_avoid": "只走官方OAuth、人工确认发布、私信只回应主动评论者；收款≠MRR≠利润，年付会透支后续月份；模型与视频生成成本、流失率须自测。",
+    "tools": [
+      "官方平台OAuth",
+      "LLM选题与改写",
+      "视频/轮播生成管线",
+      "Stripe/Polar订阅"
+    ],
+    "source_url": "https://clownfish101.com/en/chart/articles/mirr-faceless-solo-founder-korea",
+    "created_at": "2026-12-27",
+    "en": {
+      "title": "Mirr-Style AI Content Loop: Auto Topics, Multi-Format Generation and Scheduling from $19/mo",
+      "category": "Micro-SaaS & Automation",
+      "tags": [
+        "MoneyLab",
+        "ML-0145",
+        "Tier C"
+      ],
+      "summary": "Enter a business description and the AI suggests topics, generates short video, carousels, blog and social posts, schedules them, and rolls up comments and analytics, at $19/$49/$99/$199 per month with annual plans about 20% off. November 2026 Stripe plus Polar collections of about $59,400 are cash collected, not MRR and not profit, inflated by annual prepayments; the only public MRR is Polar at $1,550 across 61 subscriptions on 2026-12-14, Stripe MRR undisclosed. It is now a two-person team. Copycats should target $800-$3,000/month in one vertical with human-approved publishing.",
+      "verdict": "Tier C, worth watching: real paying demand with clear caveats stated in the summary; collections, MRR and profit are kept separate and unverified figures are labelled as such.",
+      "metrics": {
+        "difficulty_stars": 3,
+        "tech_barrier": "3/5",
+        "cycle_time": "See Chinese metrics converted: MVP in weeks, not months",
+        "initial_cost": "$200-$800",
+        "startup_cost": "$200-$800",
+        "est_monthly_profit": "$800-$3,000/mo",
+        "revenue_model": "Subscription and/or lifetime license as stated in the summary",
+        "clean_model": "Subscription / lifetime"
+      },
+      "monetization_model": "Subscription and/or lifetime license as stated in the summary",
+      "deep_dive": {
+        "opportunity": "Copy the narrow wedge, not the headline numbers: one vertical, compliant distribution, human approval where platforms require it, and honest separation of collections, MRR and profit.",
+        "workflow": [
+          "Phase 01: Interview 15 target users and presell to verify willingness to pay.",
+          "Phase 02: Build the smallest compliant MVP around the core loop only.",
+          "Phase 03: Wire pricing and payments; track collections, MRR and profit separately.",
+          "Phase 04: Acquire the first 10-50 paying users via niche communities and search."
+        ],
+        "risk_and_pitfalls": "Platform dependency, lifetime-license revenue resetting monthly, and unverified founder-reported figures must be labelled; use official APIs only.",
+        "tools": [
+          "Official APIs",
+          "Stripe or Polar",
+          "Analytics"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ml-20261225-142",
+    "title": "SuperX 式 X 爆款帖拆解增长工具：同赛道爆款库 + 本人语气改写 + 排期，49 美元/月起（合规版不做未授权自动私信）",
+    "title_en": "SuperX-Style X Viral-Post Growth Tool: Niche Viral Library, Voice-Matched Drafting and Scheduling from $49/mo, Without Unsolicited Auto-DMs",
+    "slug": "superx-viral-post-growth-tool",
+    "category": "出海/独立开发",
+    "tags": [
+      "X增长工具",
+      "爆款帖拆解",
+      "AI改写",
+      "排期发布",
+      "创作者订阅"
+    ],
+    "summary": "帮 X 创作者找同赛道爆款帖、拆解结构、按本人语气生成自己的版本并排期发布，订阅制。对标 SuperX 创始人自述 2025-07 上线首日 MRR 1,000 美元、访谈时约 23,000 美元/约 650 客户；但 TrustMRR/Stripe 核验读数（2026-11-26，经 Solo100K 转引）为 MRR 16,948 美元、402 个活跃订阅、近 30 天 14,709 美元且环比降 25%、累计 275,053 美元，收入以核验口径为准。现价 Pro/Advanced 49 美元/月（Advanced 标价 99 美元）、Ultra 199 美元/月，X API 成本自述 2,000~3,000 美元/月为最大成本。复制者务实月入 1,000~4,000 美元，且必须砍掉未授权自动私信/自动回复。",
+    "summary_en": "Helps X creators find viral posts in their niche, break down why they worked, draft their own version in their voice, and schedule it, on subscription. Founder claims say $1,000 MRR on launch day in July 2025 and about $23,000 MRR with about 650 customers at interview; TrustMRR/Stripe-verified figures (2026-11-26 via Solo100K) are lower: $16,948 MRR, 402 active subscriptions, $14,709 in 30 days down 25%, $275,053 lifetime, and verified figures govern. Current pricing is $49/month Pro/Advanced (Advanced list $99) and $199 Ultra, with X API cost self-reported at $2,000-$3,000/month. Copycats should target $1,000-$4,000/month and must drop unsolicited auto-DMs and auto-replies.",
+    "score": 60,
+    "rating_tier": "C",
+    "prototype": "C",
+    "verdict": "C 级值得观察（压线）：付费需求与核验收入真实、同赛道爆款库是差异点；但 X API 成本与政策单点依赖重、创始人自有受众冷启动不可复制、自动私信类功能踩 X 自动化规则。只做合规版：爆款拆解+本人语气草稿+人工确认排期，先预售验证再买 API 额度。",
+    "score_breakdown": {
+      "feasibility": 5,
+      "velocity": 6,
+      "ceiling": 8,
+      "reliability": 5
+    },
+    "metrics": {
+      "difficulty_stars": 4,
+      "tech_barrier": "★★★★☆ (4/5)",
+      "cycle_time": "4~8 周出合规 MVP（不含 API 审批等待）",
+      "initial_cost": "$500~$3,000（X API 额度为大头，先预售再投入）",
+      "startup_cost": "$500~$3,000",
+      "est_monthly_profit": "$1,000 ~ $4,000 / 月（复制者口径，扣 API 与模型成本前）",
+      "revenue_model": "订阅 49 美元/月起，Ultra 199 美元/月，7 天试用"
+    },
+    "monetization_model": "订阅 49 美元/月起，Ultra 199 美元/月，7 天试用",
+    "core_thesis": {
+      "market_pain": "靠 X 获客的独立开发者与创作者每天要发帖，却不知道同赛道什么结构能爆、自己该怎么写：手动刷信息流找爆款耗时，通用 AI 写出来千篇一律，排期工具又不解决选题。与库内 marky-author-social-posts（作者模板帖）和 post-bridge（多平台发布）不同，本案卖的是同赛道爆款证据库 + 结构拆解 + 本人语气改写，客群是把 X 当获客渠道且已在赚钱的人，49 美元/月相对其获客价值可接受。",
+      "opportunity_arbitrage": "把公开爆款帖做成语义可检索的库（对标宣称 1,000 万+帖、向量检索找相似爆款），用户选一条爆款，工具拆钩子/结构/证据，再用其历史帖语气生成草稿并排期到粉丝活跃时段。复制者不拼全量库，切一个赛道（如独立开发、跨境电商、健身教练）做深库与拆解，先用人工精选库预售 20 个名额验证，再投入 X API 额度；自动私信、自动回复、批量私信一律不做，只保留用户明确授权且可退订的互动提醒。"
+    },
+    "workflow_steps": [
+      {
+        "phase": "阶段 01",
+        "stage_tag": "逆向洞察",
+        "title": "切一个赛道预售验证",
+        "detail": "选一个靠 X 获客且有付费能力的赛道，访谈 15 名创作者，人工精选 200 条同赛道爆款做拆解样例，预售 20 个创始名额收订金。",
+        "deliverable": "赛道、爆款样例库与预售订金"
+      },
+      {
+        "phase": "阶段 02",
+        "stage_tag": "极速构建",
+        "title": "合规 MVP：拆解+草稿+排期",
+        "detail": "官方 X API 拉取公开帖与指标，向量检索相似爆款，结构拆解与本人语气草稿生成，发布必须用户逐条确认；不接自动私信与自动回复。",
+        "deliverable": "可收费的合规 MVP"
+      },
+      {
+        "phase": "阶段 03",
+        "stage_tag": "商业闭环",
+        "title": "49 美元订阅与成本闸门",
+        "detail": "49 美元/月含额度上限（拆解次数、草稿数、排期数），API 与模型成本按用户计量，超额降级排队；7 天试用绑卡，试用转化与流失周度复盘。",
+        "deliverable": "订阅、额度与成本计量闭环"
+      },
+      {
+        "phase": "阶段 04",
+        "stage_tag": "渠道冷启",
+        "title": "用工具本身做内容获客",
+        "detail": "创始人每天用工具拆一条同赛道爆款公开发帖演示（注明数据来源、不搬运原文冒充原创），目标客户就是看帖的人；补联盟与创作者社群渠道降低单点依赖。",
+        "deliverable": "内容获客基线与首批付费创作者"
+      }
+    ],
+    "pitfalls_to_avoid": "平台单点：X API 定价、额度与自动化规则一变全盘受影响，API 成本自述 2,000~3,000 美元/月，预售不成立绝不先买大额度。合规红线：X 只允许给明确同意联系的人发自动私信/回复且须易退订，AI 回复机器人需 X 事先书面批准，未授权批量私信、关键词自动回复、刷互动一律不做，用户账号被封的责任在工具方口碑上。收入口径：创始人自述 23,000 美元 MRR/650 客户与 TrustMRR 核验 16,948 美元/402 订阅对不上，以核验为准且近 30 天环比降 25%，别按高点做预算。获客不可复制：对标靠两位创始人自有 X 受众冷启动，复制者无受众时见效慢得多。内容同质化：拆爆款生成版本若只是换词搬运，既伤账号权重也涉抄袭，草稿必须加入用户自己的数据、经历与观点并人工确认。竞品：Typefully 等排期工具 19 美元/月起，差异只能靠赛道爆款库深度，不能拼排期功能。",
+    "tools": [
+      "X 官方 API",
+      "向量检索",
+      "LLM 语气改写",
+      "Stripe 订阅",
+      "排期发布",
+      "Chrome 插件"
+    ],
+    "source_url": "https://www.indiehackers.com/post/hitting-23k-mrr-in-six-months-after-five-failures-4d64o9ev4AXXhX9ogHQQ",
+    "created_at": "2026-12-25",
+    "en": {
+      "title": "SuperX-Style X Viral-Post Growth Tool: Niche Library, Voice Drafting, Scheduling from $49/mo",
+      "category": "Micro-SaaS & Automation",
+      "tags": [
+        "X growth tool",
+        "Viral post breakdown",
+        "AI drafting",
+        "Scheduling",
+        "Creator subscription"
+      ],
+      "summary": "Finds viral posts in a creator's niche, breaks down their structure, drafts the user's own version in their voice, and schedules it. Founder claims of about $23,000 MRR and 650 customers exceed TrustMRR/Stripe-verified figures of $16,948 MRR, 402 active subscriptions, $14,709 in 30 days down 25%, and $275,053 lifetime (2026-11-26 via Solo100K); verified figures govern. Pricing is $49/month and up, X API cost is self-reported at $2,000-$3,000/month. Target $1,000-$4,000/month as a copycat, without unsolicited auto-DMs or auto-replies.",
+      "verdict": "Tier C, borderline: paid demand and verified revenue are real and the niche viral library differentiates, but X API cost and policy are a single point of failure, the founders' own audience cold start does not copy, and auto-DM features breach X automation rules. Build only the compliant version and pre-sell before buying API quota.",
+      "metrics": {
+        "difficulty_stars": 4,
+        "tech_barrier": "★★★★☆ (4/5)",
+        "cycle_time": "4-8 weeks to compliant MVP",
+        "initial_cost": "$500-$3,000, mostly X API quota",
+        "startup_cost": "$500-$3,000",
+        "est_monthly_profit": "$1,000-$4,000 / mo before API and model costs",
+        "revenue_model": "Subscription from $49/mo, Ultra $199/mo, 7-day trial",
+        "clean_model": "Creator SaaS subscription"
+      },
+      "monetization_model": "Subscription from $49/mo, Ultra $199/mo, 7-day trial",
+      "deep_dive": {
+        "opportunity": "Creators who acquire customers on X must post daily yet cannot see which structures work in their niche; manual feed scrolling is slow, generic AI sounds alike, and schedulers do not solve topic choice. The benchmark turns public viral posts into a semantically searchable library, breaks down hook and structure, and drafts in the user's own voice for peak-time scheduling. A copycat should not chase a ten-million-post library: go deep in one niche, pre-sell twenty founder seats with a hand-curated library, and only then spend on X API quota. Unsolicited auto-DMs, auto-replies and bulk messaging are excluded by design.",
+        "workflow": [
+          "Phase 01: Pick one niche that monetizes on X, interview fifteen creators, hand-curate 200 viral posts with breakdowns, and pre-sell twenty founder seats with deposits.",
+          "Phase 02: Ship the compliant MVP on the official X API: public post metrics, vector search for similar viral posts, structure breakdown, voice-matched drafts, and scheduling only after per-post user confirmation.",
+          "Phase 03: Price from $49/month with hard quotas on breakdowns, drafts and scheduled posts; meter API and model cost per user and review trial conversion and churn weekly.",
+          "Phase 04: Acquire by publicly breaking down one niche viral post a day with the tool itself, crediting sources and never passing off copied text as original; add affiliates and creator communities."
+        ],
+        "risk_and_pitfalls": "Single-platform risk dominates: X API pricing, quota and automation rules can change under you, and API cost is self-reported at $2,000-$3,000/month, so never buy large quota before pre-sales. X allows automated DMs and replies only to people who clearly opted in, with easy opt-out; AI reply bots need prior written approval. Unsolicited bulk DMs, keyword auto-replies and engagement manipulation are out. Founder-claimed $23,000 MRR and 650 customers exceed verified $16,948 MRR and 402 subscriptions, with 30-day revenue down 25%; budget on verified figures. The founders cold-started from their own X audience, which a copycat may not have. Drafts must add the user's own data and views, not reworded copies. Schedulers start near $19/month, so differentiation must come from niche library depth.",
+        "tools": [
+          "Official X API",
+          "Vector search",
+          "LLM voice drafting",
+          "Stripe subscriptions",
+          "Scheduled publishing",
+          "Chrome extension"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ml-20261225-140",
+    "title": "Northbound 式 Threads 双账号引流双店数字产品：Gumroad 卖 47 美元单品、Stan 卖 147 美元捆绑包，邮件名单兜底",
+    "title_en": "Northbound-Style Threads Dual-Account, Dual-Store Digital Products: $47 Singles on Gumroad, $147 Bundles on Stan, Email List as Backstop",
+    "slug": "northbound-threads-dual-store-digital-products",
+    "category": "国内虚拟电商",
+    "tags": [
+      "Threads引流",
+      "数字产品",
+      "Gumroad",
+      "Stan捆绑包",
+      "邮件名单"
+    ],
+    "summary": "两个无脸 Threads 账号每天各发 4 条帖引流，Gumroad 卖 19~47 美元单品（模板/提示词包/Claude 工作流包），Stan 卖约 147 美元高价捆绑包，免费案例研究换邮件名单兜底，不投广告。对标 Northbound Publishing 全部为作者自述、无第三方支付核验：2026-11 Gumroad 12,596 美元（275 单）+ Stan 22,460 美元，成本约 3,100 美元税前；但 2026-10 Stan 曾达 73,496 美元、Gumroad 24,158 美元，单月腰斩，波动极大；前期约 15 个月零收入、2024 年约 50 小时/周。复制者务实月入 800~3,000 美元，且须先熬数月日更。",
+    "summary_en": "Two faceless Threads accounts post four times a day each; Gumroad sells $19-$47 singles (templates, prompt packs, Claude workflow kits), Stan sells roughly $147 bundles, and a free case study builds an email list as backstop, with no ads. Benchmark Northbound Publishing is entirely author-reported with no third-party payment verification: November 2026 Gumroad $12,596 (275 sales) plus Stan $22,460, about $3,100 pre-tax costs; but October 2026 Stan hit $73,496 and Gumroad $24,158, so revenue halved in a month. It also took about 15 months of zero income and roughly 50 hours a week in 2024. Copycats should target $800-$3,000/month after months of daily posting.",
+    "score": 60,
+    "rating_tier": "C",
+    "prototype": "D",
+    "verdict": "C 级值得观察（压线）：双店客单结构与邮件名单兜底是真差异，不是又一个模板店；但收入全自述无支付核验、Threads 单渠道波动单月腰斩、见效以月计且日更强度高。只适合能坚持日更数月的人，先做一个垂类单品验证再上捆绑包，绝不许诺收入。",
+    "score_breakdown": {
+      "feasibility": 7,
+      "velocity": 5,
+      "ceiling": 7,
+      "reliability": 5
+    },
+    "metrics": {
+      "difficulty_stars": 2,
+      "tech_barrier": "★★☆☆☆ (2/5)",
+      "cycle_time": "2~6 周出首个单品，数月见稳定收入",
+      "initial_cost": "$100~$300（Stan/Gumroad/排期与模型工具）",
+      "startup_cost": "$100~$300",
+      "est_monthly_profit": "$800 ~ $3,000 / 月（复制者口径，对标自述高点不可照搬）",
+      "revenue_model": "Gumroad 单品 19~47 美元 + Stan 捆绑包约 147 美元 + 19 美元加购"
+    },
+    "monetization_model": "Gumroad 单品 19~47 美元 + Stan 捆绑包约 147 美元 + 19 美元加购",
+    "core_thesis": {
+      "market_pain": "自由职业者与独立创作者缺的不是又一份通用模板，而是能直接套用的具体工作流：追逾期发票、写报价、拒绝加活、把混乱通话整理成需求文档。对标 47 美元自由职业提示词包（140 条提示词）约 7 个月卖 256 份、11,891 美元（作者自述），证明具体场景的提示词/工作流有人付费。与库内 gumroad-micro-pdf（3~19 美元小 PDF）和 etsy-notion-template（Etsy 搜索流量）不同，本案核心不是产品本身，而是 Threads 双账号日更引流 + 双店客单分层 + 邮件名单兜底的获客与变现结构。",
+      "opportunity_arbitrage": "单品店负责低门槛成交与口碑（47 美元、半价码换回复互动），捆绑店负责高客单（约 147 美元、每访客约 17 美元自述），免费案例研究卡在商店第二位换邮箱，帖子停更时名单仍能出单（作者自述黑五停更日 Stan 仍卖 4,284 美元）。复制者只切一个垂类（如自由职业者、房产经纪、健身教练），先用两周帖子验证问题再做单品，卖出后再组捆绑包；收入数字全自述，必须按波动腰斩做预算。"
+    },
+    "workflow_steps": [
+      {
+        "phase": "阶段 01",
+        "stage_tag": "逆向洞察",
+        "title": "切一个垂类并先发两周问题帖",
+        "detail": "选一个有具体付费痛点的垂类，在 Threads 每天发该人群的真实问题与小解法，记录回复与收藏；没有真实回复就不做产品。",
+        "deliverable": "垂类、问题清单与两周帖子数据"
+      },
+      {
+        "phase": "阶段 02",
+        "stage_tag": "极速构建",
+        "title": "47 美元单品先行",
+        "detail": "把最痛的一个工作流做成 Notion/文档单品（模板+提示词+示例），先免费给 5 名回复过帖子的人试用改版，再上 Gumroad 定价 19~47 美元。",
+        "deliverable": "可售单品与首批试用反馈"
+      },
+      {
+        "phase": "阶段 03",
+        "stage_tag": "商业闭环",
+        "title": "双店分层与邮件名单",
+        "detail": "单品卖出 30 份后再组 Stan 捆绑包（约单品 3 倍价、含示例集加购 19 美元），商店第二卡放免费案例研究换邮箱，设 5 封 10 天的欢迎邮件序列。",
+        "deliverable": "Gumroad 单品店、Stan 捆绑店与邮件序列"
+      },
+      {
+        "phase": "阶段 04",
+        "stage_tag": "渠道冷启",
+        "title": "双账号日更与波动预算",
+        "detail": "两个账号各有角色圣经与事实文件防 AI 编数，排期工具发布但每周人工核连接状态；按最差月收入做现金预算，名单占比逐月提升。",
+        "deliverable": "日更系统、名单增长与波动预算表"
+      }
+    ],
+    "pitfalls_to_avoid": "收入全自述：对标无 TrustMRR 或支付核验，12,596+22,460 美元只能当作者口径，绝不对外许诺复制收入。波动：2026-10 到 11 月 Stan 73,496→22,460 美元、Gumroad 24,158→12,596 美元，单月腰斩是常态预算前提。见效慢：前期约 15 个月零收入、2024 年约 50 小时/周、现在双账号各 4 条/天，撑不住日更就别开始。平台单点：几乎全部流量来自 Threads，算法、账号或排期连接断裂即断流（作者自述 Buffer 连接过期致黑五停更），邮件名单必须从第一天建。割韭菜边界：卖具体工作流工具可以，卖教人靠卖课赚钱的捆绑包会触发合规与口碑风险，案例研究只写真实数字与失败。提示词同质化：通用提示词包已被 AI 原生功能覆盖，只做垂类具体场景并持续更新示例。",
+    "tools": [
+      "Threads 双账号",
+      "Gumroad 单品店",
+      "Stan 捆绑店",
+      "Buffer 排期",
+      "Claude 工作流",
+      "邮件名单序列"
+    ],
+    "source_url": "https://medium.com/@northboundpublishing/how-much-do-digital-products-really-make-i-went-from-376-to-12-596-a-month-fce19abe1d9c",
+    "created_at": "2026-12-25",
+    "en": {
+      "title": "Northbound-Style Threads Dual-Store Digital Products: $47 Singles, $147 Bundles, Email Backstop",
+      "category": "Pure Digital Assets",
+      "tags": [
+        "Threads traffic",
+        "Digital products",
+        "Gumroad",
+        "Stan bundles",
+        "Email list"
+      ],
+      "summary": "Two faceless Threads accounts post four times a day each; Gumroad sells $19-$47 singles, Stan sells roughly $147 bundles, and a free case study builds an email list, with no ads. The benchmark is author-reported only, with no payment verification: November 2026 Gumroad $12,596 (275 sales) plus Stan $22,460, after October highs of $24,158 and $73,496, so monthly revenue can halve. Target $800-$3,000/month as a copycat after months of daily posting.",
+      "verdict": "Tier C, borderline: the dual-store price ladder plus email backstop is a real difference from another template shop, but revenue is unverified, Threads is a single volatile channel, and results take months of heavy daily posting. Validate one niche single first; never promise income.",
+      "metrics": {
+        "difficulty_stars": 2,
+        "tech_barrier": "★★☆☆☆ (2/5)",
+        "cycle_time": "2-6 weeks to first single, months to stable revenue",
+        "initial_cost": "$100-$300",
+        "startup_cost": "$100-$300",
+        "est_monthly_profit": "$800-$3,000 / mo (copycat range)",
+        "revenue_model": "Gumroad singles $19-$47 + Stan bundles about $147 + $19 add-on",
+        "clean_model": "Digital product dual store"
+      },
+      "monetization_model": "Gumroad singles $19-$47 + Stan bundles about $147 + $19 add-on",
+      "deep_dive": {
+        "opportunity": "Freelancers pay for concrete workflows, not generic templates: the benchmark $47 freelancer prompt pack reportedly sold 256 copies for $11,891 over about seven months. The transferable asset is the structure, not the product: daily Threads posts feed a low-ticket Gumroad store for volume and a Stan bundle store for high ticket, while a free case study converts browsers into an email list that still sells when posting stops. Pick one niche, validate with two weeks of problem posts, ship one single, and only then build the bundle. Budget for revenue halving month to month.",
+        "workflow": [
+          "Phase 01: Pick one niche with a concrete paid pain; post its real problems on Threads daily for two weeks and log replies and saves before building anything.",
+          "Phase 02: Turn the sharpest workflow into a $19-$47 Notion or document single; give it free to five people who replied, revise, then list on Gumroad.",
+          "Phase 03: After 30 single sales, build a Stan bundle at roughly 3x the single price with a $19 example-set add-on; put a free case study second on the store page and run a five-email, ten-day welcome sequence.",
+          "Phase 04: Run two accounts with separate voice bibles and fact files so AI drafting cannot invent numbers; check scheduler connections weekly and budget cash on the worst month."
+        ],
+        "risk_and_pitfalls": "All benchmark revenue is author-reported with no TrustMRR or payment verification; never promise copycat income. Volatility is severe: Stan fell from $73,496 in October 2026 to $22,460 in November and Gumroad from $24,158 to $12,596. It took about 15 months of zero income and roughly 50 hours a week in 2024, and now four posts a day per account. Nearly all traffic is Threads, so algorithm, account or scheduler failures cut revenue; build the email list from day one. Sell concrete workflow tools, not teach-others-to-sell-courses bundles. Generic prompt packs are being absorbed by native AI features; stay niche and keep examples current.",
+        "tools": [
+          "Two Threads accounts",
+          "Gumroad store",
+          "Stan store",
+          "Buffer scheduling",
+          "Claude workflows",
+          "Email sequence"
+        ]
+      }
+    }
+  },
+  {
     "id": "ml-20261223-136",
     "title": "单职业 WhatsApp 语音转结构化记录与待办（对标 notis.ai 垂直切口）",
     "title_en": "WhatsApp Voice-to-Structured-Records for One Profession",
