@@ -2,8 +2,12 @@
   "name": "MoneyLab Verified Blueprints Catalog",
   "site_url": "https://m.ucncn.cn/",
   "updated_at": "2026-12-27",
-  "total_count": 77,
+  "total_count": 81,
   "existing_slugs": [
+    "novoads-spanish-ai-actor-ads",
+    "3d-agent-blender-ai-modeling",
+    "sublo-dual-subtitle-extension",
+    "image-charts-chart-image-api",
     "ui-arc-agent-ui-library",
     "transcript-exporter-fathom",
     "orion-edits-agent-video-mcp",
@@ -106,6 +110,86 @@
     "无代码模板资产"
   ],
   "projects": [
+    {
+      "id": "ml-20261226-004",
+      "slug": "novoads-spanish-ai-actor-ads",
+      "title": "novoads 式西语优先 AI 演员广告：贴脚本选演员出 UGC 风视频广告，1 美元试用转订阅加额度",
+      "category": "AI应用与服务",
+      "tags": [
+        "AI演员",
+        "视频广告",
+        "西语市场",
+        "UGC广告",
+        "额度订阅"
+      ],
+      "score": 60,
+      "rating_tier": "C",
+      "summary": "给跑短视频广告的小卖家和代理商做 AI 演员视频广告：贴脚本、选演员、几分钟出一条像真人拍的竖版广告，可切换多个视频模型、渲染前明示额度消耗。西语优先、公开定价：1 美元 3 天试用，Plus 49 美元/月含 1,000 额度，Ultra 129 美元/月含 3,000 额度，API 与 MCP 最低档就给。对标 novoads 经 TrustMRR/Stripe 核验（2026-12-23）：MRR 4,660 美元、157 个活跃订阅、累计 32,580 美元；BizPeel 2026-12-20 统计近 30 天收入 6,071 美元、环比 +21%（流水非利润，投放与模型成本未公开）。复制者切一个语言或品类（如葡语、东南亚小语种或单一电商类目），务实目标月入 600~2,500 美元。",
+      "monetization_model": "$1 三天试用 + Plus $49/月（1,000 额度）+ Ultra $129/月（3,000 额度），官网 2026-12 核实",
+      "est_monthly_profit": "$600 ~ $2,500 / 月（复制者稳态，单语言/单类目口径）",
+      "landing_url_zh": "https://m.ucncn.cn/p/novoads-spanish-ai-actor-ads/",
+      "landing_url_en": "https://m.ucncn.cn/en/p/novoads-spanish-ai-actor-ads/"
+    },
+    {
+      "id": "ml-20261226-003",
+      "slug": "3d-agent-blender-ai-modeling",
+      "title": "3D-Agent 式专业软件内 AI 助手：住进 Blender 里一步步建可编辑模型，按提示词额度订阅",
+      "category": "AI应用与服务",
+      "tags": [
+        "Blender",
+        "AI助手",
+        "专业软件插件",
+        "MCP",
+        "额度订阅"
+      ],
+      "score": 65,
+      "rating_tier": "C",
+      "summary": "给 3D 建模师、建筑可视化和独立游戏开发者做住在 Blender 里的 AI 助手：通过 MCP 和 Blender Python 接口在用户自己的场景里一步步建可编辑的四边面模型与骨骼，而不是在网页生成一坨改不动的网格再导出。定价按每月提示词额度：自带 AI 账号档 14 美元/月、Basic 29 美元（100 次）、Pro 39 美元（200 次）、Ultra 99 美元（800 次），年付省 23%~34%。对标 3D-Agent 经 TrustMRR/Stripe 核验（2026-12-20 同步）：MRR 6,639 美元、约 240 个订阅、近 30 天 6,437 美元、累计 41,916 美元；12 月 24 日读数 MRR 约 6,700 美元（流水非利润，模型成本未公开）。复制者换一个有脚本接口的专业软件（如 FreeCAD、KiCad、DaVinci）做同款，务实目标月入 800~3,000 美元。",
+      "monetization_model": "自带账号 $14/月 + Basic $29（100 次）+ Pro $39（200 次）+ Ultra $99（800 次），官网 2026-12 核实",
+      "est_monthly_profit": "$800 ~ $3,000 / 月（复制者稳态，单软件口径）",
+      "landing_url_zh": "https://m.ucncn.cn/p/3d-agent-blender-ai-modeling/",
+      "landing_url_en": "https://m.ucncn.cn/en/p/3d-agent-blender-ai-modeling/"
+    },
+    {
+      "id": "ml-20261226-002",
+      "slug": "sublo-dual-subtitle-extension",
+      "title": "Sublo 式双语字幕插件：流媒体原字幕下叠一行实时翻译，每天免费 12 分钟卡在付费点上",
+      "category": "出海/独立开发",
+      "tags": [
+        "浏览器插件",
+        "双语字幕",
+        "语言学习",
+        "流媒体",
+        "低价订阅"
+      ],
+      "score": 65,
+      "rating_tier": "C",
+      "summary": "给看外语剧学语言、或平台没自己母语字幕的人做浏览器插件：读播放器正在显示的字幕行，实时翻译后叠在原字幕下方，覆盖 Netflix、Prime、Disney+、HBO Max、Crunchyroll 等 12 个平台。免费每天限量分钟、无需账号，Pro 年付折合 2.89 欧元/月、月付 3.89 欧元，激活码开通。对标 Sublo 经 TrustMRR/Stripe 核验（2026-12-19 同步）：MRR 2,445 美元；BizPeel 2026-12-20 统计近 30 天收入 3,913 美元、环比 +47%、30 天天天有收入（流水非利润）。复制者切一个语言对或一个平台空白（如只做日语动漫双语），务实目标月入 400~1,500 美元。",
+      "monetization_model": "免费每日限量分钟 + Pro €2.89/月年付（€34.68/年）或 €3.89/月付，官网 2026-12 核实",
+      "est_monthly_profit": "$400 ~ $1,500 / 月（复制者稳态，单语言对口径）",
+      "landing_url_zh": "https://m.ucncn.cn/p/sublo-dual-subtitle-extension/",
+      "landing_url_en": "https://m.ucncn.cn/en/p/sublo-dual-subtitle-extension/"
+    },
+    {
+      "id": "ml-20261226-001",
+      "slug": "image-charts-chart-image-api",
+      "title": "Image-Charts 式图表图片 API：一个 URL 出图表图片，塞进邮件和报表，按月订阅去水印",
+      "category": "出海/独立开发",
+      "tags": [
+        "图表API",
+        "开发者工具",
+        "邮件报表",
+        "URL出图",
+        "订阅制"
+      ],
+      "score": 70,
+      "rating_tier": "B",
+      "summary": "给需要在邮件、PDF、聊天机器人里塞图表的开发者和运营做图片 API：把数据拼进 URL 就返回一张图表图片，接收端不用跑任何图表库。免费档带水印无限量，Business 99 美元/月（年付折合 89 美元）去水印加自有域名，Enterprise 249 美元/月（年付 224 美元）加高清与复合图。对标 Image-Charts 经 TrustMRR/Stripe 核验（2026-12-14）：MRR 6,022 美元、48 个活跃订阅、累计约 548,000 美元，2016 年单人业余项目起步（流水非利润）。复制者只宜切一个场景（如电商周报邮件图或 SaaS 用量报表图）做带品牌模板的版本，务实目标月入 600~2,500 美元。",
+      "monetization_model": "免费带水印 + Business $99/月（年付 $89/月）+ Enterprise $249/月（年付 $224/月），官网 2026-11 核实",
+      "est_monthly_profit": "$600 ~ $2,500 / 月（复制者稳态，单场景口径）",
+      "landing_url_zh": "https://m.ucncn.cn/p/image-charts-chart-image-api/",
+      "landing_url_en": "https://m.ucncn.cn/en/p/image-charts-chart-image-api/"
+    },
     {
       "id": "ml-20261227-146",
       "slug": "ui-arc-agent-ui-library",

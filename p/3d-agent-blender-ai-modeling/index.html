@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="dark">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-NWJ2D2NRYK"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-NWJ2D2NRYK');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3D-Agent 式专业软件内 AI 助手：住进 Blender 里一步步建可编辑模型，按提示词额度订阅 - 商业模式尽调与落地SOP | 搞钱实验室 MoneyLab</title>
+  <meta name="description" content="搞钱实验室对【3D-Agent 式专业软件内 AI 助手：住进 Blender 里一步步建可编辑模型，按提示词额度订阅】的深度商业模式尽调。预期月利：$800 ~ $3,000 / 月（复制者稳态，单软件口径）。包含真实商业逻辑、4步落地SOP、避坑防线与开箱即用 AI Prompt / SKILL.md。">
+  <meta name="keywords" content="Blender, AI助手, 专业软件插件, MCP, 额度订阅, MoneyLab, Solopreneur, Micro-SaaS">
+  <meta name="author" content="MoneyLab Research Team">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <link rel="canonical" href="https://m.ucncn.cn/p/3d-agent-blender-ai-modeling/">
+  <link rel="alternate" hreflang="zh-CN" href="https://m.ucncn.cn/p/3d-agent-blender-ai-modeling/">
+  <link rel="alternate" hreflang="en" href="https://m.ucncn.cn/en/p/3d-agent-blender-ai-modeling/">
+  <link rel="alternate" hreflang="x-default" href="https://m.ucncn.cn/en/p/3d-agent-blender-ai-modeling/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://m.ucncn.cn/p/3d-agent-blender-ai-modeling/">
+  <meta property="og:site_name" content="MoneyLab">
+  <meta property="og:title" content="3D-Agent 式专业软件内 AI 助手：住进 Blender 里一步步建可编辑模型，按提示词额度订阅">
+  <meta property="og:description" content="给 3D 建模师、建筑可视化和独立游戏开发者做住在 Blender 里的 AI 助手：通过 MCP 和 Blender Python 接口在用户自己的场景里一步步建可编辑的四边面模型与骨骼，而不是在网页生成一坨改不动的网格再导出。定价按每月提示词额度：自带 AI 账号档 14 美元/月、Basic 29 美元（100 次）、Pro 39 美元（200 次）、Ultra 99 美元（800 次），年付省 23%~34%。对标 3D-Agent 经 TrustMRR/Stripe 核验（2026-12-20 同步）：MRR 6,639 美元、约 240 个订阅、近 30 天 6,437 美元、累计 41,916 美元；12 月 24 日读数 MRR 约 6,700 美元（流水非利润，模型成本未公开）。复制者换一个有脚本接口的专业软件（如 FreeCAD、KiCad、DaVinci）做同款，务实目标月入 800~3,000 美元。">
+  <meta property="og:image" content="https://m.ucncn.cn/moneylab_stripe_cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://m.ucncn.cn/p/3d-agent-blender-ai-modeling/">
+  <meta name="twitter:title" content="3D-Agent 式专业软件内 AI 助手：住进 Blender 里一步步建可编辑模型，按提示词额度订阅">
+  <meta name="twitter:description" content="给 3D 建模师、建筑可视化和独立游戏开发者做住在 Blender 里的 AI 助手：通过 MCP 和 Blender Python 接口在用户自己的场景里一步步建可编辑的四边面模型与骨骼，而不是在网页生成一坨改不动的网格再导出。定价按每月提示词额度：自带 AI 账号档 14 美元/月、Basic 29 美元（100 次）、Pro 39 美元（200 次）、Ultra 99 美元（800 次），年付省 23%~34%。对标 3D-Agent 经 TrustMRR/Stripe 核验（2026-12-20 同步）：MRR 6,639 美元、约 240 个订阅、近 30 天 6,437 美元、累计 41,916 美元；12 月 24 日读数 MRR 约 6,700 美元（流水非利润，模型成本未公开）。复制者换一个有脚本接口的专业软件（如 FreeCAD、KiCad、DaVinci）做同款，务实目标月入 800~3,000 美元。">
+  <meta name="twitter:image" content="https://m.ucncn.cn/moneylab_stripe_cover.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="https://m.ucncn.cn/favicon.svg">
+
+  <!-- Tailwind CSS CDN with Custom Theme Tokens -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              black: '#060709',
+              surface: '#0f1218',
+              surfaceHover: '#161b24',
+              border: '#1c222e',
+              borderHighlight: '#2a3447',
+              textPrimary: '#f1f5f9',
+              textSecondary: '#94a3b8',
+              textMuted: '#64748b',
+              primary: '#10b981'
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "@id": "https://m.ucncn.cn/p/3d-agent-blender-ai-modeling/#article",
+      "headline": "3D-Agent 式专业软件内 AI 助手：住进 Blender 里一步步建可编辑模型，按提示词额度订阅",
+      "description": "给 3D 建模师、建筑可视化和独立游戏开发者做住在 Blender 里的 AI 助手：通过 MCP 和 Blender Python 接口在用户自己的场景里一步步建可编辑的四边面模型与骨骼，而不是在网页生成一坨改不动的网格再导出。定价按每月提示词额度：自带 AI 账号档 14 美元/月、Basic 29 美元（100 次）、Pro 39 美元（200 次）、Ultra 99 美元（800 次），年付省 23%~34%。对标 3D-Agent 经 TrustMRR/Stripe 核验（2026-12-20 同步）：MRR 6,639 美元、约 240 个订阅、近 30 天 6,437 美元、累计 41,916 美元；12 月 24 日读数 MRR 约 6,700 美元（流水非利润，模型成本未公开）。复制者换一个有脚本接口的专业软件（如 FreeCAD、KiCad、DaVinci）做同款，务实目标月入 800~3,000 美元。",
+      "author": {
+        "@type": "Organization",
+        "name": "MoneyLab Research Team",
+        "url": "https://m.ucncn.cn/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "MoneyLab",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://m.ucncn.cn/favicon.svg"
+        }
+      },
+      "datePublished": "2026-12-26",
+      "dateModified": "2026-10-31",
+      "mainEntityOfPage": "https://m.ucncn.cn/p/3d-agent-blender-ai-modeling/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://m.ucncn.cn/p/3d-agent-blender-ai-modeling/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "搞钱实验室总库",
+          "item": "https://m.ucncn.cn/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "AI应用与服务",
+          "item": "https://m.ucncn.cn/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "3D-Agent 式专业软件内 AI 助手：住进 Blender 里一步步建可编辑模型，按提示词额度订阅",
+          "item": "https://m.ucncn.cn/p/3d-agent-blender-ai-modeling/"
+        }
+      ]
+    },
+    {
+      "@type": "Product",
+      "@id": "https://m.ucncn.cn/p/3d-agent-blender-ai-modeling/#product",
+      "name": "3D-Agent 式专业软件内 AI 助手：住进 Blender 里一步步建可编辑模型，按提示词额度订阅 (Turnkey Execution Skill & Blueprint)",
+      "description": "给 3D 建模师、建筑可视化和独立游戏开发者做住在 Blender 里的 AI 助手：通过 MCP 和 Blender Python 接口在用户自己的场景里一步步建可编辑的四边面模型与骨骼，而不是在网页生成一坨改不动的网格再导出。定价按每月提示词额度：自带 AI 账号档 14 美元/月、Basic 29 美元（100 次）、Pro 39 美元（200 次）、Ultra 99 美元（800 次），年付省 23%~34%。对标 3D-Agent 经 TrustMRR/Stripe 核验（2026-12-20 同步）：MRR 6,639 美元、约 240 个订阅、近 30 天 6,437 美元、累计 41,916 美元；12 月 24 日读数 MRR 约 6,700 美元（流水非利润，模型成本未公开）。复制者换一个有脚本接口的专业软件（如 FreeCAD、KiCad、DaVinci）做同款，务实目标月入 800~3,000 美元。",
+      "brand": {
+        "@type": "Brand",
+        "name": "MoneyLab"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "29.90",
+        "priceCurrency": "HKD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://m.ucncn.cn/p/3d-agent-blender-ai-modeling/"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": 38,
+        "bestRating": "5",
+        "worstRating": "1"
+      }
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://m.ucncn.cn/p/3d-agent-blender-ai-modeling/#howto",
+      "name": "如何落地变现【3D-Agent 式专业软件内 AI 助手：住进 Blender 里一步步建可编辑模型，按提示词额度订阅】的标准SOP路径",
+      "description": "给 3D 建模师、建筑可视化和独立游戏开发者做住在 Blender 里的 AI 助手：通过 MCP 和 Blender Python 接口在用户自己的场景里一步步建可编辑的四边面模型与骨骼，而不是在网页生成一坨改不动的网格再导出。定价按每月提示词额度：自带 AI 账号档 14 美元/月、Basic 29 美元（100 次）、Pro 39 美元（200 次）、Ultra 99 美元（800 次），年付省 23%~34%。对标 3D-Agent 经 TrustMRR/Stripe 核验（2026-12-20 同步）：MRR 6,639 美元、约 240 个订阅、近 30 天 6,437 美元、累计 41,916 美元；12 月 24 日读数 MRR 约 6,700 美元（流水非利润，模型成本未公开）。复制者换一个有脚本接口的专业软件（如 FreeCAD、KiCad、DaVinci）做同款，务实目标月入 800~3,000 美元。",
+      "totalTime": "P7D",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "阶段 01: 选宿主软件与高频操作",
+          "text": "选一个有脚本接口的专业软件，访谈 10 个从业者：哪类重复建模/搭建最耗时间、产出必须可编辑到什么程度。 [阶段交付: 宿主软件与前 20 个高频操作清单]"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "阶段 02: 场景读写加步数预算",
+          "text": "MCP 连接宿主脚本接口，读场景结构、执行分步操作、每步可撤销；给每次任务设步数与额度预算，超限先停再报。 [阶段交付: 在宿主内分步建模闭环]"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "阶段 03: 提示词额度分档",
+          "text": "自带账号低价档引流，Basic/Pro/Ultra 按每月提示词次数、思考深度与子代理数分档，商业授权全档包含。 [阶段交付: 四档订阅与额度计量上线]"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "阶段 04: 社区实测帖冷启",
+          "text": "在宿主软件社区发完整建模过程录像与工程文件，让用户下载检查可编辑性；开源一个只读场景检查小工具引流。 [阶段交付: 社区种子用户与首批 30 个付费订阅]"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <style>
+    body {
+      background-color: #060709;
+      background-image: 
+        linear-gradient(to right, rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+  </style>
+</head>
+<body class="bg-[#060709] text-brand-textPrimary font-sans antialiased min-h-screen flex flex-col selection:bg-emerald-500/20 selection:text-emerald-400">
+
+  <!-- Global Header -->
+  <header class="sticky top-0 z-40 w-full backdrop-blur-md bg-[#060709]/90 border-b border-brand-border">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      
+      <!-- Logo + Breadcrumbs -->
+      <nav aria-label="Breadcrumb" class="flex items-center space-x-3">
+        <a href="../../" class="flex items-center space-x-2.5 group cursor-pointer">
+          <div class="relative flex items-center justify-center shrink-0">
+            <img 
+              src="https://m.ucncn.cn/favicon.svg" 
+              alt="MoneyLab" 
+              class="w-8 h-8 rounded-lg shadow-md shadow-emerald-500/20 group-hover:scale-105 group-hover:shadow-emerald-500/35 transition-all duration-300"
+            />
+            <span class="absolute inset-0 rounded-lg bg-emerald-500/20 blur-sm -z-10 group-hover:bg-emerald-500/35 transition-all"></span>
+          </div>
+          <span class="font-extrabold tracking-tight text-white text-base font-mono group-hover:text-emerald-400 transition-colors">MoneyLab</span>
+        </a>
+        <span class="text-slate-600 hidden sm:inline">/</span>
+        <span class="text-xs font-mono text-slate-400 truncate max-w-[160px] sm:max-w-[240px] hidden sm:inline">AI应用与服务</span>
+      </nav>
+
+      <!-- Right Controls -->
+      <div class="flex items-center space-x-3">
+        <a 
+          href="../en/p/3d-agent-blender-ai-modeling/" 
+          title="Switch to English Edition (EN)" 
+          class="px-2.5 py-1.5 rounded-lg bg-brand-surface hover:bg-brand-surfaceHover border border-brand-border text-xs font-mono font-bold text-brand-textSecondary hover:text-white transition-colors flex items-center space-x-1 shadow-2xs"
+        >
+          <span>🌐 EN</span>
+        </a>
+        <a 
+          href="../../" 
+          class="px-2.5 sm:px-3 py-1.5 rounded-lg bg-brand-surface hover:bg-brand-surfaceHover border border-brand-border text-xs font-mono text-slate-300 hover:text-white transition-colors"
+        >
+          <span class="hidden sm:inline">← 返回项目库</span>
+          <span class="sm:hidden">← 返回</span>
+        </a>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Main Article Content -->
+  <main class="flex-1 max-w-4xl mx-auto px-4 sm:px-6 py-10 w-full space-y-8">
+
+    <!-- Hero Card -->
+    <article class="rounded-2xl border border-brand-border bg-brand-surface/70 p-6 sm:p-8 space-y-5">
+      
+      <!-- Top Row Badges -->
+      <div class="flex flex-wrap items-center justify-between gap-3 text-xs font-mono">
+        <div class="flex items-center space-x-2">
+          <span class="px-2.5 py-1 rounded bg-slate-900 border border-brand-border text-emerald-400 font-semibold">
+            AI应用与服务
+          </span>
+          <span class="text-slate-500 font-mono">ID: ml-20261226-003</span>
+        </div>
+        <div class="px-3 py-1 rounded-md border text-xs font-bold font-mono tracking-wide bg-indigo-950/40 text-indigo-300 border-indigo-800/50">
+          Tier C · 65 / 100 pts
+        </div>
+      </div>
+
+      <!-- Title H1 -->
+      <h1 class="text-2xl sm:text-3xl lg:text-4xl font-black text-white tracking-tight leading-snug">
+        3D-Agent 式专业软件内 AI 助手：住进 Blender 里一步步建可编辑模型，按提示词额度订阅
+      </h1>
+
+      <!-- Executive Summary -->
+      <p class="text-sm sm:text-base text-slate-300 leading-relaxed font-sans">
+        给 3D 建模师、建筑可视化和独立游戏开发者做住在 Blender 里的 AI 助手：通过 MCP 和 Blender Python 接口在用户自己的场景里一步步建可编辑的四边面模型与骨骼，而不是在网页生成一坨改不动的网格再导出。定价按每月提示词额度：自带 AI 账号档 14 美元/月、Basic 29 美元（100 次）、Pro 39 美元（200 次）、Ultra 99 美元（800 次），年付省 23%~34%。对标 3D-Agent 经 TrustMRR/Stripe 核验（2026-12-20 同步）：MRR 6,639 美元、约 240 个订阅、近 30 天 6,437 美元、累计 41,916 美元；12 月 24 日读数 MRR 约 6,700 美元（流水非利润，模型成本未公开）。复制者换一个有脚本接口的专业软件（如 FreeCAD、KiCad、DaVinci）做同款，务实目标月入 800~3,000 美元。
+      </p>
+
+      <!-- 4 Quantitative Metrics -->
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-3 border-t border-brand-border/60">
+        <div class="p-3.5 rounded-xl bg-slate-950/60 border border-brand-border space-y-1">
+          <span class="text-[11px] font-mono text-slate-400">预估月流水</span>
+          <p class="text-sm sm:text-base font-mono font-bold text-emerald-400 tracking-tight">$800 ~ $3,000 / 月（复制者稳态，单软件口径）</p>
+        </div>
+        <div class="p-3.5 rounded-xl bg-slate-950/60 border border-brand-border space-y-1">
+          <span class="text-[11px] font-mono text-slate-400">验证周期</span>
+          <p class="text-sm sm:text-base font-mono font-bold text-slate-200">3~6 周出 MVP</p>
+        </div>
+        <div class="p-3.5 rounded-xl bg-slate-950/60 border border-brand-border space-y-1">
+          <span class="text-[11px] font-mono text-slate-400">启动资金壁垒</span>
+          <p class="text-sm sm:text-base font-mono font-bold text-teal-400">$50~$300</p>
+        </div>
+        <div class="p-3.5 rounded-xl bg-slate-950/60 border border-brand-border space-y-1">
+          <span class="text-[11px] font-mono text-slate-400">上手复杂度</span>
+          <p class="text-sm sm:text-base font-mono font-bold text-amber-400">★★★☆☆</p>
+        </div>
+      </div>
+
+    </article>
+
+    <!-- Institutional Verdict Callout -->
+    <section class="rounded-xl p-5 border border-emerald-500/30 bg-emerald-500/[0.04] space-y-2">
+      <div class="flex items-center space-x-2 text-emerald-400 font-mono text-xs font-bold uppercase tracking-wider">
+        <span>⚡</span>
+        <span>研究团队尽调核心结论</span>
+      </div>
+      <p class="text-sm text-slate-200 leading-relaxed font-sans font-medium">
+        住进专业软件、产出可编辑是真护城河，客单价约 28 美元；但建模质量与模型成本双压，复制者应换一个脚本化专业软件切入而非正面打 Blender。
+      </p>
+    </section>
+
+    <!-- Market Opportunity -->
+    <section class="rounded-2xl border border-brand-border bg-brand-surface/40 p-6 sm:p-7 space-y-3">
+      <h2 class="text-lg font-bold text-white flex items-center space-x-2 font-mono">
+        <span>🔍</span>
+        <span>市场痛点剖析与商机本质</span>
+      </h2>
+      <div class="space-y-3"><div class="p-4 rounded-xl bg-slate-900/60 border border-brand-border/80 text-xs sm:text-sm text-slate-300 leading-relaxed"><strong class="text-emerald-400 font-mono block mb-1">【真实市场痛点与供需断层】</strong>网页 AI 生成 3D 模型导出的是改不动的死网格，建模师还得重拓扑、重绑骨骼，省下的时间全还回去。专业用户每天开着 Blender，他们要的是在自己场景里、按自己命名和层级、一步步可撤销地建模。Blender 免费开源、用户专业、脚本接口完整，是天然宿主。</div><div class="p-4 rounded-xl bg-slate-900/60 border border-brand-border/80 text-xs sm:text-sm text-slate-300 leading-relaxed"><strong class="text-teal-400 font-mono block mb-1">【破局机制与商业套利切口】</strong>机制是把 AI 塞进用户已经打开的软件：MCP 加宿主脚本接口读写场景，产出留在本地工程里可编辑，商业授权写进每档。按提示词次数和思考深度分档，把模型成本转嫁给用量；自带账号档用用户自己的 AI 订阅，进一步压成本。复制者选一个同样有脚本接口、用户愿意付费的专业软件（工程、电子、剪辑、CAD），做该领域的对象模型与操作库。</div></div>
+    </section>
+
+    <!-- 4-Step Execution Workflow (SOP) -->
+    <section class="rounded-2xl border border-brand-border bg-brand-surface/40 p-6 sm:p-7 space-y-4">
+      <h2 class="text-lg font-bold text-white flex items-center space-x-2 font-mono">
+        <span>🛠️</span>
+        <span>4 阶段落地实施 SOP</span>
+      </h2>
+      <div class="space-y-3">
+        
+        <div class="p-4 rounded-xl bg-slate-950/70 border border-brand-border/80 space-y-1.5">
+          <div class="flex items-center justify-between text-xs font-mono text-slate-400">
+            <span class="font-bold text-slate-200">阶段 01 · 选宿主软件与高频操作</span>
+            <span class="px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-400 text-[10px] font-mono border border-emerald-500/20">逆向洞察</span>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed font-sans">选一个有脚本接口的专业软件，访谈 10 个从业者：哪类重复建模/搭建最耗时间、产出必须可编辑到什么程度。</p>
+          <div class="mt-2 text-xs font-mono text-emerald-300 flex items-center space-x-1.5"><span class="text-slate-500">🏁 阶段交付物:</span><span>宿主软件与前 20 个高频操作清单</span></div>
+        </div>
+      
+        <div class="p-4 rounded-xl bg-slate-950/70 border border-brand-border/80 space-y-1.5">
+          <div class="flex items-center justify-between text-xs font-mono text-slate-400">
+            <span class="font-bold text-slate-200">阶段 02 · 场景读写加步数预算</span>
+            <span class="px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-400 text-[10px] font-mono border border-emerald-500/20">极速构建</span>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed font-sans">MCP 连接宿主脚本接口，读场景结构、执行分步操作、每步可撤销；给每次任务设步数与额度预算，超限先停再报。</p>
+          <div class="mt-2 text-xs font-mono text-emerald-300 flex items-center space-x-1.5"><span class="text-slate-500">🏁 阶段交付物:</span><span>在宿主内分步建模闭环</span></div>
+        </div>
+      
+        <div class="p-4 rounded-xl bg-slate-950/70 border border-brand-border/80 space-y-1.5">
+          <div class="flex items-center justify-between text-xs font-mono text-slate-400">
+            <span class="font-bold text-slate-200">阶段 03 · 提示词额度分档</span>
+            <span class="px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-400 text-[10px] font-mono border border-emerald-500/20">商业闭环</span>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed font-sans">自带账号低价档引流，Basic/Pro/Ultra 按每月提示词次数、思考深度与子代理数分档，商业授权全档包含。</p>
+          <div class="mt-2 text-xs font-mono text-emerald-300 flex items-center space-x-1.5"><span class="text-slate-500">🏁 阶段交付物:</span><span>四档订阅与额度计量上线</span></div>
+        </div>
+      
+        <div class="p-4 rounded-xl bg-slate-950/70 border border-brand-border/80 space-y-1.5">
+          <div class="flex items-center justify-between text-xs font-mono text-slate-400">
+            <span class="font-bold text-slate-200">阶段 04 · 社区实测帖冷启</span>
+            <span class="px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-400 text-[10px] font-mono border border-emerald-500/20">渠道冷启</span>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed font-sans">在宿主软件社区发完整建模过程录像与工程文件，让用户下载检查可编辑性；开源一个只读场景检查小工具引流。</p>
+          <div class="mt-2 text-xs font-mono text-emerald-300 flex items-center space-x-1.5"><span class="text-slate-500">🏁 阶段交付物:</span><span>社区种子用户与首批 30 个付费订阅</span></div>
+        </div>
+      
+      </div>
+    </section>
+
+    <!-- Pitfall Post-Mortem -->
+    <section class="rounded-2xl border border-rose-500/30 bg-rose-500/[0.03] p-6 sm:p-7 space-y-3">
+      <h2 class="text-lg font-bold text-rose-400 flex items-center space-x-2 font-mono">
+        <span>⚠️</span>
+        <span>避坑警戒与防范底线</span>
+      </h2>
+      <p class="text-sm text-rose-200/90 leading-relaxed font-sans">
+        AI 执行脚本等于在用户工程里动手，必须步步可撤销、危险操作先确认、工程自动备份；模型成本随步数爆炸，额度与步数预算要在执行前算清并明示；生成资产的版权与商业授权写清；宿主软件升级会改接口，版本适配要跟上。
+      </p>
+    </section>
+
+    <!-- Weaponry & Tool Stack -->
+    <section class="rounded-2xl border border-brand-border bg-brand-surface/40 p-6 sm:p-7 space-y-3">
+      <h2 class="text-lg font-bold text-white flex items-center space-x-2 font-mono">
+        <span>🧰</span>
+        <span>推荐工程与武器库工具链</span>
+      </h2>
+      <div class="flex flex-wrap gap-2">
+        
+          <span class="px-3 py-1.5 rounded-lg bg-slate-950 border border-brand-border text-xs font-mono text-emerald-400 font-medium">
+            # MCP 宿主连接
+          </span>
+        
+          <span class="px-3 py-1.5 rounded-lg bg-slate-950 border border-brand-border text-xs font-mono text-emerald-400 font-medium">
+            # 场景结构读写
+          </span>
+        
+          <span class="px-3 py-1.5 rounded-lg bg-slate-950 border border-brand-border text-xs font-mono text-emerald-400 font-medium">
+            # 步数与额度预算
+          </span>
+        
+          <span class="px-3 py-1.5 rounded-lg bg-slate-950 border border-brand-border text-xs font-mono text-emerald-400 font-medium">
+            # 可撤销操作日志
+          </span>
+        
+      </div>
+    </section>
+
+    <!-- High-Converting CTA Box -->
+    <section class="rounded-2xl border-2 border-emerald-500/40 bg-gradient-to-b from-emerald-500/10 via-brand-surface to-brand-surface p-6 sm:p-8 text-center space-y-4 shadow-xl shadow-emerald-500/10">
+      <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-400 text-xs font-mono font-bold">
+        <span>⚡</span>
+        <span>Stripe 官方安全收单 · 支付后秒级授权</span>
+      </div>
+      <h3 class="text-xl sm:text-2xl font-black text-white tracking-tight">
+        立即解锁该项目一手未脱敏源帖线索与开箱即用 AI 技能包
+      </h3>
+      <p class="text-xs sm:text-sm text-slate-300 max-w-xl mx-auto leading-relaxed">
+        包含创始人未经清洗的一手信源讨论贴、完整交付物架构图、实操 Prompt 库以及直接可导入 Cursor 和 Claude Code 的 SKILL.md 技能包。
+      </p>
+      
+      <div class="pt-2">
+        <a 
+          href="../../#3d-agent-blender-ai-modeling" 
+          class="w-full sm:w-auto inline-flex items-center justify-center space-x-2 px-6 sm:px-8 py-3.5 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-400 hover:from-emerald-400 hover:to-teal-300 text-slate-950 font-black text-sm tracking-wide shadow-lg shadow-emerald-500/20 transition-all cursor-pointer group"
+        >
+          <span>⚡ 前往实验室主站解锁完整项目</span>
+          <span class="font-mono group-hover:translate-x-1 transition-transform">➔</span>
+        </a>
+      </div>
+
+      <!-- Overseas Pricing Benchmark -->
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-950/80 border border-brand-border text-[11px] font-mono text-slate-300">
+        <span class="text-amber-400 font-bold">💡 对标海外商业情报库</span>
+        <span class="text-slate-600">·</span>
+        <span class="text-slate-400">BizPeel / Exploding Topics 年费 $300~$1,000+</span>
+        <span class="text-slate-600">·</span>
+        <span class="text-emerald-400 font-bold">MoneyLab VIP 仅零头 HK$299 买断全年</span>
+      </div>
+
+      <div class="flex items-center justify-center space-x-4 text-xs font-mono text-slate-400 pt-1">
+        <span>单篇买断：HK$29.90 (约 ¥27.5)</span>
+        <span>·</span>
+        <span>年度 VIP：HK$299 全库畅享</span>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-brand-border bg-[#060709] py-8 text-xs font-mono text-slate-500 text-center">
+    <div class="max-w-5xl mx-auto px-4 space-y-2">
+      <p>MoneyLab © 2026. All Solopreneur Playbooks Verified & Deconstructed.</p>
+      <div class="space-x-3 text-slate-400">
+        <a href="../../" class="hover:text-emerald-400 transition-colors">项目库</a>
+        <span>·</span>
+        <a href="https://m.ucncn.cn/sitemap.xml" class="hover:text-emerald-400 transition-colors">Sitemap</a>
+        <span>·</span>
+        <a href="https://ucncn.cn" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-400 transition-colors">UCNCN Portal ↗</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

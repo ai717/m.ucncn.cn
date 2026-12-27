@@ -1,5 +1,209 @@
 [
   {
+    "id": "ml-20261226-001",
+    "slug": "image-charts-chart-image-api",
+    "score": 70,
+    "rating_tier": "B",
+    "score_breakdown": {
+      "feasibility": 7,
+      "velocity": 5,
+      "ceiling": 7,
+      "reliability": 9
+    },
+    "source_url": "https://www.image-charts.com/pricing",
+    "created_at": "2026-12-26",
+    "title": "Image-Charts-Style Chart Image API: One URL Returns a Chart Image for Emails and Reports",
+    "category": "Micro-SaaS & Automation",
+    "tags": [
+      "Chart API",
+      "Developer Tools",
+      "Email Reports",
+      "URL Rendering",
+      "Subscription"
+    ],
+    "summary": "A chart image API for developers and operators who embed charts in emails, PDFs and chat bots: data goes in the URL, a chart image comes back, and the receiving side runs no chart library. Free tier is watermarked and unlimited, Business is $99/mo ($89 billed yearly) for no watermark and a custom domain, Enterprise is $249/mo ($224 yearly) for retina and compound charts. Benchmark Image-Charts verified via TrustMRR/Stripe on 2026-12-14: $6,022 MRR, 48 active subscriptions, about $548K all-time, started in 2016 as a solo side project (revenue, not profit). A copycat should serve one report scenario with branded templates; realistic target $600-$2,500/mo.",
+    "verdict": "High price, few sticky customers and zero platform dependence; developer acquisition is slow, so sell one templated report scenario, not a generic chart library.",
+    "metrics": {
+      "difficulty_stars": 2,
+      "tech_barrier": "★★☆☆☆ (2/5)",
+      "cycle_time": "1-2 weeks to MVP",
+      "initial_cost": "$20-$100",
+      "startup_cost": "$20-$100",
+      "est_monthly_profit": "$600 - $2,500 / mo (copycat steady state, one scenario)",
+      "revenue_model": "Free watermarked + Business $99/mo ($89 yearly) + Enterprise $249/mo ($224 yearly)"
+    },
+    "monetization_model": "Free watermarked + Business $99/mo ($89 yearly) + Enterprise $249/mo ($224 yearly)",
+    "deep_dive": {
+      "opportunity": "Serve one recurring report scenario with preset fields, colors and branding so customers only fill in numbers; the watermarked free tier spreads itself, HMAC signing stops abuse, and 48 subscriptions carrying $6,022 MRR shows this business needs the right customers, not many.",
+      "workflow": [
+        "Phase 01: Pick one weekly-report audience and interview 10 people on how charts are made today and what a watermark or outage costs.",
+        "Phase 02: Build server-side SVG/PNG rendering from URL parameters with HMAC-SHA256 signing, watermarked free tier and CDN cache.",
+        "Phase 03: Charge by tier for watermark removal, custom domain and retina output instead of per-image metering.",
+        "Phase 04: Publish free template pages for the scenario plus Zapier/Make integrations to capture search traffic."
+      ],
+      "risk_and_pitfalls": "Rendering is infrastructure: a broken image is a customer incident, so cache, rate-limit and add regional fallback. Signing keys live server-side only and must rotate. Cap free-tier speed per IP, and deepen one scenario instead of adding chart types.",
+      "tools": [
+        "Server-side chart rendering",
+        "HMAC URL signing",
+        "CDN cache",
+        "Zapier/Make integrations"
+      ]
+    }
+  },
+  {
+    "id": "ml-20261226-002",
+    "slug": "sublo-dual-subtitle-extension",
+    "score": 65,
+    "rating_tier": "C",
+    "score_breakdown": {
+      "feasibility": 8,
+      "velocity": 7,
+      "ceiling": 5,
+      "reliability": 6
+    },
+    "source_url": "https://subloapp.com/about/",
+    "created_at": "2026-12-26",
+    "title": "Sublo-Style Dual Subtitle Extension: Live Translation Under Streaming Subtitles, Daily Free Minutes as the Paywall",
+    "category": "Micro-SaaS & Automation",
+    "tags": [
+      "Browser Extension",
+      "Dual Subtitles",
+      "Language Learning",
+      "Streaming",
+      "Low-Price Subscription"
+    ],
+    "summary": "A browser extension for language learners and viewers whose language has no subtitle track: it reads the subtitle line the player is showing, translates it live and stacks it under the original across 12 platforms including Netflix, Prime, Disney+, HBO Max and Crunchyroll. Free daily minutes with no account; Pro is 2.89 EUR/mo billed yearly or 3.89 EUR monthly, activated by license key. Benchmark Sublo verified via TrustMRR/Stripe synced 2026-12-19: $2,445 MRR; BizPeel on 2026-12-20 counted $3,913 revenue in the past 30 days, up 47%, with revenue on all 30 days (revenue, not profit). A copycat should take one language pair or one platform gap; realistic target $400-$1,500/mo.",
+    "verdict": "Textbook paywall placement: free minutes shorter than one episode force a mid-episode decision; but the ticket is about $4 and the leader has 2M users, so take a language pair or platform gap.",
+    "metrics": {
+      "difficulty_stars": 1,
+      "tech_barrier": "★☆☆☆☆ (1/5)",
+      "cycle_time": "1 week to MVP",
+      "initial_cost": "$0-$50",
+      "startup_cost": "$0-$50",
+      "est_monthly_profit": "$400 - $1,500 / mo (copycat steady state, one language pair)",
+      "revenue_model": "Free daily minutes + Pro 2.89 EUR/mo yearly (34.68 EUR/yr) or 3.89 EUR monthly"
+    },
+    "monetization_model": "Free daily minutes + Pro 2.89 EUR/mo yearly (34.68 EUR/yr) or 3.89 EUR monthly",
+    "deep_dive": {
+      "opportunity": "The paywall sits mid-episode: free minutes run out before the episode ends, no signup and license-key activation keep friction near zero, and per-line translation caching keeps cost tiny. Do not build all platforms and languages; own one language pair or one ignored platform and its store keywords.",
+      "workflow": [
+        "Phase 01: Find platforms and language pairs the leader ignores; interview 10 viewers who learn by watching.",
+        "Phase 02: Read the player's subtitle DOM, translate line by line with caching, and stack the translation under the original in fullscreen.",
+        "Phase 03: Meter free minutes daily with no account; Pro removes the cap via license key, yearly price as the anchor.",
+        "Phase 04: Win store search with dual-subtitle long-tail titles and platform-coverage comparison pages."
+      ],
+      "risk_and_pitfalls": "Translate only subtitle lines already displayed; never break DRM, redistribute subtitle files or bypass platform paywalls. Platform redesigns break subtitle reading, so budget for fast fixes. Cache translations per line, guard the free allowance against abuse, and collect no viewing history.",
+      "tools": [
+        "Subtitle DOM reading",
+        "Per-line translation cache",
+        "Minute allowance metering",
+        "License-key subscription"
+      ]
+    }
+  },
+  {
+    "id": "ml-20261226-003",
+    "slug": "3d-agent-blender-ai-modeling",
+    "score": 65,
+    "rating_tier": "C",
+    "score_breakdown": {
+      "feasibility": 6,
+      "velocity": 6,
+      "ceiling": 7,
+      "reliability": 7
+    },
+    "source_url": "https://3d-agent.com/pricing",
+    "created_at": "2026-12-26",
+    "title": "3D-Agent-Style In-App AI Assistant: Lives Inside Blender and Builds Editable Models Step by Step",
+    "category": "AI Wrappers & B2B Solutions",
+    "tags": [
+      "Blender",
+      "AI Assistant",
+      "Pro Software Plugin",
+      "MCP",
+      "Credit Subscription"
+    ],
+    "summary": "An AI assistant for 3D modelers, arch-viz artists and indie game developers that lives inside Blender: through MCP and Blender's Python interface it builds editable quad-based models and rigs step by step in the user's own scene, instead of exporting a dead mesh from a website. Pricing is by monthly prompt credits: bring-your-own-account $14/mo, Basic $29 (100 prompts), Pro $39 (200), Ultra $99 (800), annual billing saves 23-34%. Benchmark 3D-Agent verified via TrustMRR/Stripe synced 2026-12-20: $6,639 MRR, about 240 subscriptions, $6,437 in the last 30 days, $41,916 all-time; the 2026-12-24 reading was about $6,700 MRR (revenue, not profit; model costs undisclosed). A copycat should pick another scriptable pro tool such as FreeCAD, KiCad or DaVinci; realistic target $800-$3,000/mo.",
+    "verdict": "Living inside the pro tool with editable output is the moat at about $28 per subscriber; model quality and inference cost both bite, so enter through a different scriptable pro tool.",
+    "metrics": {
+      "difficulty_stars": 3,
+      "tech_barrier": "★★★☆☆ (3/5)",
+      "cycle_time": "3-6 weeks to MVP",
+      "initial_cost": "$50-$300",
+      "startup_cost": "$50-$300",
+      "est_monthly_profit": "$800 - $3,000 / mo (copycat steady state, one host tool)",
+      "revenue_model": "Bring your own account $14/mo + Basic $29 (100 prompts) + Pro $39 (200) + Ultra $99 (800)"
+    },
+    "monetization_model": "Bring your own account $14/mo + Basic $29 (100 prompts) + Pro $39 (200) + Ultra $99 (800)",
+    "deep_dive": {
+      "opportunity": "Put the AI inside software the user already opens: MCP plus the host scripting API reads and writes the scene, output stays editable in the local project, and prompt-credit tiers pass model cost to usage. Pick another scriptable pro tool whose users pay, and build its object model and operation library.",
+      "workflow": [
+        "Phase 01: Choose a scriptable pro tool and interview 10 practitioners on repetitive build work and editability requirements.",
+        "Phase 02: Connect via MCP to the host scripting API; read scene structure, execute step by step with undo, and budget steps and credits per task.",
+        "Phase 03: Price by monthly prompts, thinking depth and sub-agents, with a bring-your-own-account entry tier and commercial license on every plan.",
+        "Phase 04: Post full build recordings and project files in the host community so users can inspect editability; open-source a read-only scene checker."
+      ],
+      "risk_and_pitfalls": "Executing scripts inside a user project demands undo on every step, confirmation for destructive actions and automatic backups. Model cost explodes with steps, so quote the budget before running. State asset copyright and commercial rights clearly, and track host version changes.",
+      "tools": [
+        "MCP host connection",
+        "Scene structure read/write",
+        "Step and credit budgeting",
+        "Undoable operation log"
+      ]
+    }
+  },
+  {
+    "id": "ml-20261226-004",
+    "slug": "novoads-spanish-ai-actor-ads",
+    "score": 60,
+    "rating_tier": "C",
+    "score_breakdown": {
+      "feasibility": 5,
+      "velocity": 6,
+      "ceiling": 7,
+      "reliability": 6
+    },
+    "source_url": "https://novoads.ai/en/blog/ai-video-ad-cost",
+    "created_at": "2026-12-26",
+    "title": "Novoads-Style Spanish-First AI Actor Ads: Paste a Script, Pick an Actor, Get a UGC-Style Video Ad",
+    "category": "AI Wrappers & B2B Solutions",
+    "tags": [
+      "AI Actors",
+      "Video Ads",
+      "Spanish Market",
+      "UGC Ads",
+      "Credit Subscription"
+    ],
+    "summary": "AI actor video ads for small sellers and agencies running short-video ads: paste a script, pick an actor, and get a vertical ad that looks filmed by a real person in minutes, with switchable video models and the credit cost shown before rendering. Spanish-first with public pricing: $1 three-day trial, Plus $49/mo for 1,000 credits, Ultra $129/mo for 3,000 credits, API and MCP on the lowest tier. Benchmark novoads verified via TrustMRR/Stripe on 2026-12-23: $4,660 MRR, 157 active subscriptions, $32,580 all-time; BizPeel on 2026-12-20 counted $6,071 revenue in the past 30 days, up 21% (revenue, not profit; ad and model costs undisclosed). A copycat should take one language or one product category; realistic target $600-$2,500/mo.",
+    "verdict": "Language gap plus public low pricing plus pre-render cost estimates is a real wedge; video model cost and ad spend eat margin, so this is a 60-point observe-and-test case for one small language or category.",
+    "metrics": {
+      "difficulty_stars": 3,
+      "tech_barrier": "★★★☆☆ (3/5)",
+      "cycle_time": "2-4 weeks to MVP",
+      "initial_cost": "$100-$500",
+      "startup_cost": "$100-$500",
+      "est_monthly_profit": "$600 - $2,500 / mo (copycat steady state, one language or category)",
+      "revenue_model": "$1 three-day trial + Plus $49/mo (1,000 credits) + Ultra $129/mo (3,000 credits)"
+    },
+    "monetization_model": "$1 three-day trial + Plus $49/mo (1,000 credits) + Ultra $129/mo (3,000 credits)",
+    "deep_dive": {
+      "opportunity": "Localize what leaders ignore: actor library, accents, interface and script templates for one language, public $49 pricing, a $1 trial, and credit estimates before every render (about $3 of credits per 8-second ad). Switchable models tune cost versus quality, and API/MCP on the lowest tier captures agency volume.",
+      "workflow": [
+        "Phase 01: Pick a language market or product category leaders have not localized; interview 10 sellers who run ads.",
+        "Phase 02: Build the script-to-video pipeline with actor library, voice, captions and multi-ratio export; estimate credits before rendering and refund failures automatically.",
+        "Phase 03: Convert a $1 three-day trial into monthly credit tiers with top-ups and API/MCP on the lowest tier.",
+        "Phase 04: Post same-script multi-actor comparisons with real campaign data in local seller communities; free hook templates as lead magnets."
+      ],
+      "risk_and_pitfalls": "Label AI-generated ads per platform rules; never fake real endorsements or clone celebrity likenesses. Keep actor image and voice licenses complete. Video model prices move, so leave margin in credit pricing and show consumption upfront. Guard the trial against abuse and publish refund rules.",
+      "tools": [
+        "AI actor library",
+        "Multi-model render scheduling",
+        "Credit estimation and refunds",
+        "Script hook templates"
+      ]
+    }
+  },
+  {
     "id": "ml-20261225-140",
     "slug": "northbound-threads-dual-store-digital-products",
     "score": 60,

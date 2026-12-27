@@ -1,5 +1,477 @@
 [
   {
+    "id": "ml-20261226-004",
+    "title": "novoads 式西语优先 AI 演员广告：贴脚本选演员出 UGC 风视频广告，1 美元试用转订阅加额度",
+    "title_en": "Novoads-Style Spanish-First AI Actor Ads: Paste a Script, Pick an Actor, Get a UGC-Style Video Ad",
+    "slug": "novoads-spanish-ai-actor-ads",
+    "category": "AI应用与服务",
+    "prototype": "C",
+    "tags": [
+      "AI演员",
+      "视频广告",
+      "西语市场",
+      "UGC广告",
+      "额度订阅"
+    ],
+    "summary": "给跑短视频广告的小卖家和代理商做 AI 演员视频广告：贴脚本、选演员、几分钟出一条像真人拍的竖版广告，可切换多个视频模型、渲染前明示额度消耗。西语优先、公开定价：1 美元 3 天试用，Plus 49 美元/月含 1,000 额度，Ultra 129 美元/月含 3,000 额度，API 与 MCP 最低档就给。对标 novoads 经 TrustMRR/Stripe 核验（2026-12-23）：MRR 4,660 美元、157 个活跃订阅、累计 32,580 美元；BizPeel 2026-12-20 统计近 30 天收入 6,071 美元、环比 +21%（流水非利润，投放与模型成本未公开）。复制者切一个语言或品类（如葡语、东南亚小语种或单一电商类目），务实目标月入 600~2,500 美元。",
+    "summary_en": "AI actor video ads for small sellers: paste a script, pick an actor, get a UGC-style vertical ad, Spanish-first with public pricing and credit estimates before rendering.",
+    "score": 60,
+    "rating_tier": "C",
+    "verdict": "语言空白加公开低价加渲染前明示成本是真切口；但视频模型成本与广告投放双吃毛利，60 分观察级，只宜切小语种或单类目小步验证。",
+    "score_breakdown": {
+      "feasibility": 5,
+      "velocity": 6,
+      "ceiling": 7,
+      "reliability": 6
+    },
+    "metrics": {
+      "difficulty_stars": 3,
+      "tech_barrier": "★★★☆☆ (3/5)",
+      "cycle_time": "2~4 周出 MVP",
+      "initial_cost": "$100~$500",
+      "startup_cost": "$100~$500",
+      "est_monthly_profit": "$600 ~ $2,500 / 月（复制者稳态，单语言/单类目口径）",
+      "revenue_model": "$1 三天试用 + Plus $49/月（1,000 额度）+ Ultra $129/月（3,000 额度），官网 2026-12 核实"
+    },
+    "monetization_model": "$1 三天试用 + Plus $49/月（1,000 额度）+ Ultra $129/月（3,000 额度），官网 2026-12 核实",
+    "core_thesis": {
+      "market_pain": "小卖家拍一条 UGC 风广告要找演员、寄样品、等剪辑，一条几百美元还等一周；头部 AI 演员工具英语优先、不公开价格、起步上百美元。西语和葡语卖家被晾在一边：演员长相口音不对、价格看不懂、试用门槛高。他们要的是今天就能上架测试的广告素材量。",
+      "opportunity_arbitrage": "切口是语言加价格透明：西语优先的演员库与界面、公开 49 美元档、1 美元试用降低第一次付费、渲染前把额度消耗算给用户看（一条 8 秒广告约 3 美元额度）。多模型可切换让成本和质量可调，API/MCP 最低档开放吃代理商批量需求。复制者选一个头部没认真做的语言或一个电商类目，把演员、口音、脚本模板做成本地化，而不是再拼模型。"
+    },
+    "workflow_steps": [
+      {
+        "phase": "阶段 01",
+        "stage_tag": "逆向洞察",
+        "title": "选语言或类目空白",
+        "detail": "选一个头部工具没本地化的语言市场或电商类目，访谈 10 个投广告的卖家：一条素材成本、测试频率、演员口音要求。",
+        "deliverable": "单语言/单类目需求规格"
+      },
+      {
+        "phase": "阶段 02",
+        "stage_tag": "极速构建",
+        "title": "脚本到成片流水线",
+        "detail": "演员库加配音加字幕加多比例导出，渲染前估算额度、失败自动退额度，多视频模型可切换。",
+        "deliverable": "贴脚本出竖版广告闭环"
+      },
+      {
+        "phase": "阶段 03",
+        "stage_tag": "商业闭环",
+        "title": "低价试用转额度订阅",
+        "detail": "1 美元 3 天试用带小额额度，Plus/Ultra 按月额度分档，额度包加购，API 与 MCP 最低档开放。",
+        "deliverable": "试用与额度订阅上线"
+      },
+      {
+        "phase": "阶段 04",
+        "stage_tag": "渠道冷启",
+        "title": "本地社群与素材实测",
+        "detail": "在目标语言的卖家社群发同脚本多演员对比素材与真实投放数据帖，免费脚本钩子模板引流。",
+        "deliverable": "社群种子卖家与首批 30 个付费订阅"
+      }
+    ],
+    "pitfalls_to_avoid": "AI 演员广告必须按投放平台规则标注 AI 生成，不冒充真人代言、不仿冒名人肖像；演员肖像与声音授权链要齐全；视频模型单价波动大，额度定价留足毛利垫并明示消耗；试用防薅（支付验证加额度上限），退款与失败退额度规则写清。",
+    "tools": [
+      "AI 演员库",
+      "多模型渲染调度",
+      "额度估算与退还",
+      "脚本钩子模板"
+    ],
+    "source_url": "https://novoads.ai/en/blog/ai-video-ad-cost",
+    "created_at": "2026-12-26",
+    "en": {
+      "title": "Novoads-Style Spanish-First AI Actor Ads: Paste a Script, Pick an Actor, Get a UGC-Style Video Ad",
+      "category": "AI Wrappers & B2B Solutions",
+      "tags": [
+        "AI Actors",
+        "Video Ads",
+        "Spanish Market",
+        "UGC Ads",
+        "Credit Subscription"
+      ],
+      "summary": "AI actor video ads for small sellers and agencies running short-video ads: paste a script, pick an actor, and get a vertical ad that looks filmed by a real person in minutes, with switchable video models and the credit cost shown before rendering. Spanish-first with public pricing: $1 three-day trial, Plus $49/mo for 1,000 credits, Ultra $129/mo for 3,000 credits, API and MCP on the lowest tier. Benchmark novoads verified via TrustMRR/Stripe on 2026-12-23: $4,660 MRR, 157 active subscriptions, $32,580 all-time; BizPeel on 2026-12-20 counted $6,071 revenue in the past 30 days, up 21% (revenue, not profit; ad and model costs undisclosed). A copycat should take one language or one product category; realistic target $600-$2,500/mo.",
+      "verdict": "Language gap plus public low pricing plus pre-render cost estimates is a real wedge; video model cost and ad spend eat margin, so this is a 60-point observe-and-test case for one small language or category.",
+      "metrics": {
+        "difficulty_stars": 3,
+        "tech_barrier": "★★★☆☆ (3/5)",
+        "cycle_time": "2-4 weeks to MVP",
+        "initial_cost": "$100-$500",
+        "startup_cost": "$100-$500",
+        "est_monthly_profit": "$600 - $2,500 / mo (copycat steady state, one language or category)",
+        "revenue_model": "$1 three-day trial + Plus $49/mo (1,000 credits) + Ultra $129/mo (3,000 credits)"
+      },
+      "monetization_model": "$1 three-day trial + Plus $49/mo (1,000 credits) + Ultra $129/mo (3,000 credits)",
+      "deep_dive": {
+        "opportunity": "Localize what leaders ignore: actor library, accents, interface and script templates for one language, public $49 pricing, a $1 trial, and credit estimates before every render (about $3 of credits per 8-second ad). Switchable models tune cost versus quality, and API/MCP on the lowest tier captures agency volume.",
+        "workflow": [
+          "Phase 01: Pick a language market or product category leaders have not localized; interview 10 sellers who run ads.",
+          "Phase 02: Build the script-to-video pipeline with actor library, voice, captions and multi-ratio export; estimate credits before rendering and refund failures automatically.",
+          "Phase 03: Convert a $1 three-day trial into monthly credit tiers with top-ups and API/MCP on the lowest tier.",
+          "Phase 04: Post same-script multi-actor comparisons with real campaign data in local seller communities; free hook templates as lead magnets."
+        ],
+        "risk_and_pitfalls": "Label AI-generated ads per platform rules; never fake real endorsements or clone celebrity likenesses. Keep actor image and voice licenses complete. Video model prices move, so leave margin in credit pricing and show consumption upfront. Guard the trial against abuse and publish refund rules.",
+        "tools": [
+          "AI actor library",
+          "Multi-model render scheduling",
+          "Credit estimation and refunds",
+          "Script hook templates"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ml-20261226-003",
+    "title": "3D-Agent 式专业软件内 AI 助手：住进 Blender 里一步步建可编辑模型，按提示词额度订阅",
+    "title_en": "3D-Agent-Style In-App AI Assistant: Lives Inside Blender and Builds Editable Models Step by Step",
+    "slug": "3d-agent-blender-ai-modeling",
+    "category": "AI应用与服务",
+    "prototype": "C",
+    "tags": [
+      "Blender",
+      "AI助手",
+      "专业软件插件",
+      "MCP",
+      "额度订阅"
+    ],
+    "summary": "给 3D 建模师、建筑可视化和独立游戏开发者做住在 Blender 里的 AI 助手：通过 MCP 和 Blender Python 接口在用户自己的场景里一步步建可编辑的四边面模型与骨骼，而不是在网页生成一坨改不动的网格再导出。定价按每月提示词额度：自带 AI 账号档 14 美元/月、Basic 29 美元（100 次）、Pro 39 美元（200 次）、Ultra 99 美元（800 次），年付省 23%~34%。对标 3D-Agent 经 TrustMRR/Stripe 核验（2026-12-20 同步）：MRR 6,639 美元、约 240 个订阅、近 30 天 6,437 美元、累计 41,916 美元；12 月 24 日读数 MRR 约 6,700 美元（流水非利润，模型成本未公开）。复制者换一个有脚本接口的专业软件（如 FreeCAD、KiCad、DaVinci）做同款，务实目标月入 800~3,000 美元。",
+    "summary_en": "An AI assistant that lives inside Blender and builds editable models step by step in the user's own scene, priced by monthly prompt credits.",
+    "score": 65,
+    "rating_tier": "C",
+    "verdict": "住进专业软件、产出可编辑是真护城河，客单价约 28 美元；但建模质量与模型成本双压，复制者应换一个脚本化专业软件切入而非正面打 Blender。",
+    "score_breakdown": {
+      "feasibility": 6,
+      "velocity": 6,
+      "ceiling": 7,
+      "reliability": 7
+    },
+    "metrics": {
+      "difficulty_stars": 3,
+      "tech_barrier": "★★★☆☆ (3/5)",
+      "cycle_time": "3~6 周出 MVP",
+      "initial_cost": "$50~$300",
+      "startup_cost": "$50~$300",
+      "est_monthly_profit": "$800 ~ $3,000 / 月（复制者稳态，单软件口径）",
+      "revenue_model": "自带账号 $14/月 + Basic $29（100 次）+ Pro $39（200 次）+ Ultra $99（800 次），官网 2026-12 核实"
+    },
+    "monetization_model": "自带账号 $14/月 + Basic $29（100 次）+ Pro $39（200 次）+ Ultra $99（800 次），官网 2026-12 核实",
+    "core_thesis": {
+      "market_pain": "网页 AI 生成 3D 模型导出的是改不动的死网格，建模师还得重拓扑、重绑骨骼，省下的时间全还回去。专业用户每天开着 Blender，他们要的是在自己场景里、按自己命名和层级、一步步可撤销地建模。Blender 免费开源、用户专业、脚本接口完整，是天然宿主。",
+      "opportunity_arbitrage": "机制是把 AI 塞进用户已经打开的软件：MCP 加宿主脚本接口读写场景，产出留在本地工程里可编辑，商业授权写进每档。按提示词次数和思考深度分档，把模型成本转嫁给用量；自带账号档用用户自己的 AI 订阅，进一步压成本。复制者选一个同样有脚本接口、用户愿意付费的专业软件（工程、电子、剪辑、CAD），做该领域的对象模型与操作库。"
+    },
+    "workflow_steps": [
+      {
+        "phase": "阶段 01",
+        "stage_tag": "逆向洞察",
+        "title": "选宿主软件与高频操作",
+        "detail": "选一个有脚本接口的专业软件，访谈 10 个从业者：哪类重复建模/搭建最耗时间、产出必须可编辑到什么程度。",
+        "deliverable": "宿主软件与前 20 个高频操作清单"
+      },
+      {
+        "phase": "阶段 02",
+        "stage_tag": "极速构建",
+        "title": "场景读写加步数预算",
+        "detail": "MCP 连接宿主脚本接口，读场景结构、执行分步操作、每步可撤销；给每次任务设步数与额度预算，超限先停再报。",
+        "deliverable": "在宿主内分步建模闭环"
+      },
+      {
+        "phase": "阶段 03",
+        "stage_tag": "商业闭环",
+        "title": "提示词额度分档",
+        "detail": "自带账号低价档引流，Basic/Pro/Ultra 按每月提示词次数、思考深度与子代理数分档，商业授权全档包含。",
+        "deliverable": "四档订阅与额度计量上线"
+      },
+      {
+        "phase": "阶段 04",
+        "stage_tag": "渠道冷启",
+        "title": "社区实测帖冷启",
+        "detail": "在宿主软件社区发完整建模过程录像与工程文件，让用户下载检查可编辑性；开源一个只读场景检查小工具引流。",
+        "deliverable": "社区种子用户与首批 30 个付费订阅"
+      }
+    ],
+    "pitfalls_to_avoid": "AI 执行脚本等于在用户工程里动手，必须步步可撤销、危险操作先确认、工程自动备份；模型成本随步数爆炸，额度与步数预算要在执行前算清并明示；生成资产的版权与商业授权写清；宿主软件升级会改接口，版本适配要跟上。",
+    "tools": [
+      "MCP 宿主连接",
+      "场景结构读写",
+      "步数与额度预算",
+      "可撤销操作日志"
+    ],
+    "source_url": "https://3d-agent.com/pricing",
+    "created_at": "2026-12-26",
+    "en": {
+      "title": "3D-Agent-Style In-App AI Assistant: Lives Inside Blender and Builds Editable Models Step by Step",
+      "category": "AI Wrappers & B2B Solutions",
+      "tags": [
+        "Blender",
+        "AI Assistant",
+        "Pro Software Plugin",
+        "MCP",
+        "Credit Subscription"
+      ],
+      "summary": "An AI assistant for 3D modelers, arch-viz artists and indie game developers that lives inside Blender: through MCP and Blender's Python interface it builds editable quad-based models and rigs step by step in the user's own scene, instead of exporting a dead mesh from a website. Pricing is by monthly prompt credits: bring-your-own-account $14/mo, Basic $29 (100 prompts), Pro $39 (200), Ultra $99 (800), annual billing saves 23-34%. Benchmark 3D-Agent verified via TrustMRR/Stripe synced 2026-12-20: $6,639 MRR, about 240 subscriptions, $6,437 in the last 30 days, $41,916 all-time; the 2026-12-24 reading was about $6,700 MRR (revenue, not profit; model costs undisclosed). A copycat should pick another scriptable pro tool such as FreeCAD, KiCad or DaVinci; realistic target $800-$3,000/mo.",
+      "verdict": "Living inside the pro tool with editable output is the moat at about $28 per subscriber; model quality and inference cost both bite, so enter through a different scriptable pro tool.",
+      "metrics": {
+        "difficulty_stars": 3,
+        "tech_barrier": "★★★☆☆ (3/5)",
+        "cycle_time": "3-6 weeks to MVP",
+        "initial_cost": "$50-$300",
+        "startup_cost": "$50-$300",
+        "est_monthly_profit": "$800 - $3,000 / mo (copycat steady state, one host tool)",
+        "revenue_model": "Bring your own account $14/mo + Basic $29 (100 prompts) + Pro $39 (200) + Ultra $99 (800)"
+      },
+      "monetization_model": "Bring your own account $14/mo + Basic $29 (100 prompts) + Pro $39 (200) + Ultra $99 (800)",
+      "deep_dive": {
+        "opportunity": "Put the AI inside software the user already opens: MCP plus the host scripting API reads and writes the scene, output stays editable in the local project, and prompt-credit tiers pass model cost to usage. Pick another scriptable pro tool whose users pay, and build its object model and operation library.",
+        "workflow": [
+          "Phase 01: Choose a scriptable pro tool and interview 10 practitioners on repetitive build work and editability requirements.",
+          "Phase 02: Connect via MCP to the host scripting API; read scene structure, execute step by step with undo, and budget steps and credits per task.",
+          "Phase 03: Price by monthly prompts, thinking depth and sub-agents, with a bring-your-own-account entry tier and commercial license on every plan.",
+          "Phase 04: Post full build recordings and project files in the host community so users can inspect editability; open-source a read-only scene checker."
+        ],
+        "risk_and_pitfalls": "Executing scripts inside a user project demands undo on every step, confirmation for destructive actions and automatic backups. Model cost explodes with steps, so quote the budget before running. State asset copyright and commercial rights clearly, and track host version changes.",
+        "tools": [
+          "MCP host connection",
+          "Scene structure read/write",
+          "Step and credit budgeting",
+          "Undoable operation log"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ml-20261226-002",
+    "title": "Sublo 式双语字幕插件：流媒体原字幕下叠一行实时翻译，每天免费 12 分钟卡在付费点上",
+    "title_en": "Sublo-Style Dual Subtitle Extension: Live Translation Under Streaming Subtitles, Daily Free Minutes as the Paywall",
+    "slug": "sublo-dual-subtitle-extension",
+    "category": "出海/独立开发",
+    "prototype": "B",
+    "tags": [
+      "浏览器插件",
+      "双语字幕",
+      "语言学习",
+      "流媒体",
+      "低价订阅"
+    ],
+    "summary": "给看外语剧学语言、或平台没自己母语字幕的人做浏览器插件：读播放器正在显示的字幕行，实时翻译后叠在原字幕下方，覆盖 Netflix、Prime、Disney+、HBO Max、Crunchyroll 等 12 个平台。免费每天限量分钟、无需账号，Pro 年付折合 2.89 欧元/月、月付 3.89 欧元，激活码开通。对标 Sublo 经 TrustMRR/Stripe 核验（2026-12-19 同步）：MRR 2,445 美元；BizPeel 2026-12-20 统计近 30 天收入 3,913 美元、环比 +47%、30 天天天有收入（流水非利润）。复制者切一个语言对或一个平台空白（如只做日语动漫双语），务实目标月入 400~1,500 美元。",
+    "summary_en": "Browser extension that stacks a live translation under streaming subtitles across 12 platforms, with daily free minutes as the paywall.",
+    "score": 65,
+    "rating_tier": "C",
+    "verdict": "付费点设计是教科书级：免费分钟短于一集、看一半必须决定；但客单价只有约 4 美元、头部竞品 200 万用户，复制者只能切语言对或平台空白。",
+    "score_breakdown": {
+      "feasibility": 8,
+      "velocity": 7,
+      "ceiling": 5,
+      "reliability": 6
+    },
+    "metrics": {
+      "difficulty_stars": 1,
+      "tech_barrier": "★☆☆☆☆ (1/5)",
+      "cycle_time": "1 周出 MVP",
+      "initial_cost": "$0~$50",
+      "startup_cost": "$0~$50",
+      "est_monthly_profit": "$400 ~ $1,500 / 月（复制者稳态，单语言对口径）",
+      "revenue_model": "免费每日限量分钟 + Pro €2.89/月年付（€34.68/年）或 €3.89/月付，官网 2026-12 核实"
+    },
+    "monetization_model": "免费每日限量分钟 + Pro €2.89/月年付（€34.68/年）或 €3.89/月付，官网 2026-12 核实",
+    "core_thesis": {
+      "market_pain": "学语言的人看外语剧要在原字幕和母语字幕之间来回切换、暂停查词；很多剧在平台上根本没有观众母语的字幕轨。头部插件 Language Reactor 约 200 万用户但只覆盖 Netflix 和 YouTube，Prime、HBO Max、Crunchyroll 上的观众没人管。用户付的钱买的是不断流的观看体验，价格低到不用想。",
+      "opportunity_arbitrage": "核心机制是付费墙位置：免费额度按分钟给、短于一集时长，看一半额度用完，决定付费的瞬间正在剧情里；无需注册、激活码开通，摩擦压到最低。翻译走大模型接口、按行缓存，单用户成本极低。复制者别做全平台全语言，选一个语言对（如中文学日语）或一个被头部忽略的平台，把商店关键词和对比页做透。"
+    },
+    "workflow_steps": [
+      {
+        "phase": "阶段 01",
+        "stage_tag": "逆向洞察",
+        "title": "选语言对或平台空白",
+        "detail": "查头部插件覆盖不到的平台与语言对，访谈 10 个追剧学语言的人：现在怎么切换字幕、哪部剧没母语字幕。",
+        "deliverable": "单语言对/单平台需求规格"
+      },
+      {
+        "phase": "阶段 02",
+        "stage_tag": "极速构建",
+        "title": "读字幕行加叠加翻译",
+        "detail": "插件读取播放器字幕 DOM，逐行翻译并缓存，译文叠在原字幕下方，全屏可用；只处理已显示字幕，不碰视频流。",
+        "deliverable": "双语叠加显示闭环"
+      },
+      {
+        "phase": "阶段 03",
+        "stage_tag": "商业闭环",
+        "title": "分钟额度付费墙",
+        "detail": "免费每天限量分钟、无需账号，Pro 激活码去限量，年付折合价锚定；额度在看剧中途用完才弹付费。",
+        "deliverable": "免费额度与 Pro 订阅上线"
+      },
+      {
+        "phase": "阶段 04",
+        "stage_tag": "渠道冷启",
+        "title": "商店搜索加对比页",
+        "detail": "Chrome/Edge/Firefox 商店标题埋双语字幕长尾词，做与头部插件的平台覆盖对比页承接搜索。",
+        "deliverable": "商店自然量与首批 100 个付费用户"
+      }
+    ],
+    "pitfalls_to_avoid": "只翻译播放器已显示的字幕行，绝不破解 DRM、不下载字幕文件分发、不绕过平台付费墙；平台改版会打断字幕读取，要做多平台适配与快速修复；翻译接口按行缓存控成本，免费额度防刷；商店审核写清权限用途，不收集观看记录。",
+    "tools": [
+      "字幕 DOM 读取",
+      "逐行翻译与缓存",
+      "分钟额度计量",
+      "激活码订阅"
+    ],
+    "source_url": "https://subloapp.com/about/",
+    "created_at": "2026-12-26",
+    "en": {
+      "title": "Sublo-Style Dual Subtitle Extension: Live Translation Under Streaming Subtitles, Daily Free Minutes as the Paywall",
+      "category": "Micro-SaaS & Automation",
+      "tags": [
+        "Browser Extension",
+        "Dual Subtitles",
+        "Language Learning",
+        "Streaming",
+        "Low-Price Subscription"
+      ],
+      "summary": "A browser extension for language learners and viewers whose language has no subtitle track: it reads the subtitle line the player is showing, translates it live and stacks it under the original across 12 platforms including Netflix, Prime, Disney+, HBO Max and Crunchyroll. Free daily minutes with no account; Pro is 2.89 EUR/mo billed yearly or 3.89 EUR monthly, activated by license key. Benchmark Sublo verified via TrustMRR/Stripe synced 2026-12-19: $2,445 MRR; BizPeel on 2026-12-20 counted $3,913 revenue in the past 30 days, up 47%, with revenue on all 30 days (revenue, not profit). A copycat should take one language pair or one platform gap; realistic target $400-$1,500/mo.",
+      "verdict": "Textbook paywall placement: free minutes shorter than one episode force a mid-episode decision; but the ticket is about $4 and the leader has 2M users, so take a language pair or platform gap.",
+      "metrics": {
+        "difficulty_stars": 1,
+        "tech_barrier": "★☆☆☆☆ (1/5)",
+        "cycle_time": "1 week to MVP",
+        "initial_cost": "$0-$50",
+        "startup_cost": "$0-$50",
+        "est_monthly_profit": "$400 - $1,500 / mo (copycat steady state, one language pair)",
+        "revenue_model": "Free daily minutes + Pro 2.89 EUR/mo yearly (34.68 EUR/yr) or 3.89 EUR monthly"
+      },
+      "monetization_model": "Free daily minutes + Pro 2.89 EUR/mo yearly (34.68 EUR/yr) or 3.89 EUR monthly",
+      "deep_dive": {
+        "opportunity": "The paywall sits mid-episode: free minutes run out before the episode ends, no signup and license-key activation keep friction near zero, and per-line translation caching keeps cost tiny. Do not build all platforms and languages; own one language pair or one ignored platform and its store keywords.",
+        "workflow": [
+          "Phase 01: Find platforms and language pairs the leader ignores; interview 10 viewers who learn by watching.",
+          "Phase 02: Read the player's subtitle DOM, translate line by line with caching, and stack the translation under the original in fullscreen.",
+          "Phase 03: Meter free minutes daily with no account; Pro removes the cap via license key, yearly price as the anchor.",
+          "Phase 04: Win store search with dual-subtitle long-tail titles and platform-coverage comparison pages."
+        ],
+        "risk_and_pitfalls": "Translate only subtitle lines already displayed; never break DRM, redistribute subtitle files or bypass platform paywalls. Platform redesigns break subtitle reading, so budget for fast fixes. Cache translations per line, guard the free allowance against abuse, and collect no viewing history.",
+        "tools": [
+          "Subtitle DOM reading",
+          "Per-line translation cache",
+          "Minute allowance metering",
+          "License-key subscription"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ml-20261226-001",
+    "title": "Image-Charts 式图表图片 API：一个 URL 出图表图片，塞进邮件和报表，按月订阅去水印",
+    "title_en": "Image-Charts-Style Chart Image API: One URL Returns a Chart Image for Emails and Reports",
+    "slug": "image-charts-chart-image-api",
+    "category": "出海/独立开发",
+    "prototype": "C",
+    "tags": [
+      "图表API",
+      "开发者工具",
+      "邮件报表",
+      "URL出图",
+      "订阅制"
+    ],
+    "summary": "给需要在邮件、PDF、聊天机器人里塞图表的开发者和运营做图片 API：把数据拼进 URL 就返回一张图表图片，接收端不用跑任何图表库。免费档带水印无限量，Business 99 美元/月（年付折合 89 美元）去水印加自有域名，Enterprise 249 美元/月（年付 224 美元）加高清与复合图。对标 Image-Charts 经 TrustMRR/Stripe 核验（2026-12-14）：MRR 6,022 美元、48 个活跃订阅、累计约 548,000 美元，2016 年单人业余项目起步（流水非利润）。复制者只宜切一个场景（如电商周报邮件图或 SaaS 用量报表图）做带品牌模板的版本，务实目标月入 600~2,500 美元。",
+    "summary_en": "Chart image API for emails and reports: data in the URL, chart image out, no chart library on the receiving side; paid tiers remove the watermark.",
+    "score": 70,
+    "rating_tier": "B",
+    "verdict": "客单价高、客户少而稳、零平台依赖是真优势；但开发者获客慢，复制者必须切一个报表场景带模板卖，不能做通用图表库硬碰。",
+    "score_breakdown": {
+      "feasibility": 7,
+      "velocity": 5,
+      "ceiling": 7,
+      "reliability": 9
+    },
+    "metrics": {
+      "difficulty_stars": 2,
+      "tech_barrier": "★★☆☆☆ (2/5)",
+      "cycle_time": "1~2 周出 MVP",
+      "initial_cost": "$20~$100",
+      "startup_cost": "$20~$100",
+      "est_monthly_profit": "$600 ~ $2,500 / 月（复制者稳态，单场景口径）",
+      "revenue_model": "免费带水印 + Business $99/月（年付 $89/月）+ Enterprise $249/月（年付 $224/月），官网 2026-11 核实"
+    },
+    "monetization_model": "免费带水印 + Business $99/月（年付 $89/月）+ Enterprise $249/月（年付 $224/月），官网 2026-11 核实",
+    "core_thesis": {
+      "market_pain": "邮件客户端、PDF 报表、Slack/飞书机器人里跑不了 JavaScript 图表库，团队要么在服务器上装无头浏览器截图（重、慢、易崩），要么手工做图贴进周报。真正付费的是已经把图表嵌进客户邮件的 SaaS 和代理商：水印不能出现在客户面前，图挂了就是事故，他们为稳定和去水印付 99 美元/月毫不犹豫。",
+      "opportunity_arbitrage": "切口不是再做一个通用图表 API，而是给一个场景做开箱模板：如 Shopify 卖家周报图、SaaS 用量月报图、广告投放日报图，数据字段、配色、品牌位都预置好，客户只填数字。免费带水印档让图自己传播（每张图都是广告），HMAC 签名防盗刷，自有域名档锁定企业客户。48 个订阅撑起 6,022 美元 MRR 说明这门生意不需要多客户，需要对的客户。"
+    },
+    "workflow_steps": [
+      {
+        "phase": "阶段 01",
+        "stage_tag": "逆向洞察",
+        "title": "锁定一个报表场景",
+        "detail": "选一个每周都要发图的人群（如电商运营、SaaS 客户成功），访谈 10 人：图现在怎么做、发给谁、水印和挂图各值多少钱。",
+        "deliverable": "单场景需求规格与 10 份访谈记录"
+      },
+      {
+        "phase": "阶段 02",
+        "stage_tag": "极速构建",
+        "title": "URL 出图加签名",
+        "detail": "服务端渲染 SVG/PNG，URL 参数带数据，HMAC-SHA256 签名防篡改与盗刷，免费档加水印，CDN 缓存。",
+        "deliverable": "可嵌入邮件的签名图表 URL 闭环"
+      },
+      {
+        "phase": "阶段 03",
+        "stage_tag": "商业闭环",
+        "title": "去水印分档收费",
+        "detail": "免费带水印无限量引流，Business 去水印加自有域名，Enterprise 加高清与复合图；按档位不限量比按张计费更省心。",
+        "deliverable": "三档订阅与签名密钥发放上线"
+      },
+      {
+        "phase": "阶段 04",
+        "stage_tag": "渠道冷启",
+        "title": "模板页吃搜索",
+        "detail": "放该场景的免费图表模板页与 Zapier/Make 集成承接搜索，在运营社群发周报自动化实测帖。",
+        "deliverable": "模板流量与首批 10 个付费团队"
+      }
+    ],
+    "pitfalls_to_avoid": "渲染服务是基础设施，挂图等于客户事故，必须做缓存、限流与多区域兜底；签名密钥泄露会被盗刷，密钥只放服务端并可轮换；不要承诺无限量又不限速，免费档按 IP 限速防滥用；通用图表类型别贪多，先把一个场景的模板做深。",
+    "tools": [
+      "服务端图表渲染",
+      "HMAC URL 签名",
+      "CDN 缓存",
+      "Zapier/Make 集成"
+    ],
+    "source_url": "https://www.image-charts.com/pricing",
+    "created_at": "2026-12-26",
+    "en": {
+      "title": "Image-Charts-Style Chart Image API: One URL Returns a Chart Image for Emails and Reports",
+      "category": "Micro-SaaS & Automation",
+      "tags": [
+        "Chart API",
+        "Developer Tools",
+        "Email Reports",
+        "URL Rendering",
+        "Subscription"
+      ],
+      "summary": "A chart image API for developers and operators who embed charts in emails, PDFs and chat bots: data goes in the URL, a chart image comes back, and the receiving side runs no chart library. Free tier is watermarked and unlimited, Business is $99/mo ($89 billed yearly) for no watermark and a custom domain, Enterprise is $249/mo ($224 yearly) for retina and compound charts. Benchmark Image-Charts verified via TrustMRR/Stripe on 2026-12-14: $6,022 MRR, 48 active subscriptions, about $548K all-time, started in 2016 as a solo side project (revenue, not profit). A copycat should serve one report scenario with branded templates; realistic target $600-$2,500/mo.",
+      "verdict": "High price, few sticky customers and zero platform dependence; developer acquisition is slow, so sell one templated report scenario, not a generic chart library.",
+      "metrics": {
+        "difficulty_stars": 2,
+        "tech_barrier": "★★☆☆☆ (2/5)",
+        "cycle_time": "1-2 weeks to MVP",
+        "initial_cost": "$20-$100",
+        "startup_cost": "$20-$100",
+        "est_monthly_profit": "$600 - $2,500 / mo (copycat steady state, one scenario)",
+        "revenue_model": "Free watermarked + Business $99/mo ($89 yearly) + Enterprise $249/mo ($224 yearly)"
+      },
+      "monetization_model": "Free watermarked + Business $99/mo ($89 yearly) + Enterprise $249/mo ($224 yearly)",
+      "deep_dive": {
+        "opportunity": "Serve one recurring report scenario with preset fields, colors and branding so customers only fill in numbers; the watermarked free tier spreads itself, HMAC signing stops abuse, and 48 subscriptions carrying $6,022 MRR shows this business needs the right customers, not many.",
+        "workflow": [
+          "Phase 01: Pick one weekly-report audience and interview 10 people on how charts are made today and what a watermark or outage costs.",
+          "Phase 02: Build server-side SVG/PNG rendering from URL parameters with HMAC-SHA256 signing, watermarked free tier and CDN cache.",
+          "Phase 03: Charge by tier for watermark removal, custom domain and retina output instead of per-image metering.",
+          "Phase 04: Publish free template pages for the scenario plus Zapier/Make integrations to capture search traffic."
+        ],
+        "risk_and_pitfalls": "Rendering is infrastructure: a broken image is a customer incident, so cache, rate-limit and add regional fallback. Signing keys live server-side only and must rotate. Cap free-tier speed per IP, and deepen one scenario instead of adding chart types.",
+        "tools": [
+          "Server-side chart rendering",
+          "HMAC URL signing",
+          "CDN cache",
+          "Zapier/Make integrations"
+        ]
+      }
+    }
+  },
+  {
     "id": "ml-20261227-146",
     "title": "UI Arc 式 Agent 可调用 UI 组件库：免费开源引流 + Pro 终身授权 249 美元",
     "title_en": "UI Arc-Style Agent-Callable UI Library: Free Open Components plus $249 Lifetime Pro",
