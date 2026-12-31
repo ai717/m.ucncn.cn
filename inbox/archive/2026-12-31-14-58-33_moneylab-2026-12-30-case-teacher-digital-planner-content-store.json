@@ -1,0 +1,117 @@
+[
+  {
+    "id": "ml-20261230-152",
+    "title": "教师自用数字计划表：小垂类账号卖 27 美元计划表叠加品牌合作",
+    "title_en": "Teacher Digital Planner: A Small Niche Account Selling a $27 Planner plus Brand Deals",
+    "slug": "teacher-digital-planner-content-store",
+    "category": "国内虚拟电商",
+    "tags": [
+      "MoneyLab",
+      "ML-0152",
+      "C级观察",
+      "数字产品"
+    ],
+    "summary": "六年级教师把自己日常用的 AI 辅助数字计划表做成 27 美元产品，2026-12-04 上架，12-29 累计售出 160+ 份；作者 Substack 自述 12 月总收入 6,385.40 美元，其中店铺（以计划表为主）3,426.22 美元、3 个 Substack 384.18 美元、品牌合作 1,575 美元、包月品牌伙伴 1,000 美元，无第三方支付核验。品牌收入约占四成、单月不可年化，且此前约三年发内容、第一年几乎无收入，另有约 3.1 万粉其他账号。复制者务实月入 500~3,000 美元，关键是本职人群真实自用工具加垂类小账号转化，不是泛模板店。",
+    "summary_en": "A sixth-grade teacher turned the AI-assisted digital planner she uses daily into a $27 product launched on 2026-12-04, selling 160+ copies by 2026-12-29. Her self-reported December income was $6,385.40: shop (mostly the planner) $3,426.22, three Substacks $384.18, brand deals $1,575 and one monthly brand partner $1,000, with no third-party payment verification. Brand money was about 40% and one month must not be annualised; she had posted for about three years with almost no income in year one and also holds a separate roughly 31,000-follower account. Copycats should target $500-$3,000/month via a tool genuinely used in their own job plus a small niche account, not a generic template store.",
+    "score": 60,
+    "rating_tier": "C",
+    "prototype": "D",
+    "verdict": "C级压线：本职自用工具切口真实、160+ 份销量与分项算术自洽；但全自述未核验、单月数据、品牌收入占比高、三年内容沉淀不可速成。",
+    "score_breakdown": {
+      "feasibility": 7,
+      "velocity": 5,
+      "ceiling": 6,
+      "reliability": 6
+    },
+    "metrics": {
+      "difficulty_stars": 3,
+      "tech_barrier": "★★★☆☆ (3/5)",
+      "cycle_time": "2~6 周出产品（不含账号沉淀）",
+      "initial_cost": "$0~$100",
+      "startup_cost": "$0~$100",
+      "est_monthly_profit": "$500 ~ $3,000 / 月（复制者口径）",
+      "revenue_model": "27美元一次性数字计划表 + 付费通讯 + 品牌合作（品牌收入与自有产品分开记账）"
+    },
+    "monetization_model": "27美元一次性数字计划表 + 付费通讯 + 品牌合作（品牌收入与自有产品分开记账）",
+    "core_thesis": {
+      "market_pain": "一线教师每周要排课、备课、家校沟通，通用计划表不贴合教学周节奏；同行在走廊里追问作者怎么用 AI 过完一周，说明痛点具象且有人愿意为现成方案付 27 美元。",
+      "opportunity_arbitrage": "把自己每天真在用的工具产品化，垂类小账号只对本职人群说话：387 粉上架首夜卖 4 份，33 天发约 250 条内容把粉丝从 208 做到 3,576。数字产品零边际成本，品牌合作是流量变现的第二层，但必须与自有产品收入分开看。"
+    },
+    "workflow_steps": [
+      {
+        "phase": "阶段 01",
+        "stage_tag": "逆向洞察",
+        "title": "锁定单一付费人群预售",
+        "detail": "访谈15名目标用户，确认现有替代方案的裂缝，预售或收订金验证付费意愿；答不清谁会用、现在怎么解决、为什么付钱就不立项。",
+        "deliverable": "人群、痛点证据与预售名单"
+      },
+      {
+        "phase": "阶段 02",
+        "stage_tag": "极速构建",
+        "title": "极简 MVP",
+        "detail": "只做核心闭环，合规路径先行（官方接口/人工确认/授权校验），其余砍掉；用专属 SKILL.md 模块三脚手架起步。",
+        "deliverable": "可收费 MVP"
+      },
+      {
+        "phase": "阶段 03",
+        "stage_tag": "商业闭环",
+        "title": "定价与收款",
+        "detail": "27美元一次性数字计划表 + 付费通讯 + 品牌合作（品牌收入与自有产品分开记账）；收款、MRR、利润分开记账，一次性/买断收入不年化，品牌合作收入与自有产品收入分开。",
+        "deliverable": "支付与授权闭环"
+      },
+      {
+        "phase": "阶段 04",
+        "stage_tag": "渠道冷启",
+        "title": "种子获客",
+        "detail": "垂类社区真诚演示、长尾搜索词与官方目录/集成页分发，拿前10~50个付费用户；每周复盘转化、流失与退款。",
+        "deliverable": "种子付费用户与复盘数据"
+      }
+    ],
+    "pitfalls_to_avoid": "收入全为作者自述、无支付核验，汇报与入库必须标注；12 月含节日与上架新鲜感，单月不可年化；品牌合作不可控、占四成时不能当作产品收入；三年内容沉淀与 3.1 万粉其他账号是隐藏成本，复制者先预售验证再投入；计划表内容须原创，勿搬运他人模板与校内资料。",
+    "tools": [
+      "数字产品店铺（Gumroad/Stan 等）",
+      "Substack/Ghost 付费通讯",
+      "短视频垂类账号",
+      "计划表生成脚本"
+    ],
+    "source_url": "https://whatitactuallytakes.substack.com/p/i-made-6385-in-december-heres-the",
+    "created_at": "2026-12-30",
+    "en": {
+      "title": "Teacher Digital Planner: A Small Niche Account Selling a $27 Planner plus Brand Deals",
+      "category": "Micro-SaaS & Automation",
+      "tags": [
+        "MoneyLab",
+        "Tier C"
+      ],
+      "summary": "A sixth-grade teacher turned the AI-assisted digital planner she uses daily into a $27 product launched on 2026-12-04, selling 160+ copies by 2026-12-29. Her self-reported December income was $6,385.40: shop (mostly the planner) $3,426.22, three Substacks $384.18, brand deals $1,575 and one monthly brand partner $1,000, with no third-party payment verification. Brand money was about 40% and one month must not be annualised; she had posted for about three years with almost no income in year one and also holds a separate roughly 31,000-follower account. Copycats should target $500-$3,000/month via a tool genuinely used in their own job plus a small niche account, not a generic template store.",
+      "verdict": "Tier C, worth watching: real paying demand with clear caveats stated in the summary; collections, MRR and profit are kept separate and unverified or stale figures are labelled as such.",
+      "metrics": {
+        "difficulty_stars": 3,
+        "tech_barrier": "3/5",
+        "cycle_time": "MVP in weeks, not months",
+        "initial_cost": "$0-$200",
+        "startup_cost": "$0-$200",
+        "est_monthly_profit": "$500-$3,000/mo",
+        "revenue_model": "One-off $27 digital planner plus paid newsletter and brand deals, tracked separately",
+        "clean_model": "One-off $27 digital planner plus paid newsletter and brand deals, tracked separately"
+      },
+      "monetization_model": "One-off $27 digital planner plus paid newsletter and brand deals, tracked separately",
+      "deep_dive": {
+        "opportunity": "Copy the narrow wedge, not the headline numbers: one vertical, compliant distribution, human approval where platforms require it, and honest separation of collections, MRR and profit.",
+        "workflow": [
+          "Phase 01: Interview 15 target users and presell to verify willingness to pay.",
+          "Phase 02: Build the smallest compliant MVP around the core loop only.",
+          "Phase 03: Wire pricing and payments; track collections, MRR and profit separately.",
+          "Phase 04: Acquire the first 10-50 paying users via niche communities and search."
+        ],
+        "risk_and_pitfalls": "Platform dependency, one-off revenue resetting monthly, and unverified or stale founder-reported figures must be labelled; use official APIs only.",
+        "tools": [
+          "Digital product storefront",
+          "Paid newsletter",
+          "Niche short-video account",
+          "Planner generator script"
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,117 @@
+[
+  {
+    "id": "ml-20261230-154",
+    "title": "Podcasts To Text 式播客链接转录：粘贴链接出转录稿与节目笔记，订阅 14~459 美元/月",
+    "title_en": "Podcasts To Text-Style Link Transcription: Paste a Link, Get Transcript and Show Notes at $14-$459/mo",
+    "slug": "podcasts-to-text-link-transcription",
+    "category": "出海/独立开发",
+    "tags": [
+      "MoneyLab",
+      "ML-0154",
+      "C级观察",
+      "播客转录"
+    ],
+    "summary": "单人开发：粘贴播客链接生成带说话人标注的转录稿、章节、节目笔记与社媒文案，免费档引流，订阅 14/39/79/459 美元/月，API/MCP 卖给开发者。TrustMRR 经 Stripe 核验（2026-12-25）：MRR 1,460 美元、95 个活跃订阅、近 30 天实收 1,392 美元、累计 11,619 美元；2026-12-21 起挂牌出售要价 55,000 美元。收入为流水非利润，转录成本未公开；创始人零广告自述与隐私页 Google Ads cookie 口径不一致。复制者务实月入 500~2,500 美元，须换一个垂直录音场景而非正面抢播客转录。",
+    "summary_en": "Solo-built tool that turns a pasted podcast link into a speaker-labelled transcript, chapters, show notes and social copy, with a free tier and $14/$39/$79/$459 monthly plans plus API and MCP access for developers. TrustMRR via Stripe verified on 2026-12-25: $1,460 MRR, 95 active subscriptions, $1,392 collected in the last 30 days and $11,619 all time; listed for sale since 2026-12-21 at a $55,000 asking price. Revenue is gross, not profit, transcription costs are undisclosed, and the founder zero-ads claim conflicts with a Google Ads cookie named in the privacy page. Copycats should target $500-$2,500/month in another vertical recording niche rather than head-on podcast transcription.",
+    "score": 63,
+    "rating_tier": "C",
+    "prototype": "C",
+    "verdict": "C级：Stripe 核验的真实订阅与单人可复制路径成立；但赛道拥挤、MRR 仅 1,460 美元且已挂牌出售，天花板与持续性都要打折。",
+    "score_breakdown": {
+      "feasibility": 7,
+      "velocity": 6,
+      "ceiling": 6,
+      "reliability": 6
+    },
+    "metrics": {
+      "difficulty_stars": 3,
+      "tech_barrier": "★★★☆☆ (3/5)",
+      "cycle_time": "2~4 周出 MVP",
+      "initial_cost": "$50~$200",
+      "startup_cost": "$50~$200",
+      "est_monthly_profit": "$500 ~ $2,500 / 月（复制者口径）",
+      "revenue_model": "免费档 + 14/39/79/459 美元/月订阅 + API 额外分钟包"
+    },
+    "monetization_model": "免费档 + 14/39/79/459 美元/月订阅 + API 额外分钟包",
+    "core_thesis": {
+      "market_pain": "播客创作者与内容团队每期要把音频变成可搜索的转录稿、章节与节目笔记，手工整理耗时；他们已经在搜 Spotify/Apple/YouTube 转录这类具体词，愿意为粘贴链接即出稿付月费。",
+      "opportunity_arbitrage": "租用转录 API 而非自研模型，自己只做链接解析、说话人标注、导出与 AI 草稿；每个来源与任务一个长尾搜索页承接意图，免费 30 分钟试用降低决策成本，API/MCP 把同一转录卖给开发者第二遍。"
+    },
+    "workflow_steps": [
+      {
+        "phase": "阶段 01",
+        "stage_tag": "逆向洞察",
+        "title": "锁定单一付费人群预售",
+        "detail": "访谈15名目标用户，确认现有替代方案的裂缝，预售或收订金验证付费意愿；答不清谁会用、现在怎么解决、为什么付钱就不立项。",
+        "deliverable": "人群、痛点证据与预售名单"
+      },
+      {
+        "phase": "阶段 02",
+        "stage_tag": "极速构建",
+        "title": "极简 MVP",
+        "detail": "只做核心闭环，合规路径先行（官方接口/人工确认/授权校验），其余砍掉；用专属 SKILL.md 模块三脚手架起步。",
+        "deliverable": "可收费 MVP"
+      },
+      {
+        "phase": "阶段 03",
+        "stage_tag": "商业闭环",
+        "title": "定价与收款",
+        "detail": "免费档 + 14/39/79/459 美元/月订阅 + API 额外分钟包；收款、MRR、利润分开记账，一次性/买断收入不年化，品牌合作收入与自有产品收入分开。",
+        "deliverable": "支付与授权闭环"
+      },
+      {
+        "phase": "阶段 04",
+        "stage_tag": "渠道冷启",
+        "title": "种子获客",
+        "detail": "垂类社区真诚演示、长尾搜索词与官方目录/集成页分发，拿前10~50个付费用户；每周复盘转化、流失与退款。",
+        "deliverable": "种子付费用户与复盘数据"
+      }
+    ],
+    "pitfalls_to_avoid": "转录他人节目涉及版权：条款须要求用户有权转录，不抓取平台禁止下载的音频（如 Spotify 走 RSS 匹配）；Otter/Descript/Rev 与平台原生转录都在场，正面同质必死，换垂直场景（讲座、销售电话、访谈）；转录 API 成本随分钟走，免费档与高档位须算毛利；挂牌出售是持续性警示，收入数字为流水非利润。",
+    "tools": [
+      "转录 API（LemonFox/Whisper 类）",
+      "Next.js + Supabase",
+      "Stripe 订阅",
+      "REST API / MCP 接口"
+    ],
+    "source_url": "https://aiolum.com/story/podcasts-to-text/",
+    "created_at": "2026-12-30",
+    "en": {
+      "title": "Podcasts To Text-Style Link Transcription: Paste a Link, Get Transcript and Show Notes at $14-$459/mo",
+      "category": "Micro-SaaS & Automation",
+      "tags": [
+        "MoneyLab",
+        "Tier C"
+      ],
+      "summary": "Solo-built tool that turns a pasted podcast link into a speaker-labelled transcript, chapters, show notes and social copy, with a free tier and $14/$39/$79/$459 monthly plans plus API and MCP access for developers. TrustMRR via Stripe verified on 2026-12-25: $1,460 MRR, 95 active subscriptions, $1,392 collected in the last 30 days and $11,619 all time; listed for sale since 2026-12-21 at a $55,000 asking price. Revenue is gross, not profit, transcription costs are undisclosed, and the founder zero-ads claim conflicts with a Google Ads cookie named in the privacy page. Copycats should target $500-$2,500/month in another vertical recording niche rather than head-on podcast transcription.",
+      "verdict": "Tier C, worth watching: real paying demand with clear caveats stated in the summary; collections, MRR and profit are kept separate and unverified or stale figures are labelled as such.",
+      "metrics": {
+        "difficulty_stars": 3,
+        "tech_barrier": "3/5",
+        "cycle_time": "MVP in weeks, not months",
+        "initial_cost": "$0-$200",
+        "startup_cost": "$0-$200",
+        "est_monthly_profit": "$500-$2,500/mo",
+        "revenue_model": "Free tier plus $14-$459/mo subscriptions and API minute packs",
+        "clean_model": "Free tier plus $14-$459/mo subscriptions and API minute packs"
+      },
+      "monetization_model": "Free tier plus $14-$459/mo subscriptions and API minute packs",
+      "deep_dive": {
+        "opportunity": "Copy the narrow wedge, not the headline numbers: one vertical, compliant distribution, human approval where platforms require it, and honest separation of collections, MRR and profit.",
+        "workflow": [
+          "Phase 01: Interview 15 target users and presell to verify willingness to pay.",
+          "Phase 02: Build the smallest compliant MVP around the core loop only.",
+          "Phase 03: Wire pricing and payments; track collections, MRR and profit separately.",
+          "Phase 04: Acquire the first 10-50 paying users via niche communities and search."
+        ],
+        "risk_and_pitfalls": "Platform dependency, one-off revenue resetting monthly, and unverified or stale founder-reported figures must be labelled; use official APIs only.",
+        "tools": [
+          "Transcription API",
+          "Next.js and Supabase",
+          "Stripe subscriptions",
+          "REST API and MCP"
+        ]
+      }
+    }
+  }
+]

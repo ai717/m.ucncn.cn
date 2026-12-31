@@ -1,9 +1,12 @@
 {
   "name": "MoneyLab Verified Blueprints Catalog",
   "site_url": "https://m.ucncn.cn/",
-  "updated_at": "2026-12-27",
-  "total_count": 81,
+  "updated_at": "2026-12-31",
+  "total_count": 84,
   "existing_slugs": [
+    "teacher-digital-planner-content-store",
+    "podcasts-to-text-link-transcription",
+    "adspirer-mcp-ad-account-tools",
     "novoads-spanish-ai-actor-ads",
     "3d-agent-blender-ai-modeling",
     "sublo-dual-subtitle-extension",
@@ -110,6 +113,64 @@
     "无代码模板资产"
   ],
   "projects": [
+    {
+      "id": "ml-20261230-152",
+      "slug": "teacher-digital-planner-content-store",
+      "title": "教师自用数字计划表：小垂类账号卖 27 美元计划表叠加品牌合作",
+      "category": "国内虚拟电商",
+      "tags": [
+        "MoneyLab",
+        "ML-0152",
+        "C级观察",
+        "数字产品"
+      ],
+      "score": 60,
+      "rating_tier": "C",
+      "summary": "六年级教师把自己日常用的 AI 辅助数字计划表做成 27 美元产品，2026-12-04 上架，12-29 累计售出 160+ 份；作者 Substack 自述 12 月总收入 6,385.40 美元，其中店铺（以计划表为主）3,426.22 美元、3 个 Substack 384.18 美元、品牌合作 1,575 美元、包月品牌伙伴 1,000 美元，无第三方支付核验。品牌收入约占四成、单月不可年化，且此前约三年发内容、第一年几乎无收入，另有约 3.1 万粉其他账号。复制者务实月入 500~3,000 美元，关键是本职人群真实自用工具加垂类小账号转化，不是泛模板店。",
+      "monetization_model": "27美元一次性数字计划表 + 付费通讯 + 品牌合作（品牌收入与自有产品分开记账）",
+      "est_monthly_profit": "$500 ~ $3,000 / 月（复制者口径）",
+      "landing_url_zh": "https://m.ucncn.cn/p/teacher-digital-planner-content-store/",
+      "landing_url_en": "https://m.ucncn.cn/en/p/teacher-digital-planner-content-store/"
+    },
+    {
+      "id": "ml-20261230-154",
+      "slug": "podcasts-to-text-link-transcription",
+      "title": "Podcasts To Text 式播客链接转录：粘贴链接出转录稿与节目笔记，订阅 14~459 美元/月",
+      "category": "出海/独立开发",
+      "tags": [
+        "MoneyLab",
+        "ML-0154",
+        "C级观察",
+        "播客转录"
+      ],
+      "score": 63,
+      "rating_tier": "C",
+      "summary": "单人开发：粘贴播客链接生成带说话人标注的转录稿、章节、节目笔记与社媒文案，免费档引流，订阅 14/39/79/459 美元/月，API/MCP 卖给开发者。TrustMRR 经 Stripe 核验（2026-12-25）：MRR 1,460 美元、95 个活跃订阅、近 30 天实收 1,392 美元、累计 11,619 美元；2026-12-21 起挂牌出售要价 55,000 美元。收入为流水非利润，转录成本未公开；创始人零广告自述与隐私页 Google Ads cookie 口径不一致。复制者务实月入 500~2,500 美元，须换一个垂直录音场景而非正面抢播客转录。",
+      "monetization_model": "免费档 + 14/39/79/459 美元/月订阅 + API 额外分钟包",
+      "est_monthly_profit": "$500 ~ $2,500 / 月（复制者口径）",
+      "landing_url_zh": "https://m.ucncn.cn/p/podcasts-to-text-link-transcription/",
+      "landing_url_en": "https://m.ucncn.cn/en/p/podcasts-to-text-link-transcription/"
+    },
+    {
+      "id": "ml-20261230-155",
+      "slug": "adspirer-mcp-ad-account-tools",
+      "title": "Adspirer 式 MCP 广告工具：让 AI 助手操作多平台广告账户，按工具调用量收费",
+      "category": "AI应用与服务",
+      "tags": [
+        "MoneyLab",
+        "ML-0155",
+        "C级观察",
+        "MCP",
+        "广告自动化"
+      ],
+      "score": 63,
+      "rating_tier": "C",
+      "summary": "通过 MCP 让 ChatGPT/Claude 等 AI 助手直接操作 Google/Meta/LinkedIn/TikTok/Amazon 广告账户，按工具调用量订阅收费（49 美元/150 次、99 美元/600 次、199 美元/3,000 次），广告费不经 Adspirer，靠 ChatGPT/Claude 应用目录分发。TrustMRR 经 Stripe 核验但已过期：2026-06-29 最后同步 MRR 54,684 美元、742 个活跃订阅、此前 30 天实收 70,229 美元、累计 183,917 美元，此后密钥过期、无核验数据，现状不可知。与已入选 NotFair（AI 代管 Google Ads）的区别是多平台 MCP 工具层加调用量计费加目录分发。复制者务实月入 1,000~8,000 美元，前提是选一个官方 API 齐全的垂直专业软件而非正面复制广告赛道。",
+      "monetization_model": "按工具调用量订阅 49/99/199 美元/月，广告费由平台直接向客户收取",
+      "est_monthly_profit": "$1,000 ~ $8,000 / 月（复制者口径）",
+      "landing_url_zh": "https://m.ucncn.cn/p/adspirer-mcp-ad-account-tools/",
+      "landing_url_en": "https://m.ucncn.cn/en/p/adspirer-mcp-ad-account-tools/"
+    },
     {
       "id": "ml-20261226-004",
       "slug": "novoads-spanish-ai-actor-ads",

@@ -1,5 +1,351 @@
 [
   {
+    "id": "ml-20261230-152",
+    "title": "教师自用数字计划表：小垂类账号卖 27 美元计划表叠加品牌合作",
+    "title_en": "Teacher Digital Planner: A Small Niche Account Selling a $27 Planner plus Brand Deals",
+    "slug": "teacher-digital-planner-content-store",
+    "category": "国内虚拟电商",
+    "tags": [
+      "MoneyLab",
+      "ML-0152",
+      "C级观察",
+      "数字产品"
+    ],
+    "summary": "六年级教师把自己日常用的 AI 辅助数字计划表做成 27 美元产品，2026-12-04 上架，12-29 累计售出 160+ 份；作者 Substack 自述 12 月总收入 6,385.40 美元，其中店铺（以计划表为主）3,426.22 美元、3 个 Substack 384.18 美元、品牌合作 1,575 美元、包月品牌伙伴 1,000 美元，无第三方支付核验。品牌收入约占四成、单月不可年化，且此前约三年发内容、第一年几乎无收入，另有约 3.1 万粉其他账号。复制者务实月入 500~3,000 美元，关键是本职人群真实自用工具加垂类小账号转化，不是泛模板店。",
+    "summary_en": "A sixth-grade teacher turned the AI-assisted digital planner she uses daily into a $27 product launched on 2026-12-04, selling 160+ copies by 2026-12-29. Her self-reported December income was $6,385.40: shop (mostly the planner) $3,426.22, three Substacks $384.18, brand deals $1,575 and one monthly brand partner $1,000, with no third-party payment verification. Brand money was about 40% and one month must not be annualised; she had posted for about three years with almost no income in year one and also holds a separate roughly 31,000-follower account. Copycats should target $500-$3,000/month via a tool genuinely used in their own job plus a small niche account, not a generic template store.",
+    "score": 60,
+    "rating_tier": "C",
+    "prototype": "D",
+    "verdict": "C级压线：本职自用工具切口真实、160+ 份销量与分项算术自洽；但全自述未核验、单月数据、品牌收入占比高、三年内容沉淀不可速成。",
+    "score_breakdown": {
+      "feasibility": 7,
+      "velocity": 5,
+      "ceiling": 6,
+      "reliability": 6
+    },
+    "metrics": {
+      "difficulty_stars": 3,
+      "tech_barrier": "★★★☆☆ (3/5)",
+      "cycle_time": "2~6 周出产品（不含账号沉淀）",
+      "initial_cost": "$0~$100",
+      "startup_cost": "$0~$100",
+      "est_monthly_profit": "$500 ~ $3,000 / 月（复制者口径）",
+      "revenue_model": "27美元一次性数字计划表 + 付费通讯 + 品牌合作（品牌收入与自有产品分开记账）"
+    },
+    "monetization_model": "27美元一次性数字计划表 + 付费通讯 + 品牌合作（品牌收入与自有产品分开记账）",
+    "core_thesis": {
+      "market_pain": "一线教师每周要排课、备课、家校沟通，通用计划表不贴合教学周节奏；同行在走廊里追问作者怎么用 AI 过完一周，说明痛点具象且有人愿意为现成方案付 27 美元。",
+      "opportunity_arbitrage": "把自己每天真在用的工具产品化，垂类小账号只对本职人群说话：387 粉上架首夜卖 4 份，33 天发约 250 条内容把粉丝从 208 做到 3,576。数字产品零边际成本，品牌合作是流量变现的第二层，但必须与自有产品收入分开看。"
+    },
+    "workflow_steps": [
+      {
+        "phase": "阶段 01",
+        "stage_tag": "逆向洞察",
+        "title": "锁定单一付费人群预售",
+        "detail": "访谈15名目标用户，确认现有替代方案的裂缝，预售或收订金验证付费意愿；答不清谁会用、现在怎么解决、为什么付钱就不立项。",
+        "deliverable": "人群、痛点证据与预售名单"
+      },
+      {
+        "phase": "阶段 02",
+        "stage_tag": "极速构建",
+        "title": "极简 MVP",
+        "detail": "只做核心闭环，合规路径先行（官方接口/人工确认/授权校验），其余砍掉；用专属 SKILL.md 模块三脚手架起步。",
+        "deliverable": "可收费 MVP"
+      },
+      {
+        "phase": "阶段 03",
+        "stage_tag": "商业闭环",
+        "title": "定价与收款",
+        "detail": "27美元一次性数字计划表 + 付费通讯 + 品牌合作（品牌收入与自有产品分开记账）；收款、MRR、利润分开记账，一次性/买断收入不年化，品牌合作收入与自有产品收入分开。",
+        "deliverable": "支付与授权闭环"
+      },
+      {
+        "phase": "阶段 04",
+        "stage_tag": "渠道冷启",
+        "title": "种子获客",
+        "detail": "垂类社区真诚演示、长尾搜索词与官方目录/集成页分发，拿前10~50个付费用户；每周复盘转化、流失与退款。",
+        "deliverable": "种子付费用户与复盘数据"
+      }
+    ],
+    "pitfalls_to_avoid": "收入全为作者自述、无支付核验，汇报与入库必须标注；12 月含节日与上架新鲜感，单月不可年化；品牌合作不可控、占四成时不能当作产品收入；三年内容沉淀与 3.1 万粉其他账号是隐藏成本，复制者先预售验证再投入；计划表内容须原创，勿搬运他人模板与校内资料。",
+    "tools": [
+      "数字产品店铺（Gumroad/Stan 等）",
+      "Substack/Ghost 付费通讯",
+      "短视频垂类账号",
+      "计划表生成脚本"
+    ],
+    "source_url": "https://whatitactuallytakes.substack.com/p/i-made-6385-in-december-heres-the",
+    "created_at": "2026-12-30",
+    "en": {
+      "title": "Teacher Digital Planner: A Small Niche Account Selling a $27 Planner plus Brand Deals",
+      "category": "Micro-SaaS & Automation",
+      "tags": [
+        "MoneyLab",
+        "Tier C"
+      ],
+      "summary": "A sixth-grade teacher turned the AI-assisted digital planner she uses daily into a $27 product launched on 2026-12-04, selling 160+ copies by 2026-12-29. Her self-reported December income was $6,385.40: shop (mostly the planner) $3,426.22, three Substacks $384.18, brand deals $1,575 and one monthly brand partner $1,000, with no third-party payment verification. Brand money was about 40% and one month must not be annualised; she had posted for about three years with almost no income in year one and also holds a separate roughly 31,000-follower account. Copycats should target $500-$3,000/month via a tool genuinely used in their own job plus a small niche account, not a generic template store.",
+      "verdict": "Tier C, worth watching: real paying demand with clear caveats stated in the summary; collections, MRR and profit are kept separate and unverified or stale figures are labelled as such.",
+      "metrics": {
+        "difficulty_stars": 3,
+        "tech_barrier": "3/5",
+        "cycle_time": "MVP in weeks, not months",
+        "initial_cost": "$0-$200",
+        "startup_cost": "$0-$200",
+        "est_monthly_profit": "$500-$3,000/mo",
+        "revenue_model": "One-off $27 digital planner plus paid newsletter and brand deals, tracked separately",
+        "clean_model": "One-off $27 digital planner plus paid newsletter and brand deals, tracked separately"
+      },
+      "monetization_model": "One-off $27 digital planner plus paid newsletter and brand deals, tracked separately",
+      "deep_dive": {
+        "opportunity": "Copy the narrow wedge, not the headline numbers: one vertical, compliant distribution, human approval where platforms require it, and honest separation of collections, MRR and profit.",
+        "workflow": [
+          "Phase 01: Interview 15 target users and presell to verify willingness to pay.",
+          "Phase 02: Build the smallest compliant MVP around the core loop only.",
+          "Phase 03: Wire pricing and payments; track collections, MRR and profit separately.",
+          "Phase 04: Acquire the first 10-50 paying users via niche communities and search."
+        ],
+        "risk_and_pitfalls": "Platform dependency, one-off revenue resetting monthly, and unverified or stale founder-reported figures must be labelled; use official APIs only.",
+        "tools": [
+          "Digital product storefront",
+          "Paid newsletter",
+          "Niche short-video account",
+          "Planner generator script"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ml-20261230-154",
+    "title": "Podcasts To Text 式播客链接转录：粘贴链接出转录稿与节目笔记，订阅 14~459 美元/月",
+    "title_en": "Podcasts To Text-Style Link Transcription: Paste a Link, Get Transcript and Show Notes at $14-$459/mo",
+    "slug": "podcasts-to-text-link-transcription",
+    "category": "出海/独立开发",
+    "tags": [
+      "MoneyLab",
+      "ML-0154",
+      "C级观察",
+      "播客转录"
+    ],
+    "summary": "单人开发：粘贴播客链接生成带说话人标注的转录稿、章节、节目笔记与社媒文案，免费档引流，订阅 14/39/79/459 美元/月，API/MCP 卖给开发者。TrustMRR 经 Stripe 核验（2026-12-25）：MRR 1,460 美元、95 个活跃订阅、近 30 天实收 1,392 美元、累计 11,619 美元；2026-12-21 起挂牌出售要价 55,000 美元。收入为流水非利润，转录成本未公开；创始人零广告自述与隐私页 Google Ads cookie 口径不一致。复制者务实月入 500~2,500 美元，须换一个垂直录音场景而非正面抢播客转录。",
+    "summary_en": "Solo-built tool that turns a pasted podcast link into a speaker-labelled transcript, chapters, show notes and social copy, with a free tier and $14/$39/$79/$459 monthly plans plus API and MCP access for developers. TrustMRR via Stripe verified on 2026-12-25: $1,460 MRR, 95 active subscriptions, $1,392 collected in the last 30 days and $11,619 all time; listed for sale since 2026-12-21 at a $55,000 asking price. Revenue is gross, not profit, transcription costs are undisclosed, and the founder zero-ads claim conflicts with a Google Ads cookie named in the privacy page. Copycats should target $500-$2,500/month in another vertical recording niche rather than head-on podcast transcription.",
+    "score": 63,
+    "rating_tier": "C",
+    "prototype": "C",
+    "verdict": "C级：Stripe 核验的真实订阅与单人可复制路径成立；但赛道拥挤、MRR 仅 1,460 美元且已挂牌出售，天花板与持续性都要打折。",
+    "score_breakdown": {
+      "feasibility": 7,
+      "velocity": 6,
+      "ceiling": 6,
+      "reliability": 6
+    },
+    "metrics": {
+      "difficulty_stars": 3,
+      "tech_barrier": "★★★☆☆ (3/5)",
+      "cycle_time": "2~4 周出 MVP",
+      "initial_cost": "$50~$200",
+      "startup_cost": "$50~$200",
+      "est_monthly_profit": "$500 ~ $2,500 / 月（复制者口径）",
+      "revenue_model": "免费档 + 14/39/79/459 美元/月订阅 + API 额外分钟包"
+    },
+    "monetization_model": "免费档 + 14/39/79/459 美元/月订阅 + API 额外分钟包",
+    "core_thesis": {
+      "market_pain": "播客创作者与内容团队每期要把音频变成可搜索的转录稿、章节与节目笔记，手工整理耗时；他们已经在搜 Spotify/Apple/YouTube 转录这类具体词，愿意为粘贴链接即出稿付月费。",
+      "opportunity_arbitrage": "租用转录 API 而非自研模型，自己只做链接解析、说话人标注、导出与 AI 草稿；每个来源与任务一个长尾搜索页承接意图，免费 30 分钟试用降低决策成本，API/MCP 把同一转录卖给开发者第二遍。"
+    },
+    "workflow_steps": [
+      {
+        "phase": "阶段 01",
+        "stage_tag": "逆向洞察",
+        "title": "锁定单一付费人群预售",
+        "detail": "访谈15名目标用户，确认现有替代方案的裂缝，预售或收订金验证付费意愿；答不清谁会用、现在怎么解决、为什么付钱就不立项。",
+        "deliverable": "人群、痛点证据与预售名单"
+      },
+      {
+        "phase": "阶段 02",
+        "stage_tag": "极速构建",
+        "title": "极简 MVP",
+        "detail": "只做核心闭环，合规路径先行（官方接口/人工确认/授权校验），其余砍掉；用专属 SKILL.md 模块三脚手架起步。",
+        "deliverable": "可收费 MVP"
+      },
+      {
+        "phase": "阶段 03",
+        "stage_tag": "商业闭环",
+        "title": "定价与收款",
+        "detail": "免费档 + 14/39/79/459 美元/月订阅 + API 额外分钟包；收款、MRR、利润分开记账，一次性/买断收入不年化，品牌合作收入与自有产品收入分开。",
+        "deliverable": "支付与授权闭环"
+      },
+      {
+        "phase": "阶段 04",
+        "stage_tag": "渠道冷启",
+        "title": "种子获客",
+        "detail": "垂类社区真诚演示、长尾搜索词与官方目录/集成页分发，拿前10~50个付费用户；每周复盘转化、流失与退款。",
+        "deliverable": "种子付费用户与复盘数据"
+      }
+    ],
+    "pitfalls_to_avoid": "转录他人节目涉及版权：条款须要求用户有权转录，不抓取平台禁止下载的音频（如 Spotify 走 RSS 匹配）；Otter/Descript/Rev 与平台原生转录都在场，正面同质必死，换垂直场景（讲座、销售电话、访谈）；转录 API 成本随分钟走，免费档与高档位须算毛利；挂牌出售是持续性警示，收入数字为流水非利润。",
+    "tools": [
+      "转录 API（LemonFox/Whisper 类）",
+      "Next.js + Supabase",
+      "Stripe 订阅",
+      "REST API / MCP 接口"
+    ],
+    "source_url": "https://aiolum.com/story/podcasts-to-text/",
+    "created_at": "2026-12-30",
+    "en": {
+      "title": "Podcasts To Text-Style Link Transcription: Paste a Link, Get Transcript and Show Notes at $14-$459/mo",
+      "category": "Micro-SaaS & Automation",
+      "tags": [
+        "MoneyLab",
+        "Tier C"
+      ],
+      "summary": "Solo-built tool that turns a pasted podcast link into a speaker-labelled transcript, chapters, show notes and social copy, with a free tier and $14/$39/$79/$459 monthly plans plus API and MCP access for developers. TrustMRR via Stripe verified on 2026-12-25: $1,460 MRR, 95 active subscriptions, $1,392 collected in the last 30 days and $11,619 all time; listed for sale since 2026-12-21 at a $55,000 asking price. Revenue is gross, not profit, transcription costs are undisclosed, and the founder zero-ads claim conflicts with a Google Ads cookie named in the privacy page. Copycats should target $500-$2,500/month in another vertical recording niche rather than head-on podcast transcription.",
+      "verdict": "Tier C, worth watching: real paying demand with clear caveats stated in the summary; collections, MRR and profit are kept separate and unverified or stale figures are labelled as such.",
+      "metrics": {
+        "difficulty_stars": 3,
+        "tech_barrier": "3/5",
+        "cycle_time": "MVP in weeks, not months",
+        "initial_cost": "$0-$200",
+        "startup_cost": "$0-$200",
+        "est_monthly_profit": "$500-$2,500/mo",
+        "revenue_model": "Free tier plus $14-$459/mo subscriptions and API minute packs",
+        "clean_model": "Free tier plus $14-$459/mo subscriptions and API minute packs"
+      },
+      "monetization_model": "Free tier plus $14-$459/mo subscriptions and API minute packs",
+      "deep_dive": {
+        "opportunity": "Copy the narrow wedge, not the headline numbers: one vertical, compliant distribution, human approval where platforms require it, and honest separation of collections, MRR and profit.",
+        "workflow": [
+          "Phase 01: Interview 15 target users and presell to verify willingness to pay.",
+          "Phase 02: Build the smallest compliant MVP around the core loop only.",
+          "Phase 03: Wire pricing and payments; track collections, MRR and profit separately.",
+          "Phase 04: Acquire the first 10-50 paying users via niche communities and search."
+        ],
+        "risk_and_pitfalls": "Platform dependency, one-off revenue resetting monthly, and unverified or stale founder-reported figures must be labelled; use official APIs only.",
+        "tools": [
+          "Transcription API",
+          "Next.js and Supabase",
+          "Stripe subscriptions",
+          "REST API and MCP"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ml-20261230-155",
+    "title": "Adspirer 式 MCP 广告工具：让 AI 助手操作多平台广告账户，按工具调用量收费",
+    "title_en": "Adspirer-Style MCP Ad Tools: Let AI Assistants Operate Multi-Platform Ad Accounts, Priced per Tool Call",
+    "slug": "adspirer-mcp-ad-account-tools",
+    "category": "AI应用与服务",
+    "tags": [
+      "MoneyLab",
+      "ML-0155",
+      "C级观察",
+      "MCP",
+      "广告自动化"
+    ],
+    "summary": "通过 MCP 让 ChatGPT/Claude 等 AI 助手直接操作 Google/Meta/LinkedIn/TikTok/Amazon 广告账户，按工具调用量订阅收费（49 美元/150 次、99 美元/600 次、199 美元/3,000 次），广告费不经 Adspirer，靠 ChatGPT/Claude 应用目录分发。TrustMRR 经 Stripe 核验但已过期：2026-06-29 最后同步 MRR 54,684 美元、742 个活跃订阅、此前 30 天实收 70,229 美元、累计 183,917 美元，此后密钥过期、无核验数据，现状不可知。与已入选 NotFair（AI 代管 Google Ads）的区别是多平台 MCP 工具层加调用量计费加目录分发。复制者务实月入 1,000~8,000 美元，前提是选一个官方 API 齐全的垂直专业软件而非正面复制广告赛道。",
+    "summary_en": "An MCP server letting ChatGPT, Claude and other AI assistants operate Google, Meta, LinkedIn, TikTok and Amazon ad accounts, priced by tool calls ($49/150, $99/600, $199/3,000 per month), with ad spend never passing through Adspirer and distribution via ChatGPT and Claude app directories. TrustMRR Stripe-verified but stale: at the last sync on 2026-06-29, MRR was $54,684 with 742 active subscriptions, $70,229 collected in the prior 30 days and $183,917 all time; the key then expired and nothing after that date is verified. It differs from the already-listed NotFair Google Ads manager by being a multi-platform MCP tool layer with per-call pricing and directory distribution. Copycats should target $1,000-$8,000/month by wrapping another vertical professional API, not by cloning the ads niche head-on.",
+    "score": 63,
+    "rating_tier": "C",
+    "prototype": "C",
+    "verdict": "C级：核验过的爆发式收入证明 MCP 工具层加目录分发成立；但数据停在半年前、平台原生自动化与官方 MCP 都在逼近，抗风险分必须压低。",
+    "score_breakdown": {
+      "feasibility": 5,
+      "velocity": 7,
+      "ceiling": 9,
+      "reliability": 4
+    },
+    "metrics": {
+      "difficulty_stars": 3,
+      "tech_barrier": "★★★☆☆ (3/5)",
+      "cycle_time": "3~8 周出 MVP（不含平台 API 审核）",
+      "initial_cost": "$100~$500",
+      "startup_cost": "$100~$500",
+      "est_monthly_profit": "$1,000 ~ $8,000 / 月（复制者口径）",
+      "revenue_model": "按工具调用量订阅 49/99/199 美元/月，广告费由平台直接向客户收取"
+    },
+    "monetization_model": "按工具调用量订阅 49/99/199 美元/月，广告费由平台直接向客户收取",
+    "core_thesis": {
+      "market_pain": "投手与小广告主每天在多个广告后台里重复建计划、改预算、找浪费支出；代理商按广告费比例收费对小预算不划算，他们愿意为在常用 AI 助手里一句话完成操作付固定月费。",
+      "opportunity_arbitrage": "不做仪表盘、只做工具层：把官方 API 包装成 AI 助手可调用的工具，上架 ChatGPT/Claude 目录借现成流量，安装即注册；按调用量而非广告费比例收费，小广告主 49 美元可起步；新建计划默认暂停、新支出需批准、动作可逆并留日志，降低平台与客户的信任门槛。"
+    },
+    "workflow_steps": [
+      {
+        "phase": "阶段 01",
+        "stage_tag": "逆向洞察",
+        "title": "锁定单一付费人群预售",
+        "detail": "访谈15名目标用户，确认现有替代方案的裂缝，预售或收订金验证付费意愿；答不清谁会用、现在怎么解决、为什么付钱就不立项。",
+        "deliverable": "人群、痛点证据与预售名单"
+      },
+      {
+        "phase": "阶段 02",
+        "stage_tag": "极速构建",
+        "title": "极简 MVP",
+        "detail": "只做核心闭环，合规路径先行（官方接口/人工确认/授权校验），其余砍掉；用专属 SKILL.md 模块三脚手架起步。",
+        "deliverable": "可收费 MVP"
+      },
+      {
+        "phase": "阶段 03",
+        "stage_tag": "商业闭环",
+        "title": "定价与收款",
+        "detail": "按工具调用量订阅 49/99/199 美元/月，广告费由平台直接向客户收取；收款、MRR、利润分开记账，一次性/买断收入不年化，品牌合作收入与自有产品收入分开。",
+        "deliverable": "支付与授权闭环"
+      },
+      {
+        "phase": "阶段 04",
+        "stage_tag": "渠道冷启",
+        "title": "种子获客",
+        "detail": "垂类社区真诚演示、长尾搜索词与官方目录/集成页分发，拿前10~50个付费用户；每周复盘转化、流失与退款。",
+        "deliverable": "种子付费用户与复盘数据"
+      }
+    ],
+    "pitfalls_to_avoid": "收入核验停在 2026-06-29，之后现状不可知，入库与汇报必须标注过期，禁止拿 54,684 美元 MRR 当现状宣传；Google 已发布官方 Ads MCP、Meta/Google 原生自动化持续扩张，平台随时下场；各平台 API 审核与合作伙伴准入耗时且可被收回；AI 直接动真实预算必须默认暂停、人工批准新支出、只允许可逆动作并全程留日志，责任边界写进条款；广告费绝不经手，避免资金与合规风险。",
+    "tools": [
+      "MCP 服务器（Streamable HTTP/SSE）",
+      "各平台官方 Ads API + OAuth",
+      "ChatGPT/Claude 应用目录",
+      "Stripe 订阅与调用量计量"
+    ],
+    "source_url": "https://aiolum.com/story/adspirer/",
+    "created_at": "2026-12-30",
+    "en": {
+      "title": "Adspirer-Style MCP Ad Tools: Let AI Assistants Operate Multi-Platform Ad Accounts, Priced per Tool Call",
+      "category": "Micro-SaaS & Automation",
+      "tags": [
+        "MoneyLab",
+        "Tier C"
+      ],
+      "summary": "An MCP server letting ChatGPT, Claude and other AI assistants operate Google, Meta, LinkedIn, TikTok and Amazon ad accounts, priced by tool calls ($49/150, $99/600, $199/3,000 per month), with ad spend never passing through Adspirer and distribution via ChatGPT and Claude app directories. TrustMRR Stripe-verified but stale: at the last sync on 2026-06-29, MRR was $54,684 with 742 active subscriptions, $70,229 collected in the prior 30 days and $183,917 all time; the key then expired and nothing after that date is verified. It differs from the already-listed NotFair Google Ads manager by being a multi-platform MCP tool layer with per-call pricing and directory distribution. Copycats should target $1,000-$8,000/month by wrapping another vertical professional API, not by cloning the ads niche head-on.",
+      "verdict": "Tier C, worth watching: real paying demand with clear caveats stated in the summary; collections, MRR and profit are kept separate and unverified or stale figures are labelled as such.",
+      "metrics": {
+        "difficulty_stars": 3,
+        "tech_barrier": "3/5",
+        "cycle_time": "MVP in weeks, not months",
+        "initial_cost": "$0-$200",
+        "startup_cost": "$0-$200",
+        "est_monthly_profit": "$1,000-$8,000/mo",
+        "revenue_model": "Per-tool-call subscriptions at $49/$99/$199 per month; ad spend charged by platforms directly",
+        "clean_model": "Per-tool-call subscriptions at $49/$99/$199 per month; ad spend charged by platforms directly"
+      },
+      "monetization_model": "Per-tool-call subscriptions at $49/$99/$199 per month; ad spend charged by platforms directly",
+      "deep_dive": {
+        "opportunity": "Copy the narrow wedge, not the headline numbers: one vertical, compliant distribution, human approval where platforms require it, and honest separation of collections, MRR and profit.",
+        "workflow": [
+          "Phase 01: Interview 15 target users and presell to verify willingness to pay.",
+          "Phase 02: Build the smallest compliant MVP around the core loop only.",
+          "Phase 03: Wire pricing and payments; track collections, MRR and profit separately.",
+          "Phase 04: Acquire the first 10-50 paying users via niche communities and search."
+        ],
+        "risk_and_pitfalls": "Platform dependency, one-off revenue resetting monthly, and unverified or stale founder-reported figures must be labelled; use official APIs only.",
+        "tools": [
+          "MCP server",
+          "Official Ads APIs with OAuth",
+          "ChatGPT and Claude directories",
+          "Stripe with usage metering"
+        ]
+      }
+    }
+  },
+  {
     "id": "ml-20261226-004",
     "title": "novoads 式西语优先 AI 演员广告：贴脚本选演员出 UGC 风视频广告，1 美元试用转订阅加额度",
     "title_en": "Novoads-Style Spanish-First AI Actor Ads: Paste a Script, Pick an Actor, Get a UGC-Style Video Ad",

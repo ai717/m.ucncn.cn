@@ -1,0 +1,118 @@
+[
+  {
+    "id": "ml-20261230-155",
+    "title": "Adspirer 式 MCP 广告工具：让 AI 助手操作多平台广告账户，按工具调用量收费",
+    "title_en": "Adspirer-Style MCP Ad Tools: Let AI Assistants Operate Multi-Platform Ad Accounts, Priced per Tool Call",
+    "slug": "adspirer-mcp-ad-account-tools",
+    "category": "AI应用与服务",
+    "tags": [
+      "MoneyLab",
+      "ML-0155",
+      "C级观察",
+      "MCP",
+      "广告自动化"
+    ],
+    "summary": "通过 MCP 让 ChatGPT/Claude 等 AI 助手直接操作 Google/Meta/LinkedIn/TikTok/Amazon 广告账户，按工具调用量订阅收费（49 美元/150 次、99 美元/600 次、199 美元/3,000 次），广告费不经 Adspirer，靠 ChatGPT/Claude 应用目录分发。TrustMRR 经 Stripe 核验但已过期：2026-06-29 最后同步 MRR 54,684 美元、742 个活跃订阅、此前 30 天实收 70,229 美元、累计 183,917 美元，此后密钥过期、无核验数据，现状不可知。与已入选 NotFair（AI 代管 Google Ads）的区别是多平台 MCP 工具层加调用量计费加目录分发。复制者务实月入 1,000~8,000 美元，前提是选一个官方 API 齐全的垂直专业软件而非正面复制广告赛道。",
+    "summary_en": "An MCP server letting ChatGPT, Claude and other AI assistants operate Google, Meta, LinkedIn, TikTok and Amazon ad accounts, priced by tool calls ($49/150, $99/600, $199/3,000 per month), with ad spend never passing through Adspirer and distribution via ChatGPT and Claude app directories. TrustMRR Stripe-verified but stale: at the last sync on 2026-06-29, MRR was $54,684 with 742 active subscriptions, $70,229 collected in the prior 30 days and $183,917 all time; the key then expired and nothing after that date is verified. It differs from the already-listed NotFair Google Ads manager by being a multi-platform MCP tool layer with per-call pricing and directory distribution. Copycats should target $1,000-$8,000/month by wrapping another vertical professional API, not by cloning the ads niche head-on.",
+    "score": 63,
+    "rating_tier": "C",
+    "prototype": "C",
+    "verdict": "C级：核验过的爆发式收入证明 MCP 工具层加目录分发成立；但数据停在半年前、平台原生自动化与官方 MCP 都在逼近，抗风险分必须压低。",
+    "score_breakdown": {
+      "feasibility": 5,
+      "velocity": 7,
+      "ceiling": 9,
+      "reliability": 4
+    },
+    "metrics": {
+      "difficulty_stars": 3,
+      "tech_barrier": "★★★☆☆ (3/5)",
+      "cycle_time": "3~8 周出 MVP（不含平台 API 审核）",
+      "initial_cost": "$100~$500",
+      "startup_cost": "$100~$500",
+      "est_monthly_profit": "$1,000 ~ $8,000 / 月（复制者口径）",
+      "revenue_model": "按工具调用量订阅 49/99/199 美元/月，广告费由平台直接向客户收取"
+    },
+    "monetization_model": "按工具调用量订阅 49/99/199 美元/月，广告费由平台直接向客户收取",
+    "core_thesis": {
+      "market_pain": "投手与小广告主每天在多个广告后台里重复建计划、改预算、找浪费支出；代理商按广告费比例收费对小预算不划算，他们愿意为在常用 AI 助手里一句话完成操作付固定月费。",
+      "opportunity_arbitrage": "不做仪表盘、只做工具层：把官方 API 包装成 AI 助手可调用的工具，上架 ChatGPT/Claude 目录借现成流量，安装即注册；按调用量而非广告费比例收费，小广告主 49 美元可起步；新建计划默认暂停、新支出需批准、动作可逆并留日志，降低平台与客户的信任门槛。"
+    },
+    "workflow_steps": [
+      {
+        "phase": "阶段 01",
+        "stage_tag": "逆向洞察",
+        "title": "锁定单一付费人群预售",
+        "detail": "访谈15名目标用户，确认现有替代方案的裂缝，预售或收订金验证付费意愿；答不清谁会用、现在怎么解决、为什么付钱就不立项。",
+        "deliverable": "人群、痛点证据与预售名单"
+      },
+      {
+        "phase": "阶段 02",
+        "stage_tag": "极速构建",
+        "title": "极简 MVP",
+        "detail": "只做核心闭环，合规路径先行（官方接口/人工确认/授权校验），其余砍掉；用专属 SKILL.md 模块三脚手架起步。",
+        "deliverable": "可收费 MVP"
+      },
+      {
+        "phase": "阶段 03",
+        "stage_tag": "商业闭环",
+        "title": "定价与收款",
+        "detail": "按工具调用量订阅 49/99/199 美元/月，广告费由平台直接向客户收取；收款、MRR、利润分开记账，一次性/买断收入不年化，品牌合作收入与自有产品收入分开。",
+        "deliverable": "支付与授权闭环"
+      },
+      {
+        "phase": "阶段 04",
+        "stage_tag": "渠道冷启",
+        "title": "种子获客",
+        "detail": "垂类社区真诚演示、长尾搜索词与官方目录/集成页分发，拿前10~50个付费用户；每周复盘转化、流失与退款。",
+        "deliverable": "种子付费用户与复盘数据"
+      }
+    ],
+    "pitfalls_to_avoid": "收入核验停在 2026-06-29，之后现状不可知，入库与汇报必须标注过期，禁止拿 54,684 美元 MRR 当现状宣传；Google 已发布官方 Ads MCP、Meta/Google 原生自动化持续扩张，平台随时下场；各平台 API 审核与合作伙伴准入耗时且可被收回；AI 直接动真实预算必须默认暂停、人工批准新支出、只允许可逆动作并全程留日志，责任边界写进条款；广告费绝不经手，避免资金与合规风险。",
+    "tools": [
+      "MCP 服务器（Streamable HTTP/SSE）",
+      "各平台官方 Ads API + OAuth",
+      "ChatGPT/Claude 应用目录",
+      "Stripe 订阅与调用量计量"
+    ],
+    "source_url": "https://aiolum.com/story/adspirer/",
+    "created_at": "2026-12-30",
+    "en": {
+      "title": "Adspirer-Style MCP Ad Tools: Let AI Assistants Operate Multi-Platform Ad Accounts, Priced per Tool Call",
+      "category": "Micro-SaaS & Automation",
+      "tags": [
+        "MoneyLab",
+        "Tier C"
+      ],
+      "summary": "An MCP server letting ChatGPT, Claude and other AI assistants operate Google, Meta, LinkedIn, TikTok and Amazon ad accounts, priced by tool calls ($49/150, $99/600, $199/3,000 per month), with ad spend never passing through Adspirer and distribution via ChatGPT and Claude app directories. TrustMRR Stripe-verified but stale: at the last sync on 2026-06-29, MRR was $54,684 with 742 active subscriptions, $70,229 collected in the prior 30 days and $183,917 all time; the key then expired and nothing after that date is verified. It differs from the already-listed NotFair Google Ads manager by being a multi-platform MCP tool layer with per-call pricing and directory distribution. Copycats should target $1,000-$8,000/month by wrapping another vertical professional API, not by cloning the ads niche head-on.",
+      "verdict": "Tier C, worth watching: real paying demand with clear caveats stated in the summary; collections, MRR and profit are kept separate and unverified or stale figures are labelled as such.",
+      "metrics": {
+        "difficulty_stars": 3,
+        "tech_barrier": "3/5",
+        "cycle_time": "MVP in weeks, not months",
+        "initial_cost": "$0-$200",
+        "startup_cost": "$0-$200",
+        "est_monthly_profit": "$1,000-$8,000/mo",
+        "revenue_model": "Per-tool-call subscriptions at $49/$99/$199 per month; ad spend charged by platforms directly",
+        "clean_model": "Per-tool-call subscriptions at $49/$99/$199 per month; ad spend charged by platforms directly"
+      },
+      "monetization_model": "Per-tool-call subscriptions at $49/$99/$199 per month; ad spend charged by platforms directly",
+      "deep_dive": {
+        "opportunity": "Copy the narrow wedge, not the headline numbers: one vertical, compliant distribution, human approval where platforms require it, and honest separation of collections, MRR and profit.",
+        "workflow": [
+          "Phase 01: Interview 15 target users and presell to verify willingness to pay.",
+          "Phase 02: Build the smallest compliant MVP around the core loop only.",
+          "Phase 03: Wire pricing and payments; track collections, MRR and profit separately.",
+          "Phase 04: Acquire the first 10-50 paying users via niche communities and search."
+        ],
+        "risk_and_pitfalls": "Platform dependency, one-off revenue resetting monthly, and unverified or stale founder-reported figures must be labelled; use official APIs only.",
+        "tools": [
+          "MCP server",
+          "Official Ads APIs with OAuth",
+          "ChatGPT and Claude directories",
+          "Stripe with usage metering"
+        ]
+      }
+    }
+  }
+]
